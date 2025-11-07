@@ -1,0 +1,129 @@
+Task
+----
+Create a ready-to-run Python API project using FastAPI crud operations for the cource video portal using the mongodb collections as below. 
+Project must include a folder structure, db connection file, required CORS,  models classes, service etc with .env usage, logging
+
+Environment & requirements
+--------------------------
+- Python 3.9+.
+- Use `pymongo` for MongoDB.
+- Use `python-dotenv` to load .env (env variables take priority).
+- Provide `requirements.txt`.
+
+Files to produce
+----------------
+- `server.py` — main server.
+- `db/conn.py` — function(s) to create and return a MongoDB client/DB using environment variables.
+- `.env.example` — example env variables (MONGO_URI, MONGO_DB, LOG_LEVEL).
+- `logs.txt` — script writes runtime logs here (append).
+- `README.md` — brief usage and examples.
+- `requirements.txt` — required Python packages.
+
+cources: 
+"
+{
+  "_id": {
+    "$oid": "690e3aeba665142da640b72a"
+  },
+  "key": "Course - AWS Certified Solutions Architect - Professional 2025 [NEW]",
+  "title": "AWS Certified Solutions Architect - Professional 2025 [NEW]",
+  "folderName": "Course - AWS Certified Solutions Architect - Professional 2025 [NEW]",
+  "sizeBytes": {
+    "$numberLong": "23831815667"
+  },
+  "courseDescription": "",
+  "courseDescriptionQandA": "",
+  "courseImg": "",
+  "courseThumb": "",
+  "sectionCount": 20,
+  "totalVideos": 368,
+  "isYouTube": false,
+  "youTubePlayListURL": "",
+  "courseAssets": [
+    {
+      "filename": "[Course.Me].url",
+      "filetype": "url"
+    },
+    {
+      "filename": "[Course.NET].url",
+      "filetype": "url"
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-11-07T18:31:07.065Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-07T18:31:07.065Z"
+  }
+}"
+
+courseContent: 
+"
+{
+  "_id": {
+    "$oid": "690e3aeca665142da640b91d"
+  },
+  "courseTitle": "Course - Beginner to Advanced MLOps on GCP-CICD, Kubernetes Jenkins",
+  "title": "1. Introduction to the Project",
+  "section": "11. Smart Manufacturing Machines Efficiency Prediction with GITOPS, ArgoCD & Jenkins",
+  "videoFilename": "1. Introduction to the Project.mp4",
+  "fileSizeBytes": 157310221,
+  "lessonDescription": "",
+  "lessonCount": 14,
+  "lessonImg": "",
+  "topicThumb": "",
+  "lessonTranscript": "WEBVTT\n\n
+      00:01.310 --> 
+      00:02.150\nSo hello everyone.\n\n
+      ....
+      ....
+      00:02.150 --> 00:05.240\nWelcome to the introduction video of this project.\n\n
+      30:32.690\nThank you.",
+  "sectionDocs": 0,
+  "sectionPDF": 0,
+  "sectionAssets": 3,
+  "isYouTube": false,
+  "youTubePlayListURL": "",
+  "youTubeURL": "",
+  "createdAt": {
+    "$date": "2025-11-07T18:31:08.039Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-07T18:31:08.039Z"
+  },
+  "courseId": {
+    "$oid": "690e3aeca665142da640b8af"
+  }
+}
+"
+
+courseSectionAssets: 
+
+"{
+  "_id": {
+    "$oid": "690e3aeba665142da640b72b"
+  },
+  "sectionFolder": "0. Websites you may like",
+  "sectionDocs": [],
+  "sectionPDF": [],
+  "sectionAssets": [
+    {
+      "filename": "Course.url",
+      "filetype": "url"
+    },
+    {
+      "filename": "Course.url",
+      "filetype": "url"
+    }
+  ],
+  "createdAt": {
+    "$date": "2025-11-07T18:31:06.842Z"
+  },
+  "updatedAt": {
+    "$date": "2025-11-07T18:31:06.842Z"
+  },
+  "courseId": {
+    "$oid": "690e3aeba665142da640b72a"
+  }
+}
+"
