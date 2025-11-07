@@ -1,38 +1,33 @@
 # Prompt Chain
 
-## Install Dependency error
-### Prompt
+
+## Prompt
+1. Fix for pydantic
 ```
---release" "--lib" "--crate-type" "cdylib"`
-      Rust not found, installing into a temporary directory
-      Error: command ['maturin', 'pep517', 'build-wheel', '-i', '/home/vineet/anaconda3/bin/python', '--compatibility', 'off'] returned non-zero exit status 1
-      [end of output]
-  
-  note: This error originates from a subprocess, and is likely not a problem with pip.
-  ERROR: Failed building wheel for pydantic-core
-Failed to build pydantic-core
-error: failed-wheel-build-for-install
-
-× Failed to build installable wheels for some pyproject.toml based projects
-╰─> pydantic-core
-```
-
-### Fix
-This error indicates that there's an issue building pydantic-core from source, which is a dependency of FastAPI/Pydantic. Here are several solutions to resolve this:
-
-First, try upgrading pip and setuptools, then install with pre-compiled wheels:
+remove pydantic and update source
 
 ```
-pip install --upgrade pip setuptools wheel
-pip install pydantic-core --only-binary=all
+
+## Fix
+
+### Key Changes Made
+1. Removed Pydantic completely from requirements and code
+2. Added manual validation in utils/validation.py
+3. Created model classes with static methods for data handling
+4. Updated services to use manual validation and serialization
+5. Modified routers to use basic Python dict types
+
+## Prompt
+1. Fix for synchronous MongoDB operations
 ```
+Failed to connect to MongoDB: object dict can't be used in 'await' expression
 
 ```
-# Install Rust (required for pydantic-core compilation)
-curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
-source ~/.cargo/env
 
-# Install system build dependencies
-sudo apt update
-sudo apt install -y build-essential python3-dev
-```
+## Fix
+### Key Changes Made
+1. Fixed database connection - removed await from synchronous MongoDB operations
+2. Made all services synchronous - removed async/await from service methods
+3. Updated routers to call synchronous service methods directly
+4. Used FastAPI events (@app.on_event) instead of lifespan for startup/shutdown
+5. Maintained async endpoints in routers (FastAPI can handle sync dependencies)

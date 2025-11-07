@@ -1,50 +1,51 @@
 from fastapi import APIRouter, HTTPException, Depends, Query
-from typing import List, Optional
-from bson import ObjectId
+from typing import List, Dict, Any
 
 from db.conn import get_database
 from services.course_service import CourseService
-from models.course import Course, CourseCreate, CourseUpdate
 
 router = APIRouter()
 
 def get_course_service():
     db = get_database()
-    collection = db["courses"]
+    collection = db["course"]
     return CourseService(collection)
 
-@router.get("/courses", response_model=List[Course])
+@router.get("/courses", response_model=List[Dict[str, Any]])
 async def get_courses(
     skip: int = Query(0, ge=0),
     limit: int = Query(100, ge=1, le=1000),
     service: CourseService = Depends(get_course_service)
 ):
-    return await service.get_all_courses(skip=skip, limit=limit)
+    return service.get_all_courses(skip=skip, limit=limit)
 
-@router.get("/courses/{course_id}", response_model=Course)
+@router.get("/courses/{course_id}", response_model=Dict[str, Any])
 async def get_course(
     course_id: str,
     service: CourseService = Depends(get_course_service)
 ):
-    course = await service.get_course_by_id(course_id)
+    course = service.get_course_by_id(course_id)
     if not course:
         raise HTTPException(status_code=404, detail="Course not found")
     return course
 
-@router.post("/courses", response_model=Course)
+@router.post("/courses", response_model=Dict[str, Any])
 async def create_course(
-    course: CourseCreate,
+    course_data: Dict[str, Any],
     service: CourseService = Depends(get_course_service)
 ):
-    return await service.create_course(course)
+    try:
+        return service.create_course(course_data)
+    except ValueError as e:
+        raise HTTPException(status_code=400, detail=str(e))
 
-@router.put("/courses/{course_id}", response_model=Course)
+@router.put("/courses/{course_id}", response_model=Dict[str, Any])
 async def update_course(
     course_id: str,
-    course: CourseUpdate,
+    course_data: Dict[str, Any],
     service: CourseService = Depends(get_course_service)
 ):
-    updated_course = await service.update_course(course_id, course)
+    updated_course = service.update_course(course_id, course_data)
     if not updated_course:
         raise HTTPException(status_code=404, detail="Course not found")
     return updated_course
@@ -54,14 +55,14 @@ async def delete_course(
     course_id: str,
     service: CourseService = Depends(get_course_service)
 ):
-    deleted = await service.delete_course(course_id)
+    deleted = service.delete_course(course_id)
     if not deleted:
         raise HTTPException(status_code=404, detail="Course not found")
     return {"message": "Course deleted successfully"}
 
-@router.get("/courses/search/{query}", response_model=List[Course])
+@router.get("/courses/search/{query}", response_model=List[Dict[str, Any]])
 async def search_courses(
     query: str,
     service: CourseService = Depends(get_course_service)
 ):
-    return await service.search_courses(query)
+    return service.search_courses(query)

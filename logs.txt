@@ -1,0 +1,109 @@
+2025-11-08 03:28:27,739 - server - INFO - Starting Course Video API Server
+2025-11-08 03:28:27,758 - db.conn - INFO - Connected to database: course_video_portal
+2025-11-08 03:28:27,773 - server - ERROR - Failed to connect to MongoDB: object dict can't be used in 'await' expression
+2025-11-08 03:32:57,358 - server - INFO - Starting Course Video API Server
+2025-11-08 03:32:57,361 - db.conn - INFO - Connected to database: course_video_portal
+2025-11-08 03:32:57,367 - server - ERROR - Failed to connect to MongoDB: object dict can't be used in 'await' expression
+2025-11-08 03:34:31,765 - server - INFO - Starting Course Video API Server
+2025-11-08 03:34:31,770 - db.conn - INFO - Connected to database: courseScanner
+2025-11-08 03:34:31,779 - server - ERROR - Failed to connect to MongoDB: object dict can't be used in 'await' expression
+2025-11-08 03:35:01,912 - server - INFO - Starting Course Video API Server
+2025-11-08 03:35:01,915 - db.conn - INFO - Connected to database: courseScanner
+2025-11-08 03:35:01,922 - server - ERROR - Failed to connect to MongoDB: object dict can't be used in 'await' expression
+2025-11-08 03:35:23,037 - server - INFO - Starting Course Video API Server
+2025-11-08 03:35:23,040 - db.conn - INFO - Connected to database: courseScanner
+2025-11-08 03:35:23,046 - server - ERROR - Failed to connect to MongoDB: object dict can't be used in 'await' expression
+2025-11-08 03:36:15,856 - server - INFO - Starting Course Video API Server
+2025-11-08 03:36:15,859 - db.conn - INFO - Connected to database: courseScannerss
+2025-11-08 03:36:15,866 - server - ERROR - Failed to connect to MongoDB: object dict can't be used in 'await' expression
+2025-11-08 03:36:42,250 - server - INFO - Starting Course Video API Server
+2025-11-08 03:36:42,254 - db.conn - INFO - Connected to database: courseScanner
+2025-11-08 03:36:42,261 - server - ERROR - Failed to connect to MongoDB: object dict can't be used in 'await' expression
+2025-11-08 03:42:04,154 - server - INFO - Starting Course Video API Server
+2025-11-08 03:42:04,163 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 03:42:04,165 - server - ERROR - Failed to connect to MongoDB: object dict can't be used in 'await' expression
+2025-11-08 03:42:37,156 - server - INFO - Starting Course Video API Server
+2025-11-08 03:42:37,169 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 03:42:37,170 - server - INFO - Successfully connected to MongoDB
+2025-11-08 03:43:06,959 - server - INFO - Shutting down Course Video API Server
+2025-11-08 03:43:06,961 - db.conn - INFO - MongoDB connection closed
+2025-11-08 03:43:07,756 - server - INFO - Starting Course Video API Server
+2025-11-08 03:43:07,764 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 03:43:07,765 - server - INFO - Successfully connected to MongoDB
+2025-11-08 03:43:30,429 - server - INFO - Shutting down Course Video API Server
+2025-11-08 03:43:30,431 - db.conn - INFO - MongoDB connection closed
+2025-11-08 03:43:31,308 - server - INFO - Starting Course Video API Server
+2025-11-08 03:43:31,318 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 03:43:31,319 - server - INFO - Successfully connected to MongoDB
+2025-11-08 03:43:46,364 - server - INFO - Shutting down Course Video API Server
+2025-11-08 03:43:46,366 - db.conn - INFO - MongoDB connection closed
+2025-11-08 03:43:47,365 - server - INFO - Starting Course Video API Server
+2025-11-08 03:43:47,374 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 03:43:47,374 - server - INFO - Successfully connected to MongoDB
+2025-11-08 03:44:11,040 - server - INFO - Shutting down Course Video API Server
+2025-11-08 03:44:11,042 - db.conn - INFO - MongoDB connection closed
+2025-11-08 03:44:11,936 - server - INFO - Starting Course Video API Server
+2025-11-08 03:44:11,945 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 03:44:11,946 - server - INFO - Successfully connected to MongoDB
+2025-11-08 03:44:28,290 - server - INFO - Shutting down Course Video API Server
+2025-11-08 03:44:28,292 - db.conn - INFO - MongoDB connection closed
+2025-11-08 03:44:28,965 - server - INFO - Starting Course Video API Server
+2025-11-08 03:44:28,974 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 03:44:28,975 - server - INFO - Successfully connected to MongoDB
+2025-11-08 03:44:36,100 - server - INFO - Shutting down Course Video API Server
+2025-11-08 03:44:36,102 - db.conn - INFO - MongoDB connection closed
+2025-11-08 03:44:36,973 - server - INFO - Starting Course Video API Server
+2025-11-08 03:44:36,983 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 03:44:36,984 - server - INFO - Successfully connected to MongoDB
+2025-11-08 03:44:56,436 - server - INFO - Shutting down Course Video API Server
+2025-11-08 03:44:56,440 - db.conn - INFO - MongoDB connection closed
+2025-11-08 03:44:56,993 - server - INFO - Starting Course Video API Server
+2025-11-08 03:44:57,003 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 03:44:57,005 - server - INFO - Successfully connected to MongoDB
+2025-11-08 03:45:25,594 - server - INFO - Shutting down Course Video API Server
+2025-11-08 03:45:25,596 - db.conn - INFO - MongoDB connection closed
+2025-11-08 03:45:26,520 - server - INFO - Starting Course Video API Server
+2025-11-08 03:45:26,529 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 03:45:26,530 - server - INFO - Successfully connected to MongoDB
+2025-11-08 03:45:26,833 - server - INFO - Shutting down Course Video API Server
+2025-11-08 03:45:26,835 - db.conn - INFO - MongoDB connection closed
+2025-11-08 03:45:27,559 - server - INFO - Starting Course Video API Server
+2025-11-08 03:45:27,568 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 03:45:27,569 - server - INFO - Successfully connected to MongoDB
+2025-11-08 03:45:34,790 - server - INFO - Shutting down Course Video API Server
+2025-11-08 03:45:34,792 - db.conn - INFO - MongoDB connection closed
+2025-11-08 03:45:38,077 - server - INFO - Starting Course Video API Server
+2025-11-08 03:45:38,088 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 03:45:38,089 - server - INFO - Successfully connected to MongoDB
+2025-11-08 03:47:53,253 - services.course_service - INFO - Retrieved 0 courses
+2025-11-08 03:48:19,074 - services.course_service - INFO - Retrieved 0 courses
+2025-11-08 03:50:48,179 - server - INFO - Shutting down Course Video API Server
+2025-11-08 03:50:48,181 - db.conn - INFO - MongoDB connection closed
+2025-11-08 03:51:24,895 - server - INFO - Starting Course Video API Server
+2025-11-08 03:51:24,905 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 03:51:24,905 - server - INFO - Successfully connected to MongoDB
+2025-11-08 03:51:32,895 - services.course_service - INFO - Retrieved 0 courses
+2025-11-08 03:52:14,089 - services.course_service - INFO - Retrieved 0 courses
+2025-11-08 03:54:23,201 - services.course_service - INFO - Retrieved 0 courses
+2025-11-08 03:57:13,598 - services.course_content_service - INFO - Retrieved 100 course contents
+2025-11-08 03:57:56,209 - services.course_section_assets_service - INFO - Retrieved 100 course section assets
+2025-11-08 03:58:45,628 - services.course_service - INFO - Retrieved 0 courses
+2025-11-08 04:01:06,535 - services.course_service - INFO - Retrieved 0 courses
+2025-11-08 04:01:15,937 - services.course_service - INFO - Retrieved 0 courses
+2025-11-08 04:01:26,308 - services.course_service - INFO - Retrieved 0 courses
+2025-11-08 04:01:42,127 - services.course_service - INFO - Retrieved 0 courses
+2025-11-08 04:01:49,506 - services.course_service - INFO - Retrieved 0 courses
+2025-11-08 04:02:38,760 - server - INFO - Shutting down Course Video API Server
+2025-11-08 04:02:38,762 - db.conn - INFO - MongoDB connection closed
+2025-11-08 04:02:39,694 - server - INFO - Starting Course Video API Server
+2025-11-08 04:02:39,705 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 04:02:39,706 - server - INFO - Successfully connected to MongoDB
+2025-11-08 04:02:43,563 - services.course_service - INFO - Retrieved 47 courses
+2025-11-08 04:03:31,325 - services.course_service - INFO - Retrieved 47 courses
+2025-11-08 04:04:01,736 - server - INFO - Shutting down Course Video API Server
+2025-11-08 04:04:01,737 - db.conn - INFO - MongoDB connection closed
+2025-11-08 04:04:02,769 - server - INFO - Starting Course Video API Server
+2025-11-08 04:04:02,782 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 04:04:02,783 - server - INFO - Successfully connected to MongoDB
+2025-11-08 04:04:05,293 - server - INFO - Shutting down Course Video API Server
+2025-11-08 04:04:05,295 - db.conn - INFO - MongoDB connection closed

@@ -1,89 +1,73 @@
-from typing import List, Optional
-from pydantic import BaseModel, Field
-from bson import ObjectId
+from typing import List, Dict, Any
 from datetime import datetime
+from bson import ObjectId
 
-class PyObjectId(ObjectId):
-    @classmethod
-    def __get_validators__(cls):
-        yield cls.validate
-
-    @classmethod
-    def validate(cls, v):
-        if not ObjectId.is_valid(v):
-            raise ValueError("Invalid objectid")
-        return ObjectId(v)
-
-    @classmethod
-    def __modify_schema__(cls, field_schema):
-        field_schema.update(type="string")
-
-class CourseAsset(BaseModel):
-    filename: str
-    filetype: str
-
-class CourseBase(BaseModel):
-    key: str
-    title: str
-    folderName: str
-    sizeBytes: int
-    courseDescription: str = ""
-    courseDescriptionQandA: str = ""
-    courseImg: str = ""
-    courseThumb: str = ""
-    sectionCount: int
-    totalVideos: int
-    isYouTube: bool = False
-    youTubePlayListURL: str = ""
-    courseAssets: List[CourseAsset] = []
-
-class CourseCreate(CourseBase):
-    pass
-
-class CourseUpdate(BaseModel):
-    key: Optional[str] = None
-    title: Optional[str] = None
-    folderName: Optional[str] = None
-    sizeBytes: Optional[int] = None
-    courseDescription: Optional[str] = None
-    courseDescriptionQandA: Optional[str] = None
-    courseImg: Optional[str] = None
-    courseThumb: Optional[str] = None
-    sectionCount: Optional[int] = None
-    totalVideos: Optional[int] = None
-    isYouTube: Optional[bool] = None
-    youTubePlayListURL: Optional[str] = None
-    courseAssets: Optional[List[CourseAsset]] = None
-
-class Course(CourseBase):
-    id: PyObjectId = Field(default_factory=PyObjectId, alias="_id")
-    createdAt: datetime
-    updatedAt: datetime
-
-    class Config:
-        allow_population_by_field_name = True
-        arbitrary_types_allowed = True
-        json_encoders = {ObjectId: str}
-        schema_extra = {
-            "example": {
-                "_id": "690e3aeba665142da640b72a",
-                "key": "Course - AWS Certified Solutions Architect - Professional 2025 [NEW]",
-                "title": "AWS Certified Solutions Architect - Professional 2025 [NEW]",
-                "folderName": "Course - AWS Certified Solutions Architect - Professional 2025 [NEW]",
-                "sizeBytes": 23831815667,
-                "courseDescription": "",
-                "courseDescriptionQandA": "",
-                "courseImg": "",
-                "courseThumb": "",
-                "sectionCount": 20,
-                "totalVideos": 368,
-                "isYouTube": False,
-                "youTubePlayListURL": "",
-                "courseAssets": [
-                    {"filename": "[Course.Me].url", "filetype": "url"},
-                    {"filename": "[Course.NET].url", "filetype": "url"}
-                ],
-                "createdAt": "2025-11-07T18:31:07.065Z",
-                "updatedAt": "2025-11-07T18:31:07.065Z"
-            }
+class CourseModel:
+    @staticmethod
+    def create_course(data: Dict[str, Any]) -> Dict[str, Any]:
+        """Create a new course document with proper structure"""
+        now = datetime.utcnow()
+        
+        course = {
+            "key": data["key"],
+            "title": data["title"],
+            "folderName": data["folderName"],
+            "sizeBytes": data["sizeBytes"],
+            "courseDescription": data.get("courseDescription", ""),
+            "courseDescriptionQandA": data.get("courseDescriptionQandA", ""),
+            "courseImg": data.get("courseImg", ""),
+            "courseThumb": data.get("courseThumb", ""),
+            "sectionCount": data["sectionCount"],
+            "totalVideos": data["totalVideos"],
+            "isYouTube": data.get("isYouTube", False),
+            "youTubePlayListURL": data.get("youTubePlayListURL", ""),
+            "courseAssets": data.get("courseAssets", []),
+            "createdAt": now,
+            "updatedAt": now
         }
+        
+        return course
+    
+    @staticmethod
+    def update_course(data: Dict[str, Any]) -> Dict[str, Any]:
+        """Create update document for course"""
+        update_data = {}
+        
+        update_fields = [
+            "key", "title", "folderName", "sizeBytes", "courseDescription",
+            "courseDescriptionQandA", "courseImg", "courseThumb", "sectionCount",
+            "totalVideos", "isYouTube", "youTubePlayListURL", "courseAssets"
+        ]
+        
+        for field in update_fields:
+            if field in data:
+                update_data[field] = data[field]
+        
+        if update_data:
+            update_data["updatedAt"] = datetime.utcnow()
+        
+        return update_data
+    
+    @staticmethod
+    def serialize_course(course_doc: Dict[str, Any]) -> Dict[str, Any]:
+        """Serialize course document for API response"""
+        if not course_doc:
+            return None
+        
+        serialized = course_doc.copy()
+        
+        # Convert ObjectId to string
+        if "_id" in serialized:
+            serialized["_id"] = str(serialized["_id"])
+        
+        # Convert datetime to ISO format strings
+        for date_field in ["createdAt", "updatedAt"]:
+            if date_field in serialized and isinstance(serialized[date_field], datetime):
+                serialized[date_field] = serialized[date_field].isoformat()
+        
+        return serialized
+    
+    @staticmethod
+    def serialize_course_list(courses: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+        """Serialize list of course documents"""
+        return [CourseModel.serialize_course(course) for course in courses if course]

@@ -1,12 +1,10 @@
 import logging
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from contextlib import asynccontextmanager
 import os
 from dotenv import load_dotenv
 
-from db.conn import get_database
-from routers import courses, course_contents, course_section_assets
+from db.conn import get_database, close_connection
 
 # Load environment variables
 load_dotenv()
@@ -23,27 +21,10 @@ logging.basicConfig(
 
 logger = logging.getLogger(__name__)
 
-@asynccontextmanager
-async def lifespan(app: FastAPI):
-    # Startup
-    logger.info("Starting Course Video API Server")
-    try:
-        # Test database connection
-        db = get_database()
-        await db.command('ping')
-        logger.info("Successfully connected to MongoDB")
-    except Exception as e:
-        logger.error(f"Failed to connect to MongoDB: {e}")
-        raise
-    yield
-    # Shutdown
-    logger.info("Shutting down Course Video API Server")
-
 app = FastAPI(
     title="Course Video Portal API",
     description="A FastAPI backend for course video portal with MongoDB",
     version="1.0.0",
-    lifespan=lifespan
 )
 
 # CORS middleware
@@ -55,7 +36,28 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+@app.on_event("startup")
+async def startup_event():
+    """Initialize database connection on startup"""
+    logger.info("Starting Course Video API Server")
+    try:
+        # Test database connection (synchronous)
+        db = get_database()
+        db.command('ping')  # This is synchronous
+        logger.info("Successfully connected to MongoDB")
+    except Exception as e:
+        logger.error(f"Failed to connect to MongoDB: {e}")
+        raise
+
+@app.on_event("shutdown")
+async def shutdown_event():
+    """Close database connection on shutdown"""
+    logger.info("Shutting down Course Video API Server")
+    close_connection()
+
 # Include routers
+from routers import courses, course_contents, course_section_assets
+
 app.include_router(courses.router, prefix="/api/v1", tags=["courses"])
 app.include_router(course_contents.router, prefix="/api/v1", tags=["course-contents"])
 app.include_router(course_section_assets.router, prefix="/api/v1", tags=["course-section-assets"])
@@ -66,7 +68,12 @@ async def root():
 
 @app.get("/health")
 async def health_check():
-    return {"status": "healthy", "database": "connected"}
+    try:
+        db = get_database()
+        db.command('ping')
+        return {"status": "healthy", "database": "connected"}
+    except Exception as e:
+        return {"status": "unhealthy", "database": "disconnected", "error": str(e)}
 
 if __name__ == "__main__":
     import uvicorn
