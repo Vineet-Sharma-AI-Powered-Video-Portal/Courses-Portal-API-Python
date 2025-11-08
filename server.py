@@ -7,6 +7,7 @@ from dotenv import load_dotenv
 
 from db.conn import get_database, close_connection
 
+
 # Load environment variables
 load_dotenv()
 
@@ -94,6 +95,9 @@ async def health_check():
         return {"status": "healthy", "database": "connected"}
     except Exception as e:
         return {"status": "unhealthy", "database": "disconnected", "error": str(e)}
+
+# Keep authentication endpoints public (they're already in auth router)
+# All other endpoints in courses, course-contents, course-section-assets are now protected
 
 if __name__ == "__main__":
     import uvicorn
