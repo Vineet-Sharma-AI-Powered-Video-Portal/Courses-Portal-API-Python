@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  # FastAPI application service only
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: course_video_api
+    ports:
+      - "8000:8000"  # Map host port 8000 to container port 8000
+    volumes:
+      - .:/app  # Mount current directory for hot-reload
+      - ./logs.txt:/app/logs.txt  # Mount log file
+    environment:
+      - MONGO_URI=mongodb://host.docker.internal:27017  # Connect to host's MongoDB
+      - MONGO_DB=courseScanner
+      - LOG_LEVEL=INFO
+    extra_hosts:
+      - "host.docker.internal:host-gateway"  # Enable host machine access
+    networks:
+      - course_network
+
+# Custom network for the application
+networks:
+  course_network:
+    driver: bridge

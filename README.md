@@ -63,4 +63,38 @@ python server.py
 # Logging
 Logs are written to logs.txt and printed to console. Log level can be configured via LOG_LEVEL environment variable.
 
+# Docker setup for local development with hot-reload
+## Dockerfile
+
+* Python 3.9-slim: Lightweight base image
+* PYTHONUNBUFFERED=1: Ensures Python output is sent straight to terminal
+* Volume mount: /app directory is mounted for live code changes
+* CMD with --reload: Enables FastAPI's hot-reload feature
+
+## docker-compose.yml
+
+* Volume mounting: ```.:/app``` syncs local code with container
+* Service networking: Uses Docker's internal DNS (```mongodb``` hostname)
+* Port mapping: Exposes both app (8000) and MongoDB (27017)
+* Data persistence: Named volume mongodb_data preserves database
+
+
+
+# Development workflow (With Docker):
+* Make code changes locally
+* Changes automatically reflect in running container (hot-reload)
+* No need to rebuild or restart containers
+
+## Start the application:
+```
+docker-compose up --build
+```
+## Key Benefits
+* Hot-reload: Code changes instantly reflected without container rebuild
+* Isolated environment: Consistent development setup across machines
+* Service discovery: App automatically connects to MongoDB using service name
+* Data persistence: Database survives container restarts
+* Easy debugging: Access both app logs and database directly
+
+
 

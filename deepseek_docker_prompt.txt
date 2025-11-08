@@ -1,0 +1,25 @@
+Task
+----
+Dockerize an application for local development using Dockerfile and docker-compose.yml.
+
+The environment must support:
+----
+Local development with hot-reload using Docker volumes so that source code changes are reflected instantly without rebuilding the image.
+
+A MongoDB service running in a separate container with appropriate exposed ports (e.g., 27017) for easy connection from the application.
+
+The main application container (e.g., Python FastAPI) must link with MongoDB via docker-compose networking.
+
+Ensure all environment variables (like MONGO_URI, ports, and service names) are configured correctly in both Dockerfile and docker-compose.
+
+Generate:
+----
+A Dockerfile optimized for local development (not production)
+
+A docker-compose.yml file linking app + MongoDB
+
+Explanatory comments for each section
+
+Optional .env example for environment variables
+
+Output clean, copy-paste ready code and short explanation.
