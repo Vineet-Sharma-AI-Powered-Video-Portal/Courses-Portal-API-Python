@@ -1,0 +1,52 @@
+[
+  {
+    "_id": "690e3aeba665142da640b72a",
+    "key": "[FCSNEW.NET] Udemy - AWS Certified Solutions Architect - Professional 2025 [NEW]",
+    "title": "AWS Certified Solutions Architect - Professional 2025 [NEW]",
+    "folderName": "[FCSNEW.NET] Udemy - AWS Certified Solutions Architect - Professional 2025 [NEW]",
+    "sizeBytes": 23831815667,
+    "courseDescription": "",
+    "courseDescriptionQandA": "",
+    "courseImg": "",
+    "courseThumb": "",
+    "sectionCount": 20,
+    "totalVideos": 368,
+    "isYouTube": false,
+    "youTubePlayListURL": "",
+    "courseAssets": [
+      {
+        "filename": "[CourseClub.Me].url",
+        "filetype": "url"
+      },
+      {
+        "filename": "[FCSNEW.NET].url",
+        "filetype": "url"
+      }
+    ],
+    "createdAt": "2025-11-07T18:31:07.065000",
+    "updatedAt": "2025-11-07T18:31:07.065000"
+  },
+  {
+    "_id": "690e3aeca665142da640b8af",
+    "key": "[FCSNEW.NET] Udemy - Beginner to Advanced MLOps on GCP-CICD, Kubernetes Jenkins",
+    "title": "Beginner to Advanced MLOps on GCP-CICD, Kubernetes Jenkins",
+    "folderName": "[FCSNEW.NET] Udemy - Beginner to Advanced MLOps on GCP-CICD, Kubernetes Jenkins",
+    "sizeBytes": 38547549770,
+    "courseDescription": "",
+    "courseDescriptionQandA": "",
+    "courseImg": "",
+    "courseThumb": "",
+    "sectionCount": 12,
+    "totalVideos": 112,
+    "isYouTube": false,
+    "youTubePlayListURL": "",
+    "courseAssets": [
+      {
+        "filename": "[FCSNEW.NET].url",
+        "filetype": "url"
+      }
+    ],
+    "createdAt": "2025-11-07T18:31:08.046000",
+    "updatedAt": "2025-11-07T18:31:08.046000"
+  }
+]
