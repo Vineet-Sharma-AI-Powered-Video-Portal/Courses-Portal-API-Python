@@ -64,3 +64,36 @@
 2025-11-08 08:34:30,517 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
 2025-11-08 08:34:30,627 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
 2025-11-08 08:34:30,678 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-08 08:44:59,525 - server - INFO - Shutting down Course Video API Server
+2025-11-08 08:44:59,527 - db.conn - INFO - MongoDB connection closed
+2025-11-08 08:45:02,838 - server - INFO - Starting Course Video API Server
+2025-11-08 08:45:02,866 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 08:45:02,868 - server - INFO - Successfully connected to MongoDB
+2025-11-08 08:45:02,870 - server - INFO - Database indexes ensured
+2025-11-08 08:45:30,458 - server - INFO - Shutting down Course Video API Server
+2025-11-08 08:45:30,460 - db.conn - INFO - MongoDB connection closed
+2025-11-08 08:46:31,608 - server - INFO - Starting Course Video API Server
+2025-11-08 08:46:31,622 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 08:46:31,624 - server - INFO - Successfully connected to MongoDB
+2025-11-08 08:46:31,629 - server - INFO - Database indexes ensured
+2025-11-08 08:50:05,838 - server - INFO - Shutting down Course Video API Server
+2025-11-08 08:50:05,840 - db.conn - INFO - MongoDB connection closed
+2025-11-08 08:50:20,404 - server - INFO - Starting Course Video API Server
+2025-11-08 08:50:20,421 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 08:50:20,422 - server - INFO - Successfully connected to MongoDB
+2025-11-08 08:50:20,423 - server - INFO - Database indexes ensured
+2025-11-08 08:51:53,176 - server - INFO - Shutting down Course Video API Server
+2025-11-08 08:51:53,178 - db.conn - INFO - MongoDB connection closed
+2025-11-08 08:51:54,130 - server - INFO - Starting Course Video API Server
+2025-11-08 08:51:54,145 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 08:51:54,146 - server - INFO - Successfully connected to MongoDB
+2025-11-08 08:51:54,148 - server - INFO - Database indexes ensured
+2025-11-08 08:52:08,900 - auth.service - ERROR - Invalid token: Signature verification failed
+2025-11-08 08:53:08,659 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-08 08:53:08,900 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-08 08:53:08,905 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-08 08:53:37,398 - auth.service - ERROR - Invalid token: Signature verification failed
+2025-11-08 08:56:44,020 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-08 08:56:44,158 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-08 08:56:44,164 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-08 08:57:31,179 - auth.service - ERROR - Invalid token: Signature verification failed

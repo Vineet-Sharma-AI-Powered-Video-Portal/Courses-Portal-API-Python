@@ -22,38 +22,41 @@ class AuthService:
             provider = profile_data.get("provider")
             provider_id = profile_data.get("id")
             
+            if not provider or not provider_id:
+                raise ValueError("Provider and provider_id are required")
+            
             # Check if user already exists
             existing_user = self.user_collection.find_one({
                 "provider": provider,
                 "provider_id": provider_id
             })
             
+            update_data = {
+                "name": profile_data.get("name", ""),
+                "first_name": profile_data.get("first_name", ""),
+                "last_name": profile_data.get("last_name", ""),
+                "picture": profile_data.get("picture", ""),
+                "locale": profile_data.get("locale", ""),
+                "last_login": datetime.utcnow(),
+                "updated_at": datetime.utcnow()
+            }
+            
             if existing_user:
                 # Update existing user
-                update_data = {
-                    "name": profile_data.get("name", existing_user.get("name")),
-                    "first_name": profile_data.get("first_name", existing_user.get("first_name")),
-                    "last_name": profile_data.get("last_name", existing_user.get("last_name")),
-                    "picture": profile_data.get("picture", existing_user.get("picture")),
-                    "locale": profile_data.get("locale", existing_user.get("locale")),
-                    "last_login": datetime.utcnow(),
-                    "updated_at": datetime.utcnow()
-                }
-                
                 self.user_collection.update_one(
                     {"_id": existing_user["_id"]},
                     {"$set": update_data}
                 )
                 
                 updated_user = self.user_collection.find_one({"_id": existing_user["_id"]})
-                logger.info(f"Updated user: {updated_user['email']}")
+                logger.info(f"Updated user: {updated_user.get('email', 'Unknown')}")
                 return UserModel.serialize_user(updated_user)
             else:
                 # Create new user
                 user_doc = UserModel.create_user(profile_data)
                 result = self.user_collection.insert_one(user_doc)
                 created_user = self.user_collection.find_one({"_id": result.inserted_id})
-                logger.info(f"Created new user: {created_user['email']}")
+                logger.info(f"Created new user: {created_user.get('email', 'Unknown')}")
                 return UserModel.serialize_user(created_user)
                 
         except Exception as e:
@@ -69,9 +72,12 @@ class AuthService:
             # Use string user ID for JWT subject
             user_id = str(user_data["_id"]) if "_id" in user_data else user_data.get("id")
             
+            if not user_id:
+                raise ValueError("User ID is required for token creation")
+            
             to_encode = {
                 "sub": user_id,
-                "email": user_data["email"],
+                "email": user_data.get("email", ""),
                 "is_admin": user_data.get("is_admin", False),
                 "exp": expire
             }
@@ -86,26 +92,33 @@ class AuthService:
     def verify_token(self, token: str) -> Optional[TokenData]:
         """Verify JWT token and return token data"""
         try:
+            if not token:
+                return None
+                
             payload = jwt.decode(token, self.secret_key, algorithms=[self.algorithm])
             user_id: str = payload.get("sub")
             email: str = payload.get("email")
             is_admin: bool = payload.get("is_admin", False)
             
-            if user_id is None or email is None:
+            if user_id is None:
                 return None
                 
             return TokenData(user_id=user_id, email=email, is_admin=is_admin)
+            
         except jwt.ExpiredSignatureError:
             logger.error("Token has expired")
             return None
-        except jwt.JWTError as e:
+        except jwt.InvalidTokenError as e:
             logger.error(f"Invalid token: {e}")
+            return None
+        except Exception as e:
+            logger.error(f"Token verification error: {e}")
             return None
 
     def get_user_by_id(self, user_id: str) -> Optional[Dict[str, Any]]:
         """Get user by ID"""
         try:
-            if not ObjectId.is_valid(user_id):
+            if not user_id or not ObjectId.is_valid(user_id):
                 return None
                 
             user = self.user_collection.find_one({"_id": ObjectId(user_id)})
@@ -113,43 +126,3 @@ class AuthService:
         except Exception as e:
             logger.error(f"Error getting user by ID: {e}")
             return None
-
-    # Add these methods for dependency injection compatibility
-    async def get_current_user(self, credentials):
-        """Wrapper for dependency compatibility"""
-        from fastapi.security import HTTPAuthorizationCredentials
-        from fastapi import HTTPException, status
-        
-        if not isinstance(credentials, HTTPAuthorizationCredentials):
-            raise HTTPException(
-                status_code=status.HTTP_401_UNAUTHORIZED,
-                detail="Invalid authentication credentials"
-            )
-        
-        token_data = self.verify_token(credentials.credentials)
-        if token_data is None:
-            raise HTTPException(
-                status_code=status.HTTP_401_UNAUTHORIZED,
-                detail="Invalid authentication credentials"
-            )
-        
-        user = self.get_user_by_id(token_data.user_id)
-        if user is None:
-            raise HTTPException(
-                status_code=status.HTTP_401_UNAUTHORIZED,
-                detail="User not found"
-            )
-        
-        return user
-
-    async def get_current_active_user(self, credentials):
-        """Wrapper for dependency compatibility"""
-        from fastapi import HTTPException
-        
-        user = await self.get_current_user(credentials)
-        if not user.get("is_active", True):
-            raise HTTPException(
-                status_code=status.HTTP_400_BAD_REQUEST,
-                detail="Inactive user"
-            )
-        return user
