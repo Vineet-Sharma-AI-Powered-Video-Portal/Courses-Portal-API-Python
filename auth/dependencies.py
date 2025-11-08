@@ -1,10 +1,13 @@
+import os
+from typing import Optional
 from fastapi import Depends, HTTPException, status
 from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
 
 from auth.service import AuthService
 from db.conn import get_database
 
-security = HTTPBearer()
+# Only auto-error if authentication is enabled
+security = HTTPBearer(auto_error=os.getenv("AUTH_ENABLED", "true").lower() == "true")
 
 def get_auth_service():
     db = get_database()
@@ -12,10 +15,28 @@ def get_auth_service():
     return AuthService(user_collection)
 
 async def get_current_user(
-    credentials: HTTPAuthorizationCredentials = Depends(security),
+    credentials: Optional[HTTPAuthorizationCredentials] = Depends(security),
     auth_service: AuthService = Depends(get_auth_service)
 ):
     """Dependency to get current user from JWT token"""
+    # If auth is disabled and no credentials provided, return dummy user
+    if not os.getenv("AUTH_ENABLED", "true").lower() == "true" and not credentials:
+        return {
+            "_id": "dummy-user-id",
+            "email": "dummy@example.com", 
+            "name": "Dummy User",
+            "is_active": True,
+            "is_admin": False,
+            "provider": "none"
+        }
+    
+    if not credentials:
+        raise HTTPException(
+            status_code=status.HTTP_401_UNAUTHORIZED,
+            detail="Authentication required",
+            headers={"WWW-Authenticate": "Bearer"},
+        )
+    
     token = credentials.credentials
     
     token_data = auth_service.verify_token(token)
