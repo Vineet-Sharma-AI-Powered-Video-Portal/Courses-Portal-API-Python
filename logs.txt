@@ -97,3 +97,234 @@
 2025-11-08 08:56:44,158 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
 2025-11-08 08:56:44,164 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
 2025-11-08 08:57:31,179 - auth.service - ERROR - Invalid token: Signature verification failed
+2025-11-08 09:23:53,767 - server - INFO - Starting Course Video API Server
+2025-11-08 09:23:53,782 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 09:23:53,784 - server - INFO - Successfully connected to MongoDB
+2025-11-08 09:23:53,787 - server - INFO - Database indexes ensured
+2025-11-08 09:24:37,390 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-08 09:24:37,520 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-08 09:24:37,524 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-08 09:33:04,567 - services.course_service - INFO - Retrieved 47 courses
+2025-11-08 09:33:15,153 - server - INFO - Shutting down Course Video API Server
+2025-11-08 09:33:15,155 - db.conn - INFO - MongoDB connection closed
+2025-11-08 09:33:16,120 - server - INFO - Starting Course Video API Server
+2025-11-08 09:33:16,129 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 09:33:16,130 - server - INFO - Successfully connected to MongoDB
+2025-11-08 09:33:16,132 - server - INFO - Database indexes ensured
+2025-11-08 09:34:05,923 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-08 09:34:06,049 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-08 09:34:06,054 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-08 09:37:13,900 - server - INFO - Shutting down Course Video API Server
+2025-11-08 09:37:13,903 - db.conn - INFO - MongoDB connection closed
+2025-11-08 09:37:14,994 - server - INFO - Starting Course Video API Server
+2025-11-08 09:37:15,007 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 09:37:15,008 - server - INFO - Successfully connected to MongoDB
+2025-11-08 09:37:15,011 - server - INFO - Database indexes ensured
+2025-11-08 09:38:26,898 - services.course_content_service - INFO - Retrieved 100 course contents
+2025-11-08 09:39:25,284 - server - INFO - Shutting down Course Video API Server
+2025-11-08 09:39:25,286 - db.conn - INFO - MongoDB connection closed
+2025-11-08 09:39:26,281 - server - INFO - Starting Course Video API Server
+2025-11-08 09:39:26,300 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 09:39:26,300 - server - INFO - Successfully connected to MongoDB
+2025-11-08 09:39:26,302 - server - INFO - Database indexes ensured
+2025-11-08 09:39:36,432 - server - INFO - Shutting down Course Video API Server
+2025-11-08 09:39:36,434 - db.conn - INFO - MongoDB connection closed
+2025-11-08 09:39:40,738 - server - INFO - Starting Course Video API Server
+2025-11-08 09:39:40,752 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 09:39:40,753 - server - INFO - Successfully connected to MongoDB
+2025-11-08 09:39:40,758 - server - INFO - Database indexes ensured
+2025-11-08 09:41:26,138 - server - INFO - Shutting down Course Video API Server
+2025-11-08 09:41:26,141 - db.conn - INFO - MongoDB connection closed
+2025-11-08 09:41:45,888 - server - INFO - Starting Course Video API Server
+2025-11-08 09:41:45,901 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 09:41:45,902 - server - INFO - Successfully connected to MongoDB
+2025-11-08 09:41:45,905 - server - INFO - Database indexes ensured
+2025-11-08 09:41:50,921 - server - INFO - Shutting down Course Video API Server
+2025-11-08 09:41:50,922 - db.conn - INFO - MongoDB connection closed
+2025-11-08 09:41:52,018 - server - INFO - Starting Course Video API Server
+2025-11-08 09:41:52,029 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 09:41:52,033 - server - INFO - Successfully connected to MongoDB
+2025-11-08 09:41:52,034 - server - INFO - Database indexes ensured
+2025-11-08 09:46:05,248 - server - INFO - Shutting down Course Video API Server
+2025-11-08 09:46:05,250 - db.conn - INFO - MongoDB connection closed
+2025-11-08 09:46:06,226 - server - INFO - Starting Course Video API Server
+2025-11-08 09:46:06,236 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 09:46:06,237 - server - INFO - Successfully connected to MongoDB
+2025-11-08 09:46:06,239 - server - INFO - Database indexes ensured
+2025-11-08 09:48:59,010 - server - INFO - Shutting down Course Video API Server
+2025-11-08 09:48:59,011 - db.conn - INFO - MongoDB connection closed
+2025-11-08 09:49:23,994 - server - INFO - Starting Course Video API Server
+2025-11-08 09:49:24,007 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 09:49:24,009 - server - INFO - Successfully connected to MongoDB
+2025-11-08 09:49:24,012 - server - INFO - Database indexes ensured
+2025-11-08 09:49:30,570 - services.course_service - INFO - Retrieved 47 courses
+2025-11-08 09:49:45,478 - server - INFO - Shutting down Course Video API Server
+2025-11-08 09:49:45,480 - db.conn - INFO - MongoDB connection closed
+2025-11-08 09:49:46,096 - server - INFO - Starting Course Video API Server
+2025-11-08 09:49:46,105 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 09:49:46,106 - server - INFO - Successfully connected to MongoDB
+2025-11-08 09:49:46,108 - server - INFO - Database indexes ensured
+2025-11-08 09:49:51,355 - services.course_service - INFO - Retrieved 47 courses
+2025-11-08 09:49:52,905 - services.course_service - INFO - Retrieved 47 courses
+2025-11-08 09:50:06,057 - services.course_service - INFO - Retrieved 47 courses
+2025-11-08 09:50:43,560 - server - INFO - Shutting down Course Video API Server
+2025-11-08 09:50:43,562 - db.conn - INFO - MongoDB connection closed
+2025-11-08 09:50:44,257 - server - INFO - Starting Course Video API Server
+2025-11-08 09:50:44,269 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 09:50:44,270 - server - INFO - Successfully connected to MongoDB
+2025-11-08 09:50:44,273 - server - INFO - Database indexes ensured
+2025-11-08 09:58:23,922 - services.course_service - INFO - Retrieved 47 courses
+2025-11-08 09:58:53,529 - services.course_service - INFO - Retrieved 47 courses
+2025-11-08 09:59:35,118 - services.course_service - INFO - Retrieved 47 courses
+2025-11-08 10:00:32,608 - server - INFO - Shutting down Course Video API Server
+2025-11-08 10:00:32,610 - db.conn - INFO - MongoDB connection closed
+2025-11-08 10:00:33,604 - server - INFO - Starting Course Video API Server
+2025-11-08 10:00:33,615 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 10:00:33,616 - server - INFO - Successfully connected to MongoDB
+2025-11-08 10:00:33,617 - server - INFO - Database indexes ensured
+2025-11-08 10:00:52,671 - server - INFO - Shutting down Course Video API Server
+2025-11-08 10:00:52,677 - db.conn - INFO - MongoDB connection closed
+2025-11-08 10:00:53,742 - server - INFO - Starting Course Video API Server
+2025-11-08 10:00:53,753 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 10:00:53,754 - server - INFO - Successfully connected to MongoDB
+2025-11-08 10:00:53,755 - server - INFO - Database indexes ensured
+2025-11-08 10:01:40,123 - services.course_service - INFO - Retrieved 47 courses
+2025-11-08 10:02:00,429 - services.course_service - INFO - Retrieved 47 courses
+2025-11-08 10:02:13,930 - services.course_content_service - INFO - Retrieved 100 course contents
+2025-11-08 10:02:51,000 - services.course_content_service - INFO - Retrieved 100 course contents
+2025-11-08 10:03:03,748 - server - INFO - Shutting down Course Video API Server
+2025-11-08 10:03:03,750 - db.conn - INFO - MongoDB connection closed
+2025-11-08 10:03:04,538 - server - INFO - Starting Course Video API Server
+2025-11-08 10:03:04,552 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 10:03:04,554 - server - INFO - Successfully connected to MongoDB
+2025-11-08 10:03:04,556 - server - INFO - Database indexes ensured
+2025-11-08 10:03:33,236 - server - INFO - Shutting down Course Video API Server
+2025-11-08 10:03:33,238 - db.conn - INFO - MongoDB connection closed
+2025-11-08 10:03:34,187 - server - INFO - Starting Course Video API Server
+2025-11-08 10:03:34,197 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 10:03:34,198 - server - INFO - Successfully connected to MongoDB
+2025-11-08 10:03:34,200 - server - INFO - Database indexes ensured
+2025-11-08 10:04:35,170 - auth.service - ERROR - Token has expired
+2025-11-08 10:04:53,412 - auth.service - ERROR - Token has expired
+2025-11-08 10:05:15,438 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-08 10:05:15,686 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-08 10:05:15,690 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-08 10:05:37,004 - services.course_service - INFO - Retrieved 47 courses
+2025-11-08 10:05:59,625 - services.course_content_service - INFO - Retrieved 100 course contents
+2025-11-08 10:06:12,575 - services.course_section_assets_service - INFO - Retrieved 100 course section assets
+2025-11-08 10:13:10,055 - server - INFO - Shutting down Course Video API Server
+2025-11-08 10:13:10,056 - db.conn - INFO - MongoDB connection closed
+2025-11-08 10:34:48,088 - server - INFO - Starting Course Video API Server
+2025-11-08 10:34:48,088 - server - WARNING - 🔓 Authentication is DISABLED - all routes are publicly accessible
+2025-11-08 10:34:48,101 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 10:34:48,102 - server - INFO - Successfully connected to MongoDB
+2025-11-08 10:34:48,105 - server - INFO - Database indexes ensured
+2025-11-08 10:35:17,143 - services.course_service - INFO - Retrieved 0 courses
+2025-11-08 10:35:30,540 - server - INFO - Shutting down Course Video API Server
+2025-11-08 10:35:30,541 - db.conn - INFO - MongoDB connection closed
+2025-11-08 10:35:31,275 - server - INFO - Starting Course Video API Server
+2025-11-08 10:35:31,275 - server - WARNING - 🔓 Authentication is DISABLED - all routes are publicly accessible
+2025-11-08 10:35:31,287 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 10:35:31,288 - server - INFO - Successfully connected to MongoDB
+2025-11-08 10:35:31,290 - server - INFO - Database indexes ensured
+2025-11-08 10:35:33,616 - services.course_service - INFO - Retrieved 47 courses
+2025-11-08 10:35:57,158 - server - INFO - Shutting down Course Video API Server
+2025-11-08 10:35:57,160 - db.conn - INFO - MongoDB connection closed
+2025-11-08 10:35:59,659 - server - INFO - Starting Course Video API Server
+2025-11-08 10:35:59,660 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-08 10:35:59,682 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 10:35:59,683 - server - INFO - Successfully connected to MongoDB
+2025-11-08 10:35:59,688 - server - INFO - Database indexes ensured
+2025-11-08 10:36:25,863 - server - INFO - Shutting down Course Video API Server
+2025-11-08 10:36:25,864 - db.conn - INFO - MongoDB connection closed
+2025-11-08 10:36:28,302 - server - INFO - Starting Course Video API Server
+2025-11-08 10:36:28,302 - server - WARNING - 🔓 Authentication is DISABLED - all routes are publicly accessible
+2025-11-08 10:36:28,329 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 10:36:28,330 - server - INFO - Successfully connected to MongoDB
+2025-11-08 10:36:28,332 - server - INFO - Database indexes ensured
+2025-11-08 10:36:31,971 - services.course_service - INFO - Retrieved 47 courses
+2025-11-08 10:37:05,834 - server - INFO - Shutting down Course Video API Server
+2025-11-08 10:37:05,837 - db.conn - INFO - MongoDB connection closed
+2025-11-08 10:37:06,889 - server - INFO - Starting Course Video API Server
+2025-11-08 10:37:06,889 - server - WARNING - 🔓 Authentication is DISABLED - all routes are publicly accessible
+2025-11-08 10:37:06,900 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 10:37:06,902 - server - INFO - Successfully connected to MongoDB
+2025-11-08 10:37:06,904 - server - INFO - Database indexes ensured
+2025-11-08 10:37:26,160 - server - INFO - Shutting down Course Video API Server
+2025-11-08 10:37:26,162 - db.conn - INFO - MongoDB connection closed
+2025-11-08 10:37:27,053 - server - INFO - Starting Course Video API Server
+2025-11-08 10:37:27,053 - server - WARNING - 🔓 Authentication is DISABLED - all routes are publicly accessible
+2025-11-08 10:37:27,065 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 10:37:27,066 - server - INFO - Successfully connected to MongoDB
+2025-11-08 10:37:27,068 - server - INFO - Database indexes ensured
+2025-11-08 10:37:40,509 - server - INFO - Shutting down Course Video API Server
+2025-11-08 10:37:40,511 - db.conn - INFO - MongoDB connection closed
+2025-11-08 10:37:41,156 - server - INFO - Starting Course Video API Server
+2025-11-08 10:37:41,156 - server - WARNING - 🔓 Authentication is DISABLED - all routes are publicly accessible
+2025-11-08 10:37:41,170 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 10:37:41,172 - server - INFO - Successfully connected to MongoDB
+2025-11-08 10:37:41,175 - server - INFO - Database indexes ensured
+2025-11-08 10:37:58,727 - server - INFO - Shutting down Course Video API Server
+2025-11-08 10:37:58,729 - db.conn - INFO - MongoDB connection closed
+2025-11-08 10:38:05,132 - server - INFO - Starting Course Video API Server
+2025-11-08 10:38:05,132 - server - WARNING - 🔓 Authentication is DISABLED - all routes are publicly accessible
+2025-11-08 10:38:05,146 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 10:38:05,148 - server - INFO - Successfully connected to MongoDB
+2025-11-08 10:38:05,150 - server - INFO - Database indexes ensured
+2025-11-08 10:38:13,580 - services.course_service - INFO - Retrieved 47 courses
+2025-11-08 10:38:14,992 - services.course_service - INFO - Retrieved 47 courses
+2025-11-08 10:38:25,862 - services.course_content_service - INFO - Retrieved 100 course contents
+2025-11-08 10:38:54,153 - services.course_section_assets_service - INFO - Retrieved 100 course section assets
+2025-11-08 10:38:59,508 - server - INFO - Shutting down Course Video API Server
+2025-11-08 10:38:59,511 - db.conn - INFO - MongoDB connection closed
+2025-11-08 10:39:28,414 - server - INFO - Starting Course Video API Server
+2025-11-08 10:39:28,414 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-08 10:39:28,427 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 10:39:28,428 - server - INFO - Successfully connected to MongoDB
+2025-11-08 10:39:28,431 - server - INFO - Database indexes ensured
+2025-11-08 10:40:33,219 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-08 10:40:33,339 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-08 10:40:33,344 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-08 10:41:03,729 - server - INFO - Shutting down Course Video API Server
+2025-11-08 10:41:03,732 - db.conn - INFO - MongoDB connection closed
+2025-11-08 10:41:06,253 - server - INFO - Starting Course Video API Server
+2025-11-08 10:41:06,253 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-08 10:41:06,284 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 10:41:06,285 - server - INFO - Successfully connected to MongoDB
+2025-11-08 10:41:06,287 - server - INFO - Database indexes ensured
+2025-11-08 10:41:26,056 - services.course_service - INFO - Retrieved 47 courses
+2025-11-08 10:41:39,754 - services.course_content_service - INFO - Retrieved 100 course contents
+2025-11-08 10:41:50,381 - services.course_section_assets_service - INFO - Retrieved 100 course section assets
+2025-11-08 10:53:01,799 - server - INFO - Shutting down Course Video API Server
+2025-11-08 10:53:01,801 - db.conn - INFO - MongoDB connection closed
+2025-11-08 05:24:36,689 - server - INFO - Starting Course Video API Server
+2025-11-08 05:24:36,691 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-08 05:24:36,715 - db.conn - INFO - Successfully connected to database: course_video_portal
+2025-11-08 05:24:36,718 - server - INFO - Successfully connected to MongoDB
+2025-11-08 05:24:36,812 - server - INFO - Database indexes ensured
+2025-11-08 05:25:28,233 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-08 05:25:29,108 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-08 05:25:29,121 - auth.service - INFO - Created new user: m.vineetsharma@gmail.com
+2025-11-08 05:25:48,390 - services.course_service - INFO - Retrieved 0 courses
+2025-11-08 05:26:42,876 - server - INFO - Shutting down Course Video API Server
+2025-11-08 05:26:42,881 - db.conn - INFO - MongoDB connection closed
+2025-11-08 05:26:44,780 - server - INFO - Starting Course Video API Server
+2025-11-08 05:26:44,781 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-08 05:26:44,799 - db.conn - INFO - Successfully connected to database: course_video_portal
+2025-11-08 05:26:44,803 - server - INFO - Successfully connected to MongoDB
+2025-11-08 05:26:44,809 - server - INFO - Database indexes ensured
+2025-11-08 05:27:06,196 - services.course_content_service - INFO - Retrieved 0 course contents
+2025-11-08 05:28:55,757 - services.course_content_service - INFO - Retrieved 0 course contents
+2025-11-08 05:29:01,096 - server - INFO - Shutting down Course Video API Server
+2025-11-08 05:29:01,100 - db.conn - INFO - MongoDB connection closed
+2025-11-08 05:29:22,361 - server - INFO - Starting Course Video API Server
+2025-11-08 05:29:22,361 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-08 05:29:22,377 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 05:29:22,381 - server - INFO - Successfully connected to MongoDB
+2025-11-08 05:29:22,389 - server - INFO - Database indexes ensured
+2025-11-08 05:29:54,361 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-08 05:29:54,874 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-08 05:29:54,883 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-08 05:30:32,813 - services.course_service - INFO - Retrieved 47 courses
+2025-11-08 05:30:48,359 - services.course_content_service - INFO - Retrieved 100 course contents
+2025-11-08 05:31:07,586 - services.course_section_assets_service - INFO - Retrieved 100 course section assets

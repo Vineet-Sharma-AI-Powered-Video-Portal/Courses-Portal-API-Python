@@ -125,3 +125,38 @@ from auth.dependencies import get_current_active_user
 async def protected_route(current_user: dict = Depends(get_current_active_user)):
     return {"message": "This is protected", "user": current_user}
 ```
+
+# Authentication Feature Flag
+## Enable/Disable Authentication in .env
+```
+AUTH_ENABLED=true
+```
+
+## Test the Feature
+Check authentication status:
+```
+bash
+curl http://localhost:8000/api/v1/auth/status
+```
+### 1. With AUTH_ENABLED=true:
+* All routes require JWT tokens
+* OAuth endpoints work normally
+* Unauthorized requests get 401 errors
+
+### 2. With AUTH_ENABLED=false:
+* All routes are publicly accessible
+* OAuth endpoints return "Authentication is disabled" message
+* Dummy user is automatically provided to routes
+
+## Key Features
+✅ Environment-controlled: Toggle auth with AUTH_ENABLED environment variable
+
+✅ Backward compatible: All existing code works without changes
+
+✅ Smart dependencies: Routes automatically adapt to auth setting
+
+✅ Informative: API docs and responses show current auth status
+
+✅ Secure defaults: Authentication enabled by default
+
+✅ No code changes: Just update .env file to toggle
