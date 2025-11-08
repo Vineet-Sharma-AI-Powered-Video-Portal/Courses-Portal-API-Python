@@ -14,7 +14,7 @@ services:
       - ./logs.txt:/app/logs.txt  # Mount log file
     environment:
       - MONGO_URI=mongodb://host.docker.internal:27017
-      - MONGO_DB=course_video_portal
+      - MONGO_DB=courseScanner
       - LOG_LEVEL=INFO
       - JWT_SECRET_KEY=your-super-secret-jwt-key-change-in-production
       - GOOGLE_OAUTH_CLIENT_ID=${GOOGLE_OAUTH_CLIENT_ID}
