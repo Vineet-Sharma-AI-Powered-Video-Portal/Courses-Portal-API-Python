@@ -1,0 +1,2 @@
+2025-11-08 00:16:55,317 - services.course_service - INFO - Retrieved 47 courses
+2025-11-08 00:17:09,038 - services.course_service - INFO - Retrieved 2 courses
