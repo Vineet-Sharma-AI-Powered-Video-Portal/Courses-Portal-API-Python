@@ -1,0 +1,55 @@
+from typing import Optional, Dict, Any
+from datetime import datetime
+from bson import ObjectId
+
+class UserModel:
+    @staticmethod
+    def create_user(profile_data: Dict[str, Any]) -> Dict[str, Any]:
+        """Create a new user document from social auth profile"""
+        now = datetime.utcnow()
+        
+        user = {
+            "provider": profile_data.get("provider", ""),
+            "provider_id": profile_data.get("id", ""),
+            "email": profile_data.get("email", ""),
+            "name": profile_data.get("name", ""),
+            "first_name": profile_data.get("first_name", ""),
+            "last_name": profile_data.get("last_name", ""),
+            "picture": profile_data.get("picture", ""),
+            "locale": profile_data.get("locale", ""),
+            "is_active": True,
+            "is_admin": False,
+            "last_login": now,
+            "created_at": now,
+            "updated_at": now
+        }
+        
+        return user
+    
+    @staticmethod
+    def serialize_user(user_doc: Dict[str, Any]) -> Dict[str, Any]:
+        """Serialize user document for API response"""
+        if not user_doc:
+            return None
+        
+        serialized = user_doc.copy()
+        
+        # Convert ObjectId to string
+        if "_id" in serialized:
+            serialized["_id"] = str(serialized["_id"])
+        
+        # Convert datetime to ISO format strings
+        for date_field in ["last_login", "created_at", "updated_at"]:
+            if date_field in serialized and isinstance(serialized[date_field], datetime):
+                serialized[date_field] = serialized[date_field].isoformat()
+        
+        # Remove sensitive fields
+        serialized.pop("provider_id", None)
+        
+        return serialized
+
+class TokenData:
+    def __init__(self, user_id: str, email: str, is_admin: bool = False):
+        self.user_id = user_id
+        self.email = email
+        self.is_admin = is_admin

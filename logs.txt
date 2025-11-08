@@ -1,0 +1,66 @@
+2025-11-08 07:30:56,427 - server - INFO - Starting Course Video API Server
+2025-11-08 07:30:56,438 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 07:30:56,438 - server - INFO - Successfully connected to MongoDB
+2025-11-08 07:34:48,848 - services.course_service - INFO - Retrieved 1 courses
+2025-11-08 07:34:56,645 - services.course_service - INFO - Retrieved 5 courses
+2025-11-08 07:38:29,670 - server - INFO - Shutting down Course Video API Server
+2025-11-08 07:38:29,672 - db.conn - INFO - MongoDB connection closed
+2025-11-08 07:38:30,828 - server - INFO - Starting Course Video API Server
+2025-11-08 07:38:30,849 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 07:38:30,850 - server - INFO - Successfully connected to MongoDB
+2025-11-08 07:39:02,855 - server - INFO - Shutting down Course Video API Server
+2025-11-08 07:39:02,858 - db.conn - INFO - MongoDB connection closed
+2025-11-08 07:39:03,911 - server - INFO - Starting Course Video API Server
+2025-11-08 07:39:03,930 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 07:39:03,931 - server - INFO - Successfully connected to MongoDB
+2025-11-08 07:39:42,152 - server - INFO - Shutting down Course Video API Server
+2025-11-08 07:39:42,155 - db.conn - INFO - MongoDB connection closed
+2025-11-08 07:39:43,022 - server - INFO - Starting Course Video API Server
+2025-11-08 07:39:43,034 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 07:39:43,036 - server - INFO - Successfully connected to MongoDB
+2025-11-08 07:41:07,597 - server - INFO - Shutting down Course Video API Server
+2025-11-08 07:41:07,598 - db.conn - INFO - MongoDB connection closed
+2025-11-08 07:41:08,627 - server - INFO - Starting Course Video API Server
+2025-11-08 07:41:08,641 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 07:41:08,645 - server - INFO - Successfully connected to MongoDB
+2025-11-08 07:41:45,672 - server - INFO - Shutting down Course Video API Server
+2025-11-08 07:41:45,674 - db.conn - INFO - MongoDB connection closed
+2025-11-08 07:41:46,827 - server - INFO - Starting Course Video API Server
+2025-11-08 07:41:46,839 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 07:41:46,840 - server - INFO - Successfully connected to MongoDB
+2025-11-08 07:42:24,056 - server - INFO - Shutting down Course Video API Server
+2025-11-08 07:42:24,058 - db.conn - INFO - MongoDB connection closed
+2025-11-08 08:02:30,051 - server - INFO - Starting Course Video API Server
+2025-11-08 08:03:00,248 - db.conn - ERROR - Error connecting to MongoDB: host.docker.internal:27017: [Errno -2] Name or service not known, Timeout: 30s, Topology Description: <TopologyDescription id: 690eabbeb419f8ca8db61abd, topology_type: Unknown, servers: [<ServerDescription ('host.docker.internal', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('host.docker.internal:27017: [Errno -2] Name or service not known')>]>
+2025-11-08 08:03:00,249 - server - WARNING - Failed to connect to MongoDB (attempt 1/5): host.docker.internal:27017: [Errno -2] Name or service not known, Timeout: 30s, Topology Description: <TopologyDescription id: 690eabbeb419f8ca8db61abd, topology_type: Unknown, servers: [<ServerDescription ('host.docker.internal', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('host.docker.internal:27017: [Errno -2] Name or service not known')>]>
+2025-11-08 08:03:00,249 - server - INFO - Retrying in 3 seconds...
+2025-11-08 08:03:33,489 - server - WARNING - Failed to connect to MongoDB (attempt 2/5): host.docker.internal:27017: [Errno -2] Name or service not known, Timeout: 30s, Topology Description: <TopologyDescription id: 690eabbeb419f8ca8db61abd, topology_type: Unknown, servers: [<ServerDescription ('host.docker.internal', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('host.docker.internal:27017: [Errno -2] Name or service not known')>]>
+2025-11-08 08:03:33,490 - server - INFO - Retrying in 3 seconds...
+2025-11-08 08:04:06,545 - server - WARNING - Failed to connect to MongoDB (attempt 3/5): host.docker.internal:27017: [Errno -2] Name or service not known, Timeout: 30s, Topology Description: <TopologyDescription id: 690eabbeb419f8ca8db61abd, topology_type: Unknown, servers: [<ServerDescription ('host.docker.internal', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('host.docker.internal:27017: [Errno -2] Name or service not known')>]>
+2025-11-08 08:04:06,546 - server - INFO - Retrying in 3 seconds...
+2025-11-08 08:04:39,588 - server - WARNING - Failed to connect to MongoDB (attempt 4/5): host.docker.internal:27017: [Errno -2] Name or service not known, Timeout: 30s, Topology Description: <TopologyDescription id: 690eabbeb419f8ca8db61abd, topology_type: Unknown, servers: [<ServerDescription ('host.docker.internal', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('host.docker.internal:27017: [Errno -2] Name or service not known')>]>
+2025-11-08 08:04:39,588 - server - INFO - Retrying in 3 seconds...
+2025-11-08 08:05:12,833 - server - ERROR - Failed to connect to MongoDB after 5 attempts: host.docker.internal:27017: [Errno -2] Name or service not known, Timeout: 30s, Topology Description: <TopologyDescription id: 690eabbeb419f8ca8db61abd, topology_type: Unknown, servers: [<ServerDescription ('host.docker.internal', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('host.docker.internal:27017: [Errno -2] Name or service not known')>]>
+2025-11-08 08:05:12,834 - server - INFO - Application starting without database connection
+2025-11-08 08:05:13,036 - server - INFO - Shutting down Course Video API Server
+2025-11-08 08:05:13,036 - db.conn - INFO - MongoDB connection closed
+2025-11-08 08:05:18,818 - server - INFO - Starting Course Video API Server
+2025-11-08 08:05:18,829 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 08:05:18,832 - server - INFO - Successfully connected to MongoDB
+2025-11-08 08:05:18,953 - server - INFO - Database indexes ensured
+2025-11-08 08:08:06,888 - services.course_service - INFO - Retrieved 47 courses
+2025-11-08 08:08:20,292 - services.course_service - INFO - Retrieved 1 courses
+2025-11-08 08:09:57,057 - services.course_service - INFO - Retrieved 47 courses
+2025-11-08 08:14:37,361 - services.course_service - INFO - Retrieved 1 courses
+2025-11-08 08:33:19,158 - server - INFO - Shutting down Course Video API Server
+2025-11-08 08:33:19,179 - db.conn - INFO - MongoDB connection closed
+2025-11-08 08:33:29,374 - server - INFO - Starting Course Video API Server
+2025-11-08 08:33:29,395 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 08:33:29,397 - server - INFO - Successfully connected to MongoDB
+2025-11-08 08:33:29,402 - server - INFO - Database indexes ensured
+2025-11-08 08:33:54,599 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-08 08:33:54,722 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-08 08:33:54,739 - auth.service - INFO - Created new user: m.vineetsharma@gmail.com
+2025-11-08 08:34:30,517 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-08 08:34:30,627 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-08 08:34:30,678 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
