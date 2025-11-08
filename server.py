@@ -6,7 +6,7 @@ import time
 from dotenv import load_dotenv
 
 from db.conn import get_database, close_connection
-
+from auth.config import is_auth_enabled
 
 # Load environment variables
 load_dotenv()
@@ -25,7 +25,8 @@ logger = logging.getLogger(__name__)
 
 app = FastAPI(
     title="Course Video Portal API",
-    description="A FastAPI backend for course video portal with MongoDB and Social Auth",
+    description="A FastAPI backend for course video portal with MongoDB and Social Auth" + 
+                (" (Authentication: ENABLED)" if is_auth_enabled() else " (Authentication: DISABLED)"),
     version="1.0.0",
 )
 
@@ -42,6 +43,12 @@ app.add_middleware(
 async def startup_event():
     """Initialize database connection on startup with retry logic"""
     logger.info("Starting Course Video API Server")
+    
+    # Log authentication status
+    if is_auth_enabled():
+        logger.info("🔐 Authentication is ENABLED")
+    else:
+        logger.warning("🔓 Authentication is DISABLED - all routes are publicly accessible")
     
     max_retries = 5
     retry_delay = 3  # seconds
@@ -85,19 +92,30 @@ app.include_router(auth_router, prefix="/api/v1", tags=["authentication"])
 
 @app.get("/")
 async def root():
-    return {"message": "Course Video Portal API", "status": "running"}
+    auth_status = "enabled" if is_auth_enabled() else "disabled"
+    return {
+        "message": "Course Video Portal API", 
+        "status": "running",
+        "authentication": auth_status
+    }
 
 @app.get("/health")
 async def health_check():
     try:
         db = get_database()
         db.command('ping')
-        return {"status": "healthy", "database": "connected"}
+        return {
+            "status": "healthy", 
+            "database": "connected",
+            "authentication": "enabled" if is_auth_enabled() else "disabled"
+        }
     except Exception as e:
-        return {"status": "unhealthy", "database": "disconnected", "error": str(e)}
-
-# Keep authentication endpoints public (they're already in auth router)
-# All other endpoints in courses, course-contents, course-section-assets are now protected
+        return {
+            "status": "unhealthy", 
+            "database": "disconnected", 
+            "error": str(e),
+            "authentication": "enabled" if is_auth_enabled() else "disabled"
+        }
 
 if __name__ == "__main__":
     import uvicorn

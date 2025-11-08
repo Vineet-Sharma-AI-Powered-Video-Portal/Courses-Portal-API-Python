@@ -20,6 +20,7 @@ services:
       - GOOGLE_OAUTH_CLIENT_ID=${GOOGLE_OAUTH_CLIENT_ID}
       - GOOGLE_OAUTH_CLIENT_SECRET=${GOOGLE_OAUTH_CLIENT_SECRET}
       - GOOGLE_OAUTH_REDIRECT_URI=http://localhost:8000/api/v1/auth/google/callback
+      - AUTH_ENABLED=${AUTH_ENABLED:-true}  # Default to true if not set
     extra_hosts:
       - "host.docker.internal:host-gateway"  # Enable host machine access
     networks:

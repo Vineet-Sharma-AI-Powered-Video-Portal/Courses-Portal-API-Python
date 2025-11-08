@@ -3,7 +3,7 @@ from typing import List, Dict, Any
 
 from db.conn import get_database
 from services.course_content_service import CourseContentService
-from auth.dependencies import get_current_active_user
+from auth.config import get_optional_user
 
 router = APIRouter()
 
@@ -17,7 +17,7 @@ async def get_course_contents(
     skip: int = Query(0, ge=0),
     limit: int = Query(100, ge=1, le=1000),
     service: CourseContentService = Depends(get_course_content_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(get_optional_user)
 ):
     return service.get_all_contents(skip=skip, limit=limit)
 
@@ -25,7 +25,7 @@ async def get_course_contents(
 async def get_course_content(
     content_id: str,
     service: CourseContentService = Depends(get_course_content_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(get_optional_user)
 ):
     content = service.get_content_by_id(content_id)
     if not content:
@@ -36,7 +36,7 @@ async def get_course_content(
 async def get_contents_by_course(
     course_id: str,
     service: CourseContentService = Depends(get_course_content_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(get_optional_user)
 ):
     return service.get_contents_by_course(course_id)
 
@@ -44,7 +44,7 @@ async def get_contents_by_course(
 async def create_course_content(
     content_data: Dict[str, Any],
     service: CourseContentService = Depends(get_course_content_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(get_optional_user)
 ):
     try:
         return service.create_content(content_data)
@@ -56,7 +56,7 @@ async def update_course_content(
     content_id: str,
     content_data: Dict[str, Any],
     service: CourseContentService = Depends(get_course_content_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(get_optional_user)
 ):
     updated_content = service.update_content(content_id, content_data)
     if not updated_content:
@@ -67,7 +67,7 @@ async def update_course_content(
 async def delete_course_content(
     content_id: str,
     service: CourseContentService = Depends(get_course_content_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(get_optional_user)
 ):
     deleted = service.delete_content(content_id)
     if not deleted:

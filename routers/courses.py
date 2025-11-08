@@ -3,7 +3,7 @@ from typing import List, Dict, Any
 
 from db.conn import get_database
 from services.course_service import CourseService
-from auth.dependencies import get_current_active_user
+from auth.config import get_optional_user
 
 router = APIRouter()
 
@@ -17,7 +17,7 @@ async def get_courses(
     skip: int = Query(0, ge=0),
     limit: int = Query(100, ge=1, le=1000),
     service: CourseService = Depends(get_course_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(get_optional_user)
 ):
     return service.get_all_courses(skip=skip, limit=limit)
 
@@ -25,7 +25,7 @@ async def get_courses(
 async def get_course(
     course_id: str,
     service: CourseService = Depends(get_course_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(get_optional_user)
 ):
     course = service.get_course_by_id(course_id)
     if not course:
@@ -36,7 +36,7 @@ async def get_course(
 async def create_course(
     course_data: Dict[str, Any],
     service: CourseService = Depends(get_course_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(get_optional_user)
 ):
     try:
         return service.create_course(course_data)
@@ -48,7 +48,7 @@ async def update_course(
     course_id: str,
     course_data: Dict[str, Any],
     service: CourseService = Depends(get_course_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(get_optional_user)
 ):
     updated_course = service.update_course(course_id, course_data)
     if not updated_course:
@@ -59,7 +59,7 @@ async def update_course(
 async def delete_course(
     course_id: str,
     service: CourseService = Depends(get_course_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(get_optional_user)
 ):
     deleted = service.delete_course(course_id)
     if not deleted:
@@ -70,6 +70,6 @@ async def delete_course(
 async def search_courses(
     query: str,
     service: CourseService = Depends(get_course_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(get_optional_user)
 ):
     return service.search_courses(query)

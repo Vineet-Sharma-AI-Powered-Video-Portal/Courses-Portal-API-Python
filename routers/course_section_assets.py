@@ -3,7 +3,7 @@ from typing import List, Dict, Any
 
 from db.conn import get_database
 from services.course_section_assets_service import CourseSectionAssetsService
-from auth.dependencies import get_current_active_user
+from auth.config import get_optional_user
 
 router = APIRouter()
 
@@ -17,7 +17,7 @@ async def get_course_section_assets(
     skip: int = Query(0, ge=0),
     limit: int = Query(100, ge=1, le=1000),
     service: CourseSectionAssetsService = Depends(get_course_section_assets_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(get_optional_user)
 ):
     return service.get_all_assets(skip=skip, limit=limit)
 
@@ -25,7 +25,7 @@ async def get_course_section_assets(
 async def get_course_section_assets_by_id(
     assets_id: str,
     service: CourseSectionAssetsService = Depends(get_course_section_assets_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(get_optional_user)
 ):
     assets = service.get_assets_by_id(assets_id)
     if not assets:
@@ -36,7 +36,7 @@ async def get_course_section_assets_by_id(
 async def get_section_assets_by_course(
     course_id: str,
     service: CourseSectionAssetsService = Depends(get_course_section_assets_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(get_optional_user)
 ):
     return service.get_assets_by_course(course_id)
 
@@ -44,7 +44,7 @@ async def get_section_assets_by_course(
 async def create_course_section_assets(
     assets_data: Dict[str, Any],
     service: CourseSectionAssetsService = Depends(get_course_section_assets_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(get_optional_user)
 ):
     try:
         return service.create_assets(assets_data)
@@ -56,7 +56,7 @@ async def update_course_section_assets(
     assets_id: str,
     assets_data: Dict[str, Any],
     service: CourseSectionAssetsService = Depends(get_course_section_assets_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(get_optional_user)
 ):
     updated_assets = service.update_assets(assets_id, assets_data)
     if not updated_assets:
@@ -67,7 +67,7 @@ async def update_course_section_assets(
 async def delete_course_section_assets(
     assets_id: str,
     service: CourseSectionAssetsService = Depends(get_course_section_assets_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(get_optional_user)
 ):
     deleted = service.delete_assets(assets_id)
     if not deleted:
