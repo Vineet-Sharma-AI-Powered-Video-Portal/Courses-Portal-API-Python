@@ -9,5 +9,6 @@ authlib==1.3.0
 httpx==0.27.0
 python-social-auth==0.3.6
 PyJWT==2.8.0
-
-
+psutil==5.9.6
+gpustat==1.1.0
+netifaces==0.11.0

@@ -404,3 +404,8 @@
 2025-11-10 00:40:29,409 - services.course_content_service - INFO - Found 100 contents matching keywords: ['lambda']
 2025-11-10 00:43:40,737 - services.course_content_service - INFO - Found 100 contents matching keywords: ['lambda']
 2025-11-10 00:43:56,001 - services.course_content_service - INFO - Found 100 contents matching keywords: ['lambda']
+2025-11-10 02:03:24,316 - server - INFO - Starting Course Video API Server
+2025-11-10 02:03:24,316 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-10 02:03:24,333 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-10 02:03:24,334 - server - INFO - Successfully connected to MongoDB
+2025-11-10 02:03:24,336 - server - INFO - Database indexes ensured
