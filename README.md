@@ -264,7 +264,7 @@ Response Header
 ```
 
 
-# Search functionality
+# Content Search functionality
 ## Usage Examples
 ### 1. Field Presets
 ```
