@@ -352,3 +352,17 @@
 2025-11-08 17:01:59,427 - services.course_service - INFO - Retrieved 2 courses
 2025-11-08 17:03:00,969 - services.course_content_service - INFO - Retrieved 2 course contents
 2025-11-08 17:03:49,653 - services.course_section_assets_service - INFO - Retrieved 2 course section assets
+2025-11-09 00:04:21,921 - services.course_service - INFO - Retrieved 2 courses
+2025-11-09 00:04:23,871 - services.course_service - INFO - Retrieved 2 courses
+2025-11-09 00:04:34,900 - services.course_service - INFO - Retrieved 2 courses
+2025-11-09 00:07:54,070 - services.course_service - INFO - Found 3 courses matching query: aws
+2025-11-09 00:10:02,711 - services.course_service - INFO - Found 6 courses matching query: azure
+2025-11-09 00:11:54,914 - services.course_service - INFO - Found 0 courses matching query: lambda
+2025-11-09 00:12:17,896 - services.course_service - INFO - Found 2 courses matching query: api
+2025-11-09 00:14:04,228 - services.course_service - INFO - Found 1 courses matching query: Blazor
+2025-11-09 00:14:21,632 - services.course_service - INFO - Found 17 courses matching query: Complete
+2025-11-09 00:16:32,543 - services.course_content_service - INFO - Retrieved 112 contents for course 690e3aeca665142da640b8af
+2025-11-09 00:20:59,395 - services.course_section_assets_service - INFO - Retrieved 12 section assets for course 690e3aeca665142da640b8af
+2025-11-09 00:23:07,231 - services.course_section_assets_service - INFO - Retrieved 15 section assets for course 690e3aeca665142da640b92c
+2025-11-09 00:24:26,829 - services.course_service - INFO - Retrieved 47 courses
+2025-11-09 00:24:46,426 - services.course_section_assets_service - INFO - Retrieved 20 section assets for course 690e3aeba665142da640b72a

@@ -1,0 +1,1 @@
+implement etag functionality for crud operation for atomic update using if-match etc with appropriate http status codes in header
