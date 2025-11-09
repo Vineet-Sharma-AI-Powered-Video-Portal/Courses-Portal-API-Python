@@ -1,6 +1,7 @@
 from bson import ObjectId
 from typing import List, Optional, Dict, Any
 import logging
+import re
 
 from models.course_content import CourseContentModel
 from utils.validation import validate_course_content_data, validate_object_id
@@ -51,6 +52,18 @@ class CourseContentService:
             return serialized_content, etag
         except Exception as e:
             logger.error(f"Error retrieving course content with ETag {content_id}: {e}")
+            raise
+
+    def get_contents_by_course(self, course_id: str) -> List[Dict[str, Any]]:
+        try:
+            if not validate_object_id(course_id):
+                return []
+            cursor = self.collection.find({"courseId": ObjectId(course_id)})
+            contents = list(cursor)
+            logger.info(f"Retrieved {len(contents)} contents for course {course_id}")
+            return CourseContentModel.serialize_content_list(contents)
+        except Exception as e:
+            logger.error(f"Error retrieving contents for course {course_id}: {e}")
             raise
 
     def create_content(self, content_data: Dict[str, Any]) -> Dict[str, Any]:
@@ -156,4 +169,162 @@ class CourseContentService:
             return deleted, True
         except Exception as e:
             logger.error(f"Error deleting course content {content_id}: {e}")
+            raise
+
+    def search_in_transcript(self, keywords: List[str], course_id: Optional[str] = None, 
+                           skip: int = 0, limit: int = 100) -> List[Dict[str, Any]]:
+        """
+        Search for multiple keywords in lessonTranscript field
+        Supports partial matches and case-insensitive search
+        """
+        try:
+            if not keywords:
+                return []
+            
+            # Build search query for multiple keywords
+            search_conditions = []
+            
+            for keyword in keywords:
+                if keyword.strip():  # Skip empty keywords
+                    # Create regex pattern for case-insensitive partial match
+                    regex_pattern = f".*{re.escape(keyword.strip())}.*"
+                    search_conditions.append({
+                        "lessonTranscript": {
+                            "$regex": regex_pattern,
+                            "$options": "i"  # Case insensitive
+                        }
+                    })
+            
+            if not search_conditions:
+                return []
+            
+            # Combine conditions with AND logic (all keywords must match)
+            query = {"$and": search_conditions}
+            
+            # Filter by course if course_id is provided
+            if course_id and validate_object_id(course_id):
+                query["courseId"] = ObjectId(course_id)
+            
+            # Execute search
+            cursor = self.collection.find(query).skip(skip).limit(limit)
+            contents = list(cursor)
+            
+            logger.info(f"Found {len(contents)} contents matching keywords: {keywords}")
+            return CourseContentModel.serialize_content_list(contents)
+            
+        except Exception as e:
+            logger.error(f"Error searching in transcript: {e}")
+            raise
+
+    def search_in_multiple_fields(self, query: str, fields: List[str] = None, 
+                                course_id: Optional[str] = None,
+                                skip: int = 0, limit: int = 100) -> List[Dict[str, Any]]:
+        """
+        Search for query string in multiple fields
+        """
+        try:
+            if not query or not query.strip():
+                return []
+            
+            search_query = query.strip()
+            
+            # Default fields to search in
+            if fields is None:
+                fields = ["title", "section", "lessonDescription", "lessonTranscript"]
+            
+            # Build search conditions for each field
+            search_conditions = []
+            
+            for field in fields:
+                search_conditions.append({
+                    field: {
+                        "$regex": f".*{re.escape(search_query)}.*",
+                        "$options": "i"
+                    }
+                })
+            
+            # Combine conditions with OR logic
+            query = {"$or": search_conditions}
+            
+            # Filter by course if course_id is provided
+            if course_id and validate_object_id(course_id):
+                query["courseId"] = ObjectId(course_id)
+            
+            # Execute search
+            cursor = self.collection.find(query).skip(skip).limit(limit)
+            contents = list(cursor)
+            
+            logger.info(f"Found {len(contents)} contents matching '{search_query}' in fields: {fields}")
+            return CourseContentModel.serialize_content_list(contents)
+            
+        except Exception as e:
+            logger.error(f"Error searching in multiple fields: {e}")
+            raise
+
+    def advanced_search(self, search_criteria: Dict[str, Any], 
+                       skip: int = 0, limit: int = 100) -> List[Dict[str, Any]]:
+        """
+        Advanced search with multiple criteria
+        """
+        try:
+            query = {}
+            
+            # Text search in transcript
+            if search_criteria.get("transcript_keywords"):
+                keywords = search_criteria["transcript_keywords"]
+                if isinstance(keywords, str):
+                    keywords = [keywords]
+                
+                transcript_conditions = []
+                for keyword in keywords:
+                    if keyword.strip():
+                        transcript_conditions.append({
+                            "lessonTranscript": {
+                                "$regex": f".*{re.escape(keyword.strip())}.*",
+                                "$options": "i"
+                            }
+                        })
+                
+                if transcript_conditions:
+                    if len(transcript_conditions) == 1:
+                        query.update(transcript_conditions[0])
+                    else:
+                        query["$and"] = transcript_conditions
+            
+            # Course filter
+            if search_criteria.get("course_id") and validate_object_id(search_criteria["course_id"]):
+                query["courseId"] = ObjectId(search_criteria["course_id"])
+            
+            # Section filter
+            if search_criteria.get("section"):
+                query["section"] = {
+                    "$regex": f".*{re.escape(search_criteria['section'])}.*",
+                    "$options": "i"
+                }
+            
+            # Title filter
+            if search_criteria.get("title"):
+                query["title"] = {
+                    "$regex": f".*{re.escape(search_criteria['title'])}.*",
+                    "$options": "i"
+                }
+            
+            # File size range
+            if search_criteria.get("min_file_size") or search_criteria.get("max_file_size"):
+                file_size_query = {}
+                if search_criteria.get("min_file_size"):
+                    file_size_query["$gte"] = search_criteria["min_file_size"]
+                if search_criteria.get("max_file_size"):
+                    file_size_query["$lte"] = search_criteria["max_file_size"]
+                query["fileSizeBytes"] = file_size_query
+            
+            # Execute search
+            cursor = self.collection.find(query).skip(skip).limit(limit)
+            contents = list(cursor)
+            
+            logger.info(f"Advanced search found {len(contents)} contents with criteria: {search_criteria}")
+            return CourseContentModel.serialize_content_list(contents)
+            
+        except Exception as e:
+            logger.error(f"Error in advanced search: {e}")
             raise
