@@ -262,3 +262,94 @@ Response Header
         etag: "48724e956394b9b1029d7179663a2183" 
         server: uvicorn 
 ```
+
+
+# Search functionality
+## Usage Examples
+### 1. Field Presets
+```
+    # Minimal fields
+    GET /api/v1/course-contents?preset=minimal
+
+
+    # Transcript-focused fields
+    GET /api/v1/course-contents?preset=transcript
+
+    # Search results (optimized for search)
+    GET /api/v1/course-contents/search/transcript?keywords=python&preset=search_results
+```
+
+### 2. Custom Field Selection
+
+```
+    # Include specific fields
+    GET /api/v1/course-contents?fields=title,section,videoFilename
+
+    # Exclude specific fields
+    GET /api/v1/course-contents?fields=-lessonTranscript,-lessonDescription
+
+    # Mixed include/exclude
+    GET /api/v1/course-contents?fields=title,section,-_id,-createdAt
+
+```
+
+### 3. Search with Field Limiting
+
+```
+    # Search with minimal fields
+
+    GET /api/v1/course-contents/search/transcript?keywords=machine,learning&fields=title,section,courseTitle
+
+    # Multi-field search with custom return fields
+    GET /api/v1/course-contents/search/multi-field?query=python&return_fields=title,section,lessonTranscript
+
+```
+### 4. Advanced Search with Field Control
+
+```
+    POST /api/v1/course-contents/search/advanced?fields=title,section,courseTitle,fileSizeBytes
+    Content-Type: application/json
+
+    {
+    "transcript_keywords": ["machine", "learning"],
+    "min_file_size": 1000000
+    }
+
+```
+
+### 5. Get Available Presets
+
+```
+GET /api/v1/course-contents/fields/presets
+
+```
+
+### Available Field Presets
+* minimal: ["_id", "title", "section", "courseId"]
+
+* basic: ["_id", "title", "section", "courseTitle", "videoFilename", "fileSizeBytes"]
+
+* transcript: ["_id", "title", "section", "lessonTranscript", "courseTitle"]
+
+* list: ["_id", "title", "section", "courseTitle", "lessonCount", "videoFilename"]
+
+* search_results: ["_id", "title", "section", "courseTitle", "lessonTranscript", "videoFilename"]
+
+* full: All fields (default)
+
+### Key Features
+✅ Field Presets: Predefined field sets for common use cases
+
+✅ Custom Field Selection: Include/exclude specific fields
+
+✅ Field Exclusion: Use -field_name to exclude fields
+
+✅ Database-Level Optimization: MongoDB projection for efficient queries
+
+✅ Nested Field Support: Support for nested field selection
+
+✅ Backward Compatible: Default behavior returns all fields
+
+✅ Performance: Reduced data transfer and processing
+
+✅ Flexible API: Works with all search endpoints
