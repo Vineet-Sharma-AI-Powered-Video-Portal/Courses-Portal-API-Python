@@ -366,3 +366,41 @@
 2025-11-09 00:23:07,231 - services.course_section_assets_service - INFO - Retrieved 15 section assets for course 690e3aeca665142da640b92c
 2025-11-09 00:24:26,829 - services.course_service - INFO - Retrieved 47 courses
 2025-11-09 00:24:46,426 - services.course_section_assets_service - INFO - Retrieved 20 section assets for course 690e3aeba665142da640b72a
+2025-11-10 00:30:56,891 - server - INFO - Starting Course Video API Server
+2025-11-10 00:30:56,891 - server - WARNING - 🔓 Authentication is DISABLED - all routes are publicly accessible
+2025-11-10 00:30:56,900 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-10 00:30:56,901 - server - INFO - Successfully connected to MongoDB
+2025-11-10 00:30:56,904 - server - INFO - Database indexes ensured
+2025-11-10 00:31:01,116 - server - INFO - Shutting down Course Video API Server
+2025-11-10 00:31:01,118 - db.conn - INFO - MongoDB connection closed
+2025-11-10 00:31:04,717 - server - INFO - Starting Course Video API Server
+2025-11-10 00:31:04,717 - server - WARNING - 🔓 Authentication is DISABLED - all routes are publicly accessible
+2025-11-10 00:31:04,743 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-10 00:31:04,745 - server - INFO - Successfully connected to MongoDB
+2025-11-10 00:31:04,749 - server - INFO - Database indexes ensured
+2025-11-10 00:32:20,463 - server - INFO - Shutting down Course Video API Server
+2025-11-10 00:32:20,465 - db.conn - INFO - MongoDB connection closed
+2025-11-10 00:32:21,361 - server - INFO - Starting Course Video API Server
+2025-11-10 00:32:21,361 - server - WARNING - 🔓 Authentication is DISABLED - all routes are publicly accessible
+2025-11-10 00:32:21,375 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-10 00:32:21,376 - server - INFO - Successfully connected to MongoDB
+2025-11-10 00:32:21,379 - server - INFO - Database indexes ensured
+2025-11-10 00:33:58,659 - server - INFO - Shutting down Course Video API Server
+2025-11-10 00:33:58,662 - db.conn - INFO - MongoDB connection closed
+2025-11-10 00:34:02,860 - server - INFO - Starting Course Video API Server
+2025-11-10 00:34:02,861 - server - WARNING - 🔓 Authentication is DISABLED - all routes are publicly accessible
+2025-11-10 00:34:02,870 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-10 00:34:02,873 - server - INFO - Successfully connected to MongoDB
+2025-11-10 00:34:02,876 - server - INFO - Database indexes ensured
+2025-11-10 00:38:54,240 - services.course_content_service - INFO - Found 0 contents matching keywords: ['labbda']
+2025-11-10 00:39:12,938 - services.course_content_service - INFO - Found 100 contents matching keywords: ['lambda']
+2025-11-10 00:39:28,438 - services.course_content_service - INFO - Found 96 contents matching keywords: ['lambda']
+2025-11-10 00:39:40,734 - services.course_content_service - INFO - Found 0 contents matching keywords: ['lambda']
+2025-11-10 00:39:47,840 - services.course_content_service - INFO - Found 0 contents matching keywords: ['lambda']
+2025-11-10 00:39:56,726 - services.course_content_service - INFO - Found 0 contents matching keywords: ['lambda']
+2025-11-10 00:40:02,624 - services.course_content_service - INFO - Found 0 contents matching keywords: ['lambda']
+2025-11-10 00:40:08,544 - services.course_content_service - INFO - Found 0 contents matching keywords: ['lambda']
+2025-11-10 00:40:21,847 - services.course_content_service - INFO - Found 0 contents matching keywords: ['lambda']
+2025-11-10 00:40:29,409 - services.course_content_service - INFO - Found 100 contents matching keywords: ['lambda']
+2025-11-10 00:43:40,737 - services.course_content_service - INFO - Found 100 contents matching keywords: ['lambda']
+2025-11-10 00:43:56,001 - services.course_content_service - INFO - Found 100 contents matching keywords: ['lambda']
