@@ -93,6 +93,12 @@ app.include_router(course_contents.router, prefix="/api/v1", tags=["course-conte
 app.include_router(course_section_assets.router, prefix="/api/v1", tags=["course-section-assets"])
 app.include_router(auth_router, prefix="/api/v1", tags=["authentication"])
 
+# Add to server.py imports
+from routers.section_bookmarks import router as section_bookmarks_router
+
+# Add to server.py after other router includes
+app.include_router(section_bookmarks_router, prefix="/api/v1", tags=["section-bookmarks"])
+
 @app.get("/")
 async def root():
     auth_status = "enabled" if os.getenv("AUTH_ENABLED", "true").lower() == "true" else "disabled"

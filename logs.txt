@@ -409,3 +409,37 @@
 2025-11-10 02:03:24,333 - db.conn - INFO - Successfully connected to database: courseScanner
 2025-11-10 02:03:24,334 - server - INFO - Successfully connected to MongoDB
 2025-11-10 02:03:24,336 - server - INFO - Database indexes ensured
+2025-11-11 06:51:56,247 - server - INFO - Starting Course Video API Server
+2025-11-11 06:51:56,248 - server - WARNING - 🔓 Authentication is DISABLED - all routes are publicly accessible
+2025-11-11 06:51:56,261 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-11 06:51:56,262 - server - INFO - Successfully connected to MongoDB
+2025-11-11 06:51:56,264 - server - INFO - Database indexes ensured
+2025-11-11 07:01:17,701 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-11 07:01:33,229 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-11 07:01:34,185 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-11 07:02:51,831 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-11 07:03:06,572 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-11 07:03:29,226 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-11 07:04:02,071 - services.course_service - INFO - Retrieved 47 courses
+2025-11-11 07:04:16,348 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-11 07:14:20,958 - server - INFO - Shutting down Course Video API Server
+2025-11-11 07:14:20,975 - db.conn - INFO - MongoDB connection closed
+2025-11-11 07:14:48,539 - server - INFO - Starting Course Video API Server
+2025-11-11 07:14:48,539 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-11 07:14:48,559 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-11 07:14:48,560 - server - INFO - Successfully connected to MongoDB
+2025-11-11 07:14:48,564 - server - INFO - Database indexes ensured
+2025-11-11 07:15:50,066 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-11 07:15:50,194 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-11 07:15:50,211 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-11 07:18:52,697 - services.section_bookmark_service - INFO - Created bookmark with ID: 691296041ee492c33bf1287d for user 690eb31ac1b11a5da024a7c8
+2025-11-11 07:19:00,068 - services.section_bookmark_service - ERROR - Error creating bookmark: Bookmark already exists for this section
+2025-11-11 07:19:18,030 - services.section_bookmark_service - INFO - Created bookmark with ID: 6912961e1ee492c33bf1287e for user 690eb31ac1b11a5da024a7c8
+2025-11-11 07:19:34,651 - services.section_bookmark_service - INFO - Created bookmark with ID: 6912962e1ee492c33bf1287f for user 690eb31ac1b11a5da024a7c8
+2025-11-11 07:20:43,476 - services.section_bookmark_service - INFO - Retrieved 3 bookmarks for user 690eb31ac1b11a5da024a7c8
+2025-11-11 07:29:39,587 - services.course_service - INFO - Retrieved 47 courses
+2025-11-11 07:30:33,361 - services.course_content_service - INFO - Retrieved 123 contents for course 690e3aeca665142da640b92c
+2025-11-11 07:32:29,481 - services.section_bookmark_service - INFO - Created bookmark with ID: 691299351ee492c33bf12880 for user 690eb31ac1b11a5da024a7c8
+2025-11-11 07:33:15,479 - services.section_bookmark_service - INFO - Created bookmark with ID: 691299631ee492c33bf12881 for user 690eb31ac1b11a5da024a7c8
+2025-11-11 07:34:12,332 - services.section_bookmark_service - INFO - Created bookmark with ID: 6912999c1ee492c33bf12882 for user 690eb31ac1b11a5da024a7c8
+2025-11-11 07:34:20,289 - services.section_bookmark_service - INFO - Retrieved 6 bookmarks for user 690eb31ac1b11a5da024a7c8

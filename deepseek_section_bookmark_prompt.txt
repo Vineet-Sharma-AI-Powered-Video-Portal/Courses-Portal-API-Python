@@ -1,0 +1,1 @@
+create an curd api to bookmark section for user using sectionBookmarks collection. Suggest the collection with createdAt updatedAt, updatedBy and createdBy
