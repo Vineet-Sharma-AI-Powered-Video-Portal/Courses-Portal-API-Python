@@ -7,6 +7,10 @@ from bson import ObjectId
 
 from auth.models import UserModel, TokenData
 
+from utils.validation import validate_object_id
+import jwt  # Add this if not already imported
+from datetime import datetime  # Add this if not already imported
+
 logger = logging.getLogger(__name__)
 
 class AuthService:
