@@ -395,4 +395,4 @@ GET /health/database
 Returns only database connection and statistics.
 ```
 
-## Tenant with Repo
+## Tenant with Repo Commit
