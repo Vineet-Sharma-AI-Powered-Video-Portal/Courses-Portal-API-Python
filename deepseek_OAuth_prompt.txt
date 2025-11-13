@@ -1,0 +1,20 @@
+Task:
+----
+Enhance the existing application by integrating OAuth2 authentication using JWT (JSON Web Tokens).
+
+Requirements:
+----
+Implement secure user login and token issuance using OAuth2 flows (e.g., Authorization Code or Client Credentials).
+
+Configure JWT signing and validation with proper secret/key management.
+
+Add authorization logic (role-based or scope-based) to protect API endpoints.
+
+Provide example code for middleware/interceptors that validate JWT and extract user claims.
+
+Include configuration examples for development and production environments.
+
+Output the complete implementation including backend code, configuration files, and documentation for setup.
+
+Goal:
+Deliver a working OAuth2 + JWT authentication and authorization setup ready to integrate with the current application backend.
