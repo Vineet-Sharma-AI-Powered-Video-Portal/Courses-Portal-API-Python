@@ -443,3 +443,64 @@
 2025-11-11 07:33:15,479 - services.section_bookmark_service - INFO - Created bookmark with ID: 691299631ee492c33bf12881 for user 690eb31ac1b11a5da024a7c8
 2025-11-11 07:34:12,332 - services.section_bookmark_service - INFO - Created bookmark with ID: 6912999c1ee492c33bf12882 for user 690eb31ac1b11a5da024a7c8
 2025-11-11 07:34:20,289 - services.section_bookmark_service - INFO - Retrieved 6 bookmarks for user 690eb31ac1b11a5da024a7c8
+2025-11-13 07:37:07,595 - server - INFO - Starting Course Video API Server
+2025-11-13 07:37:07,596 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-13 07:37:07,616 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-13 07:37:07,618 - server - INFO - Successfully connected to MongoDB
+2025-11-13 07:37:07,622 - server - INFO - Database indexes ensured
+2025-11-13 08:15:34,026 - server - INFO - Shutting down Course Video API Server
+2025-11-13 08:15:34,030 - db.conn - INFO - MongoDB connection closed
+2025-11-13 08:15:36,091 - server - INFO - Starting Course Video API Server
+2025-11-13 08:15:36,092 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-13 08:15:36,109 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-13 08:15:36,111 - server - INFO - Successfully connected to MongoDB
+2025-11-13 08:15:36,114 - server - INFO - Database indexes ensured
+2025-11-13 08:16:54,401 - server - INFO - Shutting down Course Video API Server
+2025-11-13 08:16:54,405 - db.conn - INFO - MongoDB connection closed
+2025-11-13 08:16:56,362 - server - INFO - Starting Course Video API Server
+2025-11-13 08:16:56,363 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-13 08:16:56,386 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-13 08:16:56,388 - server - INFO - Successfully connected to MongoDB
+2025-11-13 08:16:56,391 - server - INFO - Database indexes ensured
+2025-11-13 08:16:57,604 - server - INFO - Shutting down Course Video API Server
+2025-11-13 08:16:57,608 - db.conn - INFO - MongoDB connection closed
+2025-11-13 08:16:59,371 - server - INFO - Starting Course Video API Server
+2025-11-13 08:16:59,372 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-13 08:16:59,395 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-13 08:16:59,397 - server - INFO - Successfully connected to MongoDB
+2025-11-13 08:16:59,402 - server - INFO - Database indexes ensured
+2025-11-13 08:20:14,066 - server - INFO - Shutting down Course Video API Server
+2025-11-13 08:20:14,070 - db.conn - INFO - MongoDB connection closed
+2025-11-13 08:20:15,994 - server - INFO - Starting Course Video API Server
+2025-11-13 08:20:15,995 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-13 08:20:16,012 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-13 08:20:16,014 - server - INFO - Successfully connected to MongoDB
+2025-11-13 08:20:16,018 - server - INFO - Database indexes ensured
+2025-11-13 08:20:33,704 - server - INFO - Shutting down Course Video API Server
+2025-11-13 08:20:33,708 - db.conn - INFO - MongoDB connection closed
+2025-11-13 08:20:35,547 - server - INFO - Starting Course Video API Server
+2025-11-13 08:20:35,548 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-13 08:20:35,563 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-13 08:20:35,564 - server - INFO - Successfully connected to MongoDB
+2025-11-13 08:20:35,568 - server - INFO - Database indexes ensured
+2025-11-13 08:26:49,667 - server - INFO - Shutting down Course Video API Server
+2025-11-13 08:26:49,671 - db.conn - INFO - MongoDB connection closed
+2025-11-13 08:26:51,391 - server - INFO - Starting Course Video API Server
+2025-11-13 08:26:51,392 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-13 08:26:51,407 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-13 08:26:51,410 - server - INFO - Successfully connected to MongoDB
+2025-11-13 08:26:51,414 - server - INFO - Database indexes ensured
+2025-11-13 08:27:06,569 - server - INFO - Shutting down Course Video API Server
+2025-11-13 08:27:06,571 - db.conn - INFO - MongoDB connection closed
+2025-11-13 08:27:08,600 - server - INFO - Starting Course Video API Server
+2025-11-13 08:27:08,600 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-13 08:27:08,628 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-13 08:27:08,630 - server - INFO - Successfully connected to MongoDB
+2025-11-13 08:27:08,635 - server - INFO - Database indexes ensured
+2025-11-13 08:27:15,712 - server - INFO - Shutting down Course Video API Server
+2025-11-13 08:27:15,716 - db.conn - INFO - MongoDB connection closed
+2025-11-13 08:27:17,664 - server - INFO - Starting Course Video API Server
+2025-11-13 08:27:17,664 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-13 08:27:17,680 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-13 08:27:17,682 - server - INFO - Successfully connected to MongoDB
+2025-11-13 08:27:17,685 - server - INFO - Database indexes ensured
