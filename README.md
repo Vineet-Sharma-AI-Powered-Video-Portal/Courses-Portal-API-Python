@@ -96,5 +96,8 @@ docker-compose up --build
 * Data persistence: Database survives container restarts
 * Easy debugging: Access both app logs and database directly
 
+## Tenant with OAuth
+
+
 
 
