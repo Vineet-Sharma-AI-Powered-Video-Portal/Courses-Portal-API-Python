@@ -356,3 +356,56 @@ GET /api/v1/course-contents/fields/presets
 ✅ Performance: Reduced data transfer and processing
 
 ✅ Flexible API: Works with all search endpoints
+
+# Comprehensive Health Check
+
+## Updated requirements.txt
+
+```
+fastapi==0.104.1
+uvicorn==0.24.0
+pymongo==4.5.0
+python-dotenv==1.0.0
+python-multipart==0.0.6
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+authlib==1.3.0
+httpx==0.27.0
+python-social-auth==0.3.6
+PyJWT==2.8.0
+psutil==5.9.6
+gpustat==1.1.0
+netifaces==0.11.0
+```
+
+## Usage Examples
+### 1. Comprehensive Health Check
+
+```GET /health```
+
+Returns complete system information including:
+
+* CPU usage, cores, frequency, load average
+* Memory usage (virtual and swap)
+* Disk usage and I/O statistics
+* Network interfaces and traffic
+* GPU information (if available)
+* Process-specific metrics
+* Docker container info
+* Database connection status
+
+### 2. Basic Health Check
+```
+GET /health/basic
+Returns minimal health information.
+```
+### 3. System Information Only
+```
+GET /health/system
+Returns only system hardware information.
+```
+4. Database Health Only
+```
+GET /health/database
+Returns only database connection and statistics.
+```
