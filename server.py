@@ -6,11 +6,21 @@ import time
 from dotenv import load_dotenv
 
 from db.conn import get_database, close_connection
-#from auth.config import is_auth_enabled
 from utils.system_info import system_collector
 
 # Load environment variables
 load_dotenv()
+
+# Configure logging - Filter out watchfiles logs
+class WatchFilesFilter(logging.Filter):
+    def filter(self, record):
+        # Filter out watchfiles logs
+        if 'watchfiles' in record.name.lower():
+            return False
+        # Filter out the specific "1 change detected" message
+        if 'change detected' in record.getMessage().lower():
+            return False
+        return True
 
 # Configure logging
 logging.basicConfig(
@@ -22,12 +32,20 @@ logging.basicConfig(
     ]
 )
 
+# Apply filter to root logger
+logging.getLogger().addFilter(WatchFilesFilter())
+
+# Also apply to uvicorn and watchfiles loggers specifically
+for logger_name in ['watchfiles', 'uvicorn.error', 'uvicorn.access']:
+    logging.getLogger(logger_name).setLevel(logging.WARNING)
+    logging.getLogger(logger_name).addFilter(WatchFilesFilter())
+
 logger = logging.getLogger(__name__)
 
+# Rest of your server.py code remains the same...
 app = FastAPI(
     title="Course Video Portal API",
     description="A FastAPI backend for course video portal with MongoDB and Social Auth" + 
-                #(" (Authentication: ENABLED)" if is_auth_enabled() else " (Authentication: DISABLED)"),
                 (" (Authentication: ENABLED)" if os.getenv("AUTH_ENABLED", "true").lower() == "true" else " (Authentication: DISABLED)"),
     version="1.0.0",
 )
