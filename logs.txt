@@ -8,3 +8,8 @@
 2025-11-13 15:34:25,891 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
 2025-11-13 15:34:38,259 - server - INFO - Shutting down Course Video API Server
 2025-11-13 15:34:38,262 - db.conn - INFO - MongoDB connection closed
+2025-11-13 13:40:45,106 - server - INFO - Starting Course Video API Server
+2025-11-13 13:40:45,106 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-13 13:40:45,187 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-13 13:40:45,191 - server - INFO - Successfully connected to MongoDB
+2025-11-13 13:40:45,204 - server - INFO - Database indexes ensured
