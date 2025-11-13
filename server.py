@@ -6,7 +6,6 @@ import time
 from dotenv import load_dotenv
 
 from db.conn import get_database, close_connection
-from utils.system_info import system_collector
 
 # Load environment variables
 load_dotenv()
@@ -65,7 +64,6 @@ async def startup_event():
     logger.info("Starting Course Video API Server")
     
     # Log authentication status
-    #if is_auth_enabled():
     if os.getenv("AUTH_ENABLED", "true").lower() == "true":
         logger.info("🔐 Authentication is ENABLED")
     else:
@@ -103,19 +101,16 @@ async def shutdown_event():
     close_connection()
 
 # Include routers
-from routers import courses, course_contents, course_section_assets
+from routers import courses, course_contents, course_section_assets, health
 from routers.auth import router as auth_router
+from routers.section_bookmarks import router as section_bookmarks_router
 
 app.include_router(courses.router, prefix="/api/v1", tags=["courses"])
 app.include_router(course_contents.router, prefix="/api/v1", tags=["course-contents"])
 app.include_router(course_section_assets.router, prefix="/api/v1", tags=["course-section-assets"])
 app.include_router(auth_router, prefix="/api/v1", tags=["authentication"])
-
-# Add to server.py imports
-from routers.section_bookmarks import router as section_bookmarks_router
-
-# Add to server.py after other router includes
 app.include_router(section_bookmarks_router, prefix="/api/v1", tags=["section-bookmarks"])
+app.include_router(health.router, prefix="/api/v1", tags=["health"])
 
 @app.get("/")
 async def root():
@@ -126,107 +121,6 @@ async def root():
         "authentication": auth_status,
         "timestamp": time.time()
     }
-
-@app.get("/health")
-async def health_check():
-    """Comprehensive health check with system information"""
-    try:
-        # Check database connection
-        db = get_database()
-        db_status = "connected"
-        db.command('ping')
-    except Exception as e:
-        db_status = f"disconnected: {str(e)}"
-
-    # Get comprehensive system information
-    system_info = system_collector.get_all_system_info()
-    
-    # Determine overall health status
-    overall_health = "healthy"
-    issues = []
-    
-    if "disconnected" in db_status:
-        overall_health = "unhealthy"
-        issues.append("database_connection")
-    
-    # Check critical system resources
-    memory_usage = system_info.get("memory", {}).get("virtual", {}).get("usage_percent", 0)
-    disk_usage = system_info.get("disk", {}).get("root", {}).get("usage_percent", 0)
-    
-    if memory_usage > 90:
-        overall_health = "degraded"
-        issues.append("high_memory_usage")
-    
-    if disk_usage > 90:
-        overall_health = "degraded" 
-        issues.append("high_disk_usage")
-    
-    return {
-        "status": overall_health,
-        "timestamp": system_info["timestamp"],
-        "issues": issues,
-        "database": db_status,
-        "authentication": "enabled" if os.getenv("AUTH_ENABLED", "true").lower() == "true" else "disabled",
-        "system": system_info
-    }
-
-@app.get("/health/basic")
-async def health_check_basic():
-    """Basic health check without detailed system info"""
-    try:
-        db = get_database()
-        db.command('ping')
-        return {
-            "status": "healthy",
-            "database": "connected",
-            "timestamp": time.time()
-        }
-    except Exception as e:
-        return {
-            "status": "unhealthy", 
-            "database": "disconnected", 
-            "error": str(e),
-            "timestamp": time.time()
-        }
-
-@app.get("/health/system")
-async def health_check_system():
-    """Detailed system information only"""
-    system_info = system_collector.get_all_system_info()
-    return system_info
-
-@app.get("/health/database")
-async def health_check_database():
-    """Database health check only"""
-    try:
-        db = get_database()
-        # Get database stats
-        db_stats = db.command("dbStats")
-        
-        # Get collection counts
-        collections = {}
-        for collection_name in db.list_collection_names():
-            collections[collection_name] = db[collection_name].count_documents({})
-        
-        return {
-            "status": "healthy",
-            "database": "connected",
-            "stats": {
-                "collections": collections,
-                "total_documents": db_stats.get("objects", 0),
-                "data_size_bytes": db_stats.get("dataSize", 0),
-                "storage_size_bytes": db_stats.get("storageSize", 0),
-                "index_size_bytes": db_stats.get("indexSize", 0)
-            },
-            "timestamp": time.time()
-        }
-    except Exception as e:
-        return {
-            "status": "unhealthy",
-            "database": "disconnected",
-            "error": str(e),
-            "timestamp": time.time()
-        }
 
 if __name__ == "__main__":
     import uvicorn
