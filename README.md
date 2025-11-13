@@ -161,6 +161,113 @@ curl http://localhost:8000/api/v1/auth/status
 
 ✅ No code changes: Just update .env file to toggle
 
+## Usage Examples
+### 1. Refresh Tokens (Form data)
+
+```POST /api/v1/auth/refresh
+Content-Type: application/x-www-form-urlencoded
+
+refresh_token=your_refresh_token_here
+```
+### 2. Refresh Tokens (JSON body)
+```
+POST /api/v1/auth/refresh-json
+Content-Type: application/json
+
+{
+  "refresh_token": "your_refresh_token_here"
+}
+```
+### 3. Revoke All Tokens
+
+```POST /api/v1/auth/revoke
+Authorization: Bearer <access_token>
+```
+### 4. Get Token Information
+```
+GET /api/v1/auth/token-info
+Authorization: Bearer <access_token>
+```
+### 5. OAuth Login (Now returns both tokens)
+```
+GET /api/v1/auth/google/login
+
+# After OAuth flow, returns:
+{
+  "access_token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9...",
+  "refresh_token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9...",
+  "token_type": "bearer",
+  "expires_in": 1800,
+  "user": { ... }
+}
+```
+## Sample Token Refresh Flow
+### Step 1: Initial Authentication
+
+```
+* User logs in via OAuth
+GET /api/v1/auth/google/login
+
+# Response includes both tokens
+{
+  "access_token": "access_token_123",
+  "refresh_token": "refresh_token_456", 
+  "token_type": "bearer",
+  "expires_in": 1800,
+  "user": { ... }
+}
+```
+### Step 2: Access Token Expires
+
+```# API returns 401 when access token expires
+GET /api/v1/courses
+# Response: 401 Unauthorized
+Step 3: Refresh Tokens
+bash
+# Use refresh token to get new tokens
+POST /api/v1/auth/refresh
+Content-Type: application/x-www-form-urlencoded
+
+refresh_token=refresh_token_456
+
+# Response with new tokens
+{
+  "access_token": "new_access_token_789",
+  "refresh_token": "new_refresh_token_abc",
+  "token_type": "bearer", 
+  "expires_in": 1800,
+  "user": { ... }
+}
+```
+
+### Step 4: Continue with New Tokens
+
+```# Use new access token for API calls
+GET /api/v1/courses
+Authorization: Bearer new_access_token_789
+
+```
+
+### Key Features
+✅ Token Refresh Endpoint: /auth/refresh and /auth/refresh-json
+
+✅ Dual Token System: Access tokens (short-lived) + Refresh tokens (long-lived)
+
+✅ Secure Token Verification: Separate verification for access vs refresh tokens
+
+✅ Token Revocation: Ability to revoke all tokens for a user
+
+✅ Token Information: Endpoint to inspect token details
+
+✅ Flexible Input: Support for both form data and JSON requests
+
+✅ Proper Error Handling: Clear error messages for various failure scenarios
+
+✅ Security Best Practices: Refresh tokens are long-lived but can be revoked
+
+✅ Backward Compatible: Existing OAuth flow now returns both tokens
+
+
 # ETag functionality for atomic updates with proper HTTP status codes.
 
 ## HTTP Status Codes Implementation
