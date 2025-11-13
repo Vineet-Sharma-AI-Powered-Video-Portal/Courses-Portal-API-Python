@@ -96,21 +96,6 @@ docker-compose up --build
 * Data persistence: Database survives container restarts
 * Easy debugging: Access both app logs and database directly
 
-## Tenant with OAuth
-
-
-
-# OpentID and Google Authentication
-## Setup Instructions
-* Create a Google OAuth App:
-* Go to Google Cloud Console
-* Create a new project or select existing one
-* Enable Google+ API
-* Create OAuth 2.0 credentials
-* Save OAuth client secret JSON locally (Starting in June 2025, you will no longer be able to view or download the client secret once you close this dialog. Make sure you have copied or downloaded the information below and securely stored it.) 
-* Add http://localhost:8000/api/v1/auth/google/callback to authorized redirect URIs
-* Update ```.env``` file
-* Update ```docker-compose.yml``` file
 
 ## Authentication Flow
 1. Initiate Login: GET /api/v1/auth/google/login
@@ -409,3 +394,5 @@ Returns only system hardware information.
 GET /health/database
 Returns only database connection and statistics.
 ```
+
+## Tenant with Repo
