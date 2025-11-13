@@ -97,4 +97,66 @@ docker-compose up --build
 * Easy debugging: Access both app logs and database directly
 
 
+# OpentID and Google Authentication
+## Setup Instructions
+* Create a Google OAuth App:
+* Go to Google Cloud Console
+* Create a new project or select existing one
+* Enable Google+ API
+* Create OAuth 2.0 credentials
+* Save OAuth client secret JSON locally (Starting in June 2025, you will no longer be able to view or download the client secret once you close this dialog. Make sure you have copied or downloaded the information below and securely stored it.) 
+* Add http://localhost:8000/api/v1/auth/google/callback to authorized redirect URIs
+* Update ```.env``` file
+* Update ```docker-compose.yml``` file
 
+## Authentication Flow
+1. Initiate Login: GET /api/v1/auth/google/login
+2. Google OAuth: User authenticates with Google
+3. Callback: Google redirects to /api/v1/auth/google/callback
+4. Token Exchange: Backend exchanges code for user profile
+5. JWT Issuance: Backend creates JWT token and returns to client
+6. API Access: Client includes JWT in Authorization: Bearer <token> header
+
+## Protected Endpoints Example
+```
+from auth.dependencies import get_current_active_user
+
+@router.get("/protected-route")
+async def protected_route(current_user: dict = Depends(get_current_active_user)):
+    return {"message": "This is protected", "user": current_user}
+```
+
+# Authentication Feature Flag
+## Enable/Disable Authentication in .env
+```
+AUTH_ENABLED=true
+```
+
+## Test the Feature
+Check authentication status:
+```
+bash
+curl http://localhost:8000/api/v1/auth/status
+```
+### 1. With AUTH_ENABLED=true:
+* All routes require JWT tokens
+* OAuth endpoints work normally
+* Unauthorized requests get 401 errors
+
+### 2. With AUTH_ENABLED=false:
+* All routes are publicly accessible
+* OAuth endpoints return "Authentication is disabled" message
+* Dummy user is automatically provided to routes
+
+## Key Features
+✅ Environment-controlled: Toggle auth with AUTH_ENABLED environment variable
+
+✅ Backward compatible: All existing code works without changes
+
+✅ Smart dependencies: Routes automatically adapt to auth setting
+
+✅ Informative: API docs and responses show current auth status
+
+✅ Secure defaults: Authentication enabled by default
+
+✅ No code changes: Just update .env file to toggle
