@@ -1,9 +1,11 @@
 from bson import ObjectId
 from typing import List, Optional, Dict, Any
 import logging
+from datetime import datetime
 
 from models.course import CourseModel
 from utils.validation import validate_course_data, validate_object_id
+from utils.etag import generate_etag, verify_etag
 
 logger = logging.getLogger(__name__)
 
@@ -31,6 +33,27 @@ class CourseService:
             logger.error(f"Error retrieving course {course_id}: {e}")
             raise
 
+    def get_course_with_etag(self, course_id: str) -> tuple[Optional[Dict[str, Any]], Optional[str]]:
+        """
+        Get course with its ETag
+        Returns (course_data, etag) tuple
+        """
+        try:
+            if not validate_object_id(course_id):
+                return None, None
+            
+            course = self.collection.find_one({"_id": ObjectId(course_id)})
+            if not course:
+                return None, None
+            
+            serialized_course = CourseModel.serialize_course(course)
+            etag = generate_etag(course)
+            
+            return serialized_course, etag
+        except Exception as e:
+            logger.error(f"Error retrieving course with ETag {course_id}: {e}")
+            raise
+
     def create_course(self, course_data: Dict[str, Any]) -> Dict[str, Any]:
         try:
             # Validate and clean data
@@ -51,16 +74,30 @@ class CourseService:
             logger.error(f"Error creating course: {e}")
             raise
 
-    def update_course(self, course_id: str, course_data: Dict[str, Any]) -> Optional[Dict[str, Any]]:
+    def update_course(self, course_id: str, course_data: Dict[str, Any], if_match: str = None) -> tuple[Optional[Dict[str, Any]], bool]:
+        """
+        Update course with ETag verification
+        Returns (updated_course, is_etag_match) tuple
+        """
         try:
             if not validate_object_id(course_id):
-                return None
+                return None, False
+            
+            # Get current course data for ETag verification
+            current_course = self.collection.find_one({"_id": ObjectId(course_id)})
+            if not current_course:
+                return None, False
+            
+            # Verify ETag if provided
+            if if_match and not verify_etag(current_course, if_match):
+                logger.warning(f"ETag mismatch for course {course_id}")
+                return None, False
             
             # Create update document
             update_doc = CourseModel.update_course(course_data)
             
             if not update_doc:
-                return None
+                return None, True  # No changes, but ETag matches
             
             # Update in database
             result = self.collection.update_one(
@@ -69,21 +106,47 @@ class CourseService:
             )
             
             if result.modified_count == 0:
-                return None
+                return None, True  # No changes made, but ETag matches
             
             # Retrieve updated course
             updated_course = self.collection.find_one({"_id": ObjectId(course_id)})
             logger.info(f"Updated course with ID: {course_id}")
             
-            return CourseModel.serialize_course(updated_course)
+            return CourseModel.serialize_course(updated_course), True
         except Exception as e:
             logger.error(f"Error updating course {course_id}: {e}")
             raise
 
-    def delete_course(self, course_id: str) -> bool:
+    def atomic_update_course(self, course_id: str, course_data: Dict[str, Any], if_match: str) -> Optional[Dict[str, Any]]:
+        """
+        Atomic update with mandatory ETag verification
+        Raises exception on ETag mismatch
+        """
+        updated_course, etag_match = self.update_course(course_id, course_data, if_match)
+        
+        if not etag_match:
+            raise ValueError("ETag mismatch - resource has been modified")
+        
+        return updated_course
+
+    def delete_course(self, course_id: str, if_match: str = None) -> tuple[bool, bool]:
+        """
+        Delete course with ETag verification
+        Returns (deleted, is_etag_match) tuple
+        """
         try:
             if not validate_object_id(course_id):
-                return False
+                return False, False
+            
+            # Get current course data for ETag verification
+            current_course = self.collection.find_one({"_id": ObjectId(course_id)})
+            if not current_course:
+                return False, False
+            
+            # Verify ETag if provided
+            if if_match and not verify_etag(current_course, if_match):
+                logger.warning(f"ETag mismatch for course deletion {course_id}")
+                return False, False
             
             result = self.collection.delete_one({"_id": ObjectId(course_id)})
             deleted = result.deleted_count > 0
@@ -91,7 +154,7 @@ class CourseService:
             if deleted:
                 logger.info(f"Deleted course with ID: {course_id}")
             
-            return deleted
+            return deleted, True
         except Exception as e:
             logger.error(f"Error deleting course {course_id}: {e}")
             raise

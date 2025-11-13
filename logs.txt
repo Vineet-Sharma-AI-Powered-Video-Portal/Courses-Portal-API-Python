@@ -328,3 +328,41 @@
 2025-11-08 05:30:32,813 - services.course_service - INFO - Retrieved 47 courses
 2025-11-08 05:30:48,359 - services.course_content_service - INFO - Retrieved 100 course contents
 2025-11-08 05:31:07,586 - services.course_section_assets_service - INFO - Retrieved 100 course section assets
+2025-11-08 15:26:20,397 - server - INFO - Starting Course Video API Server
+2025-11-08 15:26:20,398 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-08 15:26:20,413 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 15:26:20,414 - server - INFO - Successfully connected to MongoDB
+2025-11-08 15:26:20,416 - server - INFO - Database indexes ensured
+2025-11-08 15:28:36,071 - server - INFO - Shutting down Course Video API Server
+2025-11-08 15:28:36,074 - db.conn - INFO - MongoDB connection closed
+2025-11-08 15:28:52,906 - server - INFO - Starting Course Video API Server
+2025-11-08 15:28:52,906 - server - WARNING - 🔓 Authentication is DISABLED - all routes are publicly accessible
+2025-11-08 15:28:52,920 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 15:28:52,921 - server - INFO - Successfully connected to MongoDB
+2025-11-08 15:28:52,928 - server - INFO - Database indexes ensured
+2025-11-08 15:29:01,199 - services.course_service - INFO - Retrieved 47 courses
+2025-11-08 15:29:36,196 - services.course_service - INFO - Retrieved 47 courses
+2025-11-08 15:46:09,458 - services.course_service - INFO - Retrieved 10 courses
+2025-11-08 16:59:18,133 - server - INFO - Starting Course Video API Server
+2025-11-08 16:59:18,134 - server - WARNING - 🔓 Authentication is DISABLED - all routes are publicly accessible
+2025-11-08 16:59:18,149 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-08 16:59:18,150 - server - INFO - Successfully connected to MongoDB
+2025-11-08 16:59:18,152 - server - INFO - Database indexes ensured
+2025-11-08 16:59:46,746 - services.course_service - INFO - Retrieved 47 courses
+2025-11-08 17:01:59,427 - services.course_service - INFO - Retrieved 2 courses
+2025-11-08 17:03:00,969 - services.course_content_service - INFO - Retrieved 2 course contents
+2025-11-08 17:03:49,653 - services.course_section_assets_service - INFO - Retrieved 2 course section assets
+2025-11-09 00:04:21,921 - services.course_service - INFO - Retrieved 2 courses
+2025-11-09 00:04:23,871 - services.course_service - INFO - Retrieved 2 courses
+2025-11-09 00:04:34,900 - services.course_service - INFO - Retrieved 2 courses
+2025-11-09 00:07:54,070 - services.course_service - INFO - Found 3 courses matching query: aws
+2025-11-09 00:10:02,711 - services.course_service - INFO - Found 6 courses matching query: azure
+2025-11-09 00:11:54,914 - services.course_service - INFO - Found 0 courses matching query: lambda
+2025-11-09 00:12:17,896 - services.course_service - INFO - Found 2 courses matching query: api
+2025-11-09 00:14:04,228 - services.course_service - INFO - Found 1 courses matching query: Blazor
+2025-11-09 00:14:21,632 - services.course_service - INFO - Found 17 courses matching query: Complete
+2025-11-09 00:16:32,543 - services.course_content_service - INFO - Retrieved 112 contents for course 690e3aeca665142da640b8af
+2025-11-09 00:20:59,395 - services.course_section_assets_service - INFO - Retrieved 12 section assets for course 690e3aeca665142da640b8af
+2025-11-09 00:23:07,231 - services.course_section_assets_service - INFO - Retrieved 15 section assets for course 690e3aeca665142da640b92c
+2025-11-09 00:24:26,829 - services.course_service - INFO - Retrieved 47 courses
+2025-11-09 00:24:46,426 - services.course_section_assets_service - INFO - Retrieved 20 section assets for course 690e3aeba665142da640b72a
