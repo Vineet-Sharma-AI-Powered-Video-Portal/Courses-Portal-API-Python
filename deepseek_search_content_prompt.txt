@@ -1,0 +1,1 @@
+Implement search query with multiple keywords on course_content on courseContent collection on lessonTranscript
