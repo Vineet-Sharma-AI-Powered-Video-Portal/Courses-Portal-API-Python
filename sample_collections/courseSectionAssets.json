@@ -1,0 +1,66 @@
+[
+  {
+    "_id": "690e3aeba665142da640b72b",
+    "sectionFolder": "0. Websites you may like",
+    "sectionDocs": [],
+    "sectionPDF": [],
+    "sectionAssets": [
+      {
+        "filename": "[CourseClub.Me].url",
+        "filetype": "url"
+      },
+      {
+        "filename": "[FCSNEW.NET].url",
+        "filetype": "url"
+      }
+    ],
+    "createdAt": "2025-11-07T18:31:06.842000",
+    "updatedAt": "2025-11-07T18:31:06.842000",
+    "courseId": "690e3aeba665142da640b72a"
+  },
+  {
+    "_id": "690e3aeba665142da640b72d",
+    "sectionFolder": "01. Getting started with the course",
+    "sectionDocs": [
+      {
+        "filename": "2. Our Community.html",
+        "title": "2. Our Community",
+        "content": "<html><head></head><body><p>Hi There!</p><p>We have recently launched our own&nbsp;Discord community where you can interact with other students who are taking the same course. </p><p>You can join our new community through the following link (Optional)</p><p>http://kplabs.in/chat</p><p>For any discussions related to AWS&nbsp;Solutions Architect - Professional certification, you can post in the #architect-professional channel.</p><p><br></p><figure><img height=\"237\" src=\"./2. 2022-07-01_17-37-45-b40adb965e13187ac518b0f72960b663.PNG\" width=\"373\"></figure></body></html>",
+        "filetype": "html"
+      },
+      {
+        "filename": "3. PPT of Entire Course.html",
+        "title": "3. PPT of Entire Course",
+        "content": "<html><head></head><body><p>Current Release Date for Latest PPT&nbsp;= 30th&nbsp;June 2025</p><p>PPT&nbsp;is Attached to this Lecture.</p><p>Size = 36 MB.</p></body></html>",
+        "filetype": "html"
+      }
+    ],
+    "sectionPDF": [
+      {
+        "filename": "3. KPLABS-SAP-C02-PPT 30th June 2025.pdf",
+        "title": "3. KPLABS-SAP-C02-PPT 30th June 2025"
+      }
+    ],
+    "sectionAssets": [
+      {
+        "filename": "0. Websites you may like",
+        "filetype": " websites you may like"
+      },
+      {
+        "filename": "2. 2022-07-01_17-37-45-b40adb965e13187ac518b0f72960b663.PNG",
+        "filetype": "png"
+      },
+      {
+        "filename": "[CourseClub.Me].url",
+        "filetype": "url"
+      },
+      {
+        "filename": "[FCSNEW.NET].url",
+        "filetype": "url"
+      }
+    ],
+    "createdAt": "2025-11-07T18:31:06.844000",
+    "updatedAt": "2025-11-07T18:31:06.844000",
+    "courseId": "690e3aeba665142da640b72a"
+  }
+]
