@@ -1,8 +1,10 @@
 import secrets
-from fastapi import APIRouter, HTTPException, Depends, Request, status
+from fastapi import APIRouter, HTTPException, Depends, Request, status, Form
 from fastapi.responses import RedirectResponse
-from typing import Dict, Any
+from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
+from typing import Dict, Any, Optional
 import os
+import logging
 
 from social_auth.service import OpenIDAuthService
 from auth.service import AuthService
@@ -10,7 +12,12 @@ from auth.dependencies import get_auth_service
 from auth.config import get_optional_user
 from db.conn import get_database
 
+from utils.validation import validate_object_id
+import jwt  # Add this if not already imported
+from datetime import datetime  # Add this if not already imported
+
 router = APIRouter()
+logger = logging.getLogger(__name__)
 
 # Store temporary states (in production, use Redis or database)
 oauth_states = {}
@@ -72,14 +79,97 @@ async def auth_callback(
     # Create or update user
     user = auth_service.create_or_update_user(profile_data)
     
-    # Create JWT token
+    # Create both access and refresh tokens
     access_token = auth_service.create_access_token(user)
+    refresh_token = auth_service.create_refresh_token(user)
     
     return {
         "access_token": access_token,
+        "refresh_token": refresh_token,
         "token_type": "bearer",
+        "expires_in": auth_service.access_token_expire_minutes * 60,  # seconds
         "user": user
     }
+
+@router.post("/auth/refresh", response_model=Dict[str, Any])
+async def refresh_tokens(
+    refresh_token: str = Form(..., description="Refresh token"),
+    auth_service: AuthService = Depends(get_auth_service)
+):
+    """Refresh access token using refresh token"""
+    if not os.getenv("AUTH_ENABLED", "true").lower() == "true":
+        raise HTTPException(status_code=400, detail="Authentication is disabled")
+    
+    if not refresh_token:
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail="Refresh token is required"
+        )
+    
+    # Refresh tokens
+    tokens = auth_service.refresh_tokens(refresh_token)
+    
+    if not tokens:
+        raise HTTPException(
+            status_code=status.HTTP_401_UNAUTHORIZED,
+            detail="Invalid or expired refresh token"
+        )
+    
+    return tokens
+
+@router.post("/auth/refresh-json", response_model=Dict[str, Any])
+async def refresh_tokens_json(
+    request: Dict[str, Any],
+    auth_service: AuthService = Depends(get_auth_service)
+):
+    """Refresh access token using refresh token (JSON body)"""
+    if not os.getenv("AUTH_ENABLED", "true").lower() == "true":
+        raise HTTPException(status_code=400, detail="Authentication is disabled")
+    
+    refresh_token = request.get("refresh_token")
+    
+    if not refresh_token:
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail="Refresh token is required"
+        )
+    
+    # Refresh tokens
+    tokens = auth_service.refresh_tokens(refresh_token)
+    
+    if not tokens:
+        raise HTTPException(
+            status_code=status.HTTP_401_UNAUTHORIZED,
+            detail="Invalid or expired refresh token"
+        )
+    
+    return tokens
+
+@router.post("/auth/revoke")
+async def revoke_tokens(
+    auth_service: AuthService = Depends(get_auth_service),
+    current_user: dict = Depends(get_optional_user)
+):
+    """Revoke all tokens for the current user"""
+    if not os.getenv("AUTH_ENABLED", "true").lower() == "true":
+        return {"message": "Authentication is disabled"}
+    
+    user_id = current_user.get("_id")
+    if not user_id:
+        raise HTTPException(
+            status_code=status.HTTP_401_UNAUTHORIZED,
+            detail="User not authenticated"
+        )
+    
+    success = auth_service.revoke_tokens(user_id)
+    
+    if success:
+        return {"message": "All tokens revoked successfully"}
+    else:
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail="Failed to revoke tokens"
+        )
 
 @router.get("/auth/me", response_model=Dict[str, Any])
 async def get_current_user_info(
@@ -90,8 +180,8 @@ async def get_current_user_info(
 
 @router.post("/auth/logout")
 async def logout():
-    """Logout user (client should discard token)"""
-    return {"message": "Successfully logged out"}
+    """Logout user (client should discard tokens)"""
+    return {"message": "Successfully logged out. Please discard your tokens."}
 
 @router.get("/auth/status")
 async def get_auth_status():
@@ -101,3 +191,43 @@ async def get_auth_status():
         "authentication_enabled": auth_enabled,
         "message": "Authentication is enabled" if auth_enabled else "Authentication is disabled"
     }
+
+@router.get("/auth/token-info")
+async def get_token_info(
+    credentials: HTTPAuthorizationCredentials = Depends(HTTPBearer()),
+    auth_service: AuthService = Depends(get_auth_service)
+):
+    """Get information about the current token"""
+    if not os.getenv("AUTH_ENABLED", "true").lower() == "true":
+        return {"message": "Authentication is disabled"}
+    
+    token = credentials.credentials
+    token_data = auth_service.verify_token(token)
+    
+    if not token_data:
+        raise HTTPException(
+            status_code=status.HTTP_401_UNAUTHORIZED,
+            detail="Invalid token"
+        )
+    
+    # Get additional token info without decoding again
+    try:
+        payload = jwt.decode(token, auth_service.secret_key, algorithms=[auth_service.algorithm], options={"verify_exp": False})
+        expires_at = datetime.fromtimestamp(payload["exp"]) if "exp" in payload else None
+        issued_at = datetime.fromtimestamp(payload["iat"]) if "iat" in payload else None
+        
+        return {
+            "user_id": token_data.user_id,
+            "email": token_data.email,
+            "is_admin": token_data.is_admin,
+            "token_type": payload.get("token_type", "unknown"),
+            "expires_at": expires_at.isoformat() if expires_at else None,
+            "issued_at": issued_at.isoformat() if issued_at else None,
+            "seconds_remaining": (expires_at - datetime.utcnow()).total_seconds() if expires_at else None
+        }
+    except Exception as e:
+        logger.error(f"Error getting token info: {e}")
+        raise HTTPException(
+            status_code=status.HTTP_400_BAD_REQUEST,
+            detail="Could not decode token"
+        )
