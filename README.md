@@ -270,6 +270,8 @@ Authorization: Bearer new_access_token_789
 
 # ETag functionality for atomic updates with proper HTTP status codes.
 
+## [ETag functionality for atomic updates README](README_ETag.md)
+
 ## HTTP Status Codes Implementation
 The ETag implementation uses these HTTP status codes:
 
@@ -513,3 +515,9 @@ Returns only system hardware information.
 GET /health/database
 Returns only database connection and statistics.
 ```
+
+# Continue Watching API - Complete Guide
+
+A comprehensive Continue Watching functionality similar to Netflix/YouTube with cross-devi
+
+## [Continue Watching API README](README_Continue_Watching.md)

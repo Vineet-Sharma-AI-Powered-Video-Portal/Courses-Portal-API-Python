@@ -8,3 +8,68 @@
 2025-11-13 15:34:25,891 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
 2025-11-13 15:34:38,259 - server - INFO - Shutting down Course Video API Server
 2025-11-13 15:34:38,262 - db.conn - INFO - MongoDB connection closed
+2025-11-17 19:47:46,710 - server - INFO - Starting Course Video API Server
+2025-11-17 19:47:46,711 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-17 19:47:46,748 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-17 19:47:46,754 - server - INFO - Successfully connected to MongoDB
+2025-11-17 19:47:46,808 - server - INFO - Database indexes ensured
+2025-11-17 19:51:25,015 - server - INFO - Shutting down Course Video API Server
+2025-11-17 19:51:25,017 - db.conn - INFO - MongoDB connection closed
+2025-11-17 20:11:17,878 - server - INFO - Starting Course Video API Server
+2025-11-17 20:11:17,878 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-17 20:11:17,892 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-17 20:11:17,893 - server - INFO - Successfully connected to MongoDB
+2025-11-17 20:11:17,895 - server - INFO - Database indexes ensured
+2025-11-17 20:12:04,711 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-17 20:12:04,843 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-17 20:12:04,847 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-17 20:12:28,622 - services.course_service - INFO - Retrieved 47 courses
+2025-11-17 20:13:00,768 - services.continue_watching_service - INFO - Retrieved 0 continue watching items for user 690eb31ac1b11a5da024a7c8
+2025-11-17 20:13:44,054 - services.continue_watching_service - INFO - Retrieved 0 continue watching items for user 690eb31ac1b11a5da024a7c8
+2025-11-17 20:13:46,415 - services.continue_watching_service - INFO - Retrieved 0 continue watching items for user 690eb31ac1b11a5da024a7c8
+2025-11-17 20:17:09,788 - server - INFO - Shutting down Course Video API Server
+2025-11-17 20:17:09,791 - db.conn - INFO - MongoDB connection closed
+2025-11-17 20:29:27,479 - server - INFO - Starting Course Video API Server
+2025-11-17 20:29:27,479 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-17 20:29:27,496 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-17 20:29:27,497 - server - INFO - Successfully connected to MongoDB
+2025-11-17 20:29:27,499 - server - INFO - Database indexes ensured
+2025-11-17 20:29:31,809 - server - INFO - Shutting down Course Video API Server
+2025-11-17 20:29:31,811 - db.conn - INFO - MongoDB connection closed
+2025-11-17 20:36:29,209 - server - INFO - Starting Course Video API Server
+2025-11-17 20:36:29,210 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-17 20:36:29,228 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-17 20:36:29,229 - server - INFO - Successfully connected to MongoDB
+2025-11-17 20:36:29,232 - server - INFO - Database indexes ensured
+2025-11-17 20:37:05,598 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-17 20:37:05,724 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-17 20:37:05,730 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-17 20:37:46,645 - services.continue_watching_service - INFO - Retrieved 0 continue watching items for user 690eb31ac1b11a5da024a7c8
+2025-11-17 20:45:06,995 - services.continue_watching_service - INFO - Created watch progress for content 64d5f8a9b4f7a2c1e4f8b9c1
+2025-11-17 20:52:39,706 - server - INFO - Shutting down Course Video API Server
+2025-11-17 20:52:39,709 - db.conn - INFO - MongoDB connection closed
+2025-11-17 21:24:31,865 - server - INFO - Starting Course Video API Server
+2025-11-17 21:24:31,865 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-17 21:24:31,879 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-17 21:24:31,880 - server - INFO - Successfully connected to MongoDB
+2025-11-17 21:24:31,883 - server - INFO - Database indexes ensured
+2025-11-17 21:25:01,581 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-17 21:25:01,697 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-17 21:25:01,708 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-17 21:25:33,855 - services.continue_watching_service - INFO - Retrieved 1 continue watching items for user 690eb31ac1b11a5da024a7c8
+2025-11-17 21:34:26,297 - services.continue_watching_service - INFO - Updated watch progress for content 64d5f8a9b4f7a2c1e4f8b9c1
+2025-11-17 21:37:31,018 - services.continue_watching_service - INFO - Created watch progress for content 690e3aeca665142da640b930
+2025-11-17 21:39:08,802 - services.continue_watching_service - INFO - Created watch progress for content 690e3aeca665142da640b8b6
+2025-11-17 21:39:30,349 - services.continue_watching_service - INFO - Retrieved 3 continue watching items for user 690eb31ac1b11a5da024a7c8
+2025-11-17 21:39:48,353 - services.continue_watching_service - INFO - Retrieved 3 continue watching items for user 690eb31ac1b11a5da024a7c8
+2025-11-17 21:39:55,589 - services.continue_watching_service - INFO - Retrieved 3 continue watching items for user 690eb31ac1b11a5da024a7c8
+2025-11-17 21:40:26,800 - services.continue_watching_service - INFO - Retrieved 3 continue watching items for user 690eb31ac1b11a5da024a7c8
+2025-11-17 21:41:07,668 - services.continue_watching_service - INFO - Retrieved 3 continue watching items for user 690eb31ac1b11a5da024a7c8
+2025-11-17 21:42:33,727 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 690eb31ac1b11a5da024a7c8
+2025-11-17 21:46:38,904 - server - INFO - Shutting down Course Video API Server
+2025-11-17 21:46:38,907 - db.conn - INFO - MongoDB connection closed
+2025-11-17 21:46:43,864 - server - INFO - Starting Course Video API Server
+2025-11-17 21:46:43,864 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-17 21:46:43,879 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-17 21:46:43,880 - server - INFO - Successfully connected to MongoDB
+2025-11-17 21:46:43,882 - server - INFO - Database indexes ensured
