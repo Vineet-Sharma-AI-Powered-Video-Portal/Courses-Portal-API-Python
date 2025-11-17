@@ -1,0 +1,908 @@
+== Task 
+Create a Continue Watching functionality similar to section_bookmak with existing folder strurcure and implementation below: 
+== Folder structure
+.
+├── auth
+│   ├── config.py
+│   ├── dependencies.py
+│   ├── init.py
+│   ├── models.py
+│   ├── __pycache__
+│   │   ├── config.cpython-313.pyc
+│   │   ├── dependencies.cpython-313.pyc
+│   │   ├── models.cpython-313.pyc
+│   │   ├── router.cpython-313.pyc
+│   │   ├── service.cpython-313.pyc
+│   │   └── utils.cpython-313.pyc
+│   └── service.py
+├── db
+│   ├── conn.py
+├── docker-compose.yml
+├── Dockerfile
+├── folder_structure.txt
+├── logs.txt
+├── models
+│   ├── course_content.py
+│   ├── course.py
+│   ├── course_section_assets.py
+│   ├── __pycache__
+│   │   ├── course_content.cpython-313.pyc
+│   │   ├── course.cpython-313.pyc
+│   │   ├── course_section_assets.cpython-313.pyc
+│   │   └── section_bookmark.cpython-313.pyc
+│   └── section_bookmark.py
+
+├── README_ETag.md
+├── README.md
+├── ReDoc.png
+├── requirements.txt
+├── routers
+│   ├── admin.py
+│   ├── auth.py
+│   ├── course_contents.py
+│   ├── course_section_assets.py
+│   ├── courses.py
+│   ├── health.py
+│   └── section_bookmarks.py
+├── sample_collections
+│   ├── courseContent.json
+│   ├── course.json
+│   └── courseSectionAssets.json
+├── schemas
+├── server.py
+├── services
+│   ├── course_content_service.py
+│   ├── course_section_assets_service.py
+│   ├── course_service.py
+│   ├── health_service.py
+│   └── section_bookmark_service.py
+├── social_auth
+│   ├── init.py
+│   └── service.py
+├── utils
+│   ├── etag.py
+│   ├── init.py
+│   ├── system_info.py
+│   └── validation.py
+
+== server.py
+```
+import logging
+from fastapi import FastAPI
+from fastapi.middleware.cors import CORSMiddleware
+import os
+import time
+from dotenv import load_dotenv
+
+from db.conn import get_database, close_connection
+
+# Load environment variables
+load_dotenv()
+
+# Configure logging - Filter out watchfiles logs
+class WatchFilesFilter(logging.Filter):
+    def filter(self, record):
+        # Filter out watchfiles logs
+        if 'watchfiles' in record.name.lower():
+            return False
+        # Filter out the specific "1 change detected" message
+        if 'change detected' in record.getMessage().lower():
+            return False
+        return True
+
+# Configure logging
+logging.basicConfig(
+    level=os.getenv('LOG_LEVEL', 'INFO'),
+    format='%(asctime)s - %(name)s - %(levelname)s - %(message)s',
+    handlers=[
+        logging.FileHandler('logs.txt', mode='a'),
+        logging.StreamHandler()
+    ]
+)
+
+# Apply filter to root logger
+logging.getLogger().addFilter(WatchFilesFilter())
+
+# Also apply to uvicorn and watchfiles loggers specifically
+for logger_name in ['watchfiles', 'uvicorn.error', 'uvicorn.access']:
+    logging.getLogger(logger_name).setLevel(logging.WARNING)
+    logging.getLogger(logger_name).addFilter(WatchFilesFilter())
+
+logger = logging.getLogger(__name__)
+
+# Rest of your server.py code remains the same...
+app = FastAPI(
+    title="Course Video Portal API",
+    description="A FastAPI backend for course video portal with MongoDB and Social Auth" + 
+                (" (Authentication: ENABLED)" if os.getenv("AUTH_ENABLED", "true").lower() == "true" else " (Authentication: DISABLED)"),
+    version="1.0.0",
+)
+
+# CORS middleware - update for frontend
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:3000", "http://127.0.0.1:3000"],  # Frontend URLs
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
+@app.on_event("startup")
+async def startup_event():
+    """Initialize database connection on startup with retry logic"""
+    logger.info("Starting Course Video API Server")
+    
+    # Log authentication status
+    if os.getenv("AUTH_ENABLED", "true").lower() == "true":
+        logger.info("🔐 Authentication is ENABLED")
+    else:
+        logger.warning("🔓 Authentication is DISABLED - all routes are publicly accessible")
+    
+    max_retries = 5
+    retry_delay = 3  # seconds
+    
+    for attempt in range(max_retries):
+        try:
+            # Test database connection (synchronous)
+            db = get_database()
+            db.command('ping')
+            logger.info("Successfully connected to MongoDB")
+            
+            # Ensure users collection exists and has indexes
+            users_collection = db["users"]
+            users_collection.create_index([("provider", 1), ("provider_id", 1)], unique=True)
+            users_collection.create_index([("email", 1)])
+            logger.info("Database indexes ensured")
+            break
+        except Exception as e:
+            if attempt < max_retries - 1:
+                logger.warning(f"Failed to connect to MongoDB (attempt {attempt + 1}/{max_retries}): {e}")
+                logger.info(f"Retrying in {retry_delay} seconds...")
+                time.sleep(retry_delay)
+            else:
+                logger.error(f"Failed to connect to MongoDB after {max_retries} attempts: {e}")
+                logger.info("Application starting without database connection")
+
+@app.on_event("shutdown")
+async def shutdown_event():
+    """Close database connection on shutdown"""
+    logger.info("Shutting down Course Video API Server")
+    close_connection()
+
+# Include routers
+from routers import courses, course_contents, course_section_assets, health
+from routers.auth import router as auth_router
+from routers.section_bookmarks import router as section_bookmarks_router
+
+app.include_router(courses.router, prefix="/api/v1", tags=["courses"])
+app.include_router(course_contents.router, prefix="/api/v1", tags=["course-contents"])
+app.include_router(course_section_assets.router, prefix="/api/v1", tags=["course-section-assets"])
+app.include_router(auth_router, prefix="/api/v1", tags=["authentication"])
+app.include_router(section_bookmarks_router, prefix="/api/v1", tags=["section-bookmarks"])
+app.include_router(health.router, prefix="/api/v1", tags=["health"])
+
+@app.get("/")
+async def root():
+    auth_status = "enabled" if os.getenv("AUTH_ENABLED", "true").lower() == "true" else "disabled"
+    return {
+        "message": "Course Video Portal API", 
+        "status": "running",
+        "authentication": auth_status,
+        "timestamp": time.time()
+    }
+
+if __name__ == "__main__":
+    import uvicorn
+    uvicorn.run(
+        "server:app",
+        host="0.0.0.0",
+        port=8000,
+        reload=True,
+        log_level=os.getenv('LOG_LEVEL', 'info').lower()
+    )
+```
+=== models/section_bookmark.py
+```
+from typing import List, Optional, Dict, Any
+from datetime import datetime
+from bson import ObjectId
+
+class SectionBookmarkModel:
+    @staticmethod
+    def create_bookmark(data: Dict[str, Any], user_id: str) -> Dict[str, Any]:
+        """Create a new bookmark document"""
+        now = datetime.utcnow()
+        user_oid = ObjectId(user_id)
+        
+        bookmark = {
+            "userId": ObjectId(data["userId"]),
+            "courseId": ObjectId(data["courseId"]),
+            "sectionId": ObjectId(data["sectionId"]),
+            "contentId": ObjectId(data.get("contentId", data["sectionId"])),  # Default to sectionId if not provided
+            "title": data.get("title", ""),
+            "notes": data.get("notes", ""),
+            "tags": data.get("tags", []),
+            "position": data.get("position", 0),
+            "isActive": data.get("isActive", True),
+            "createdAt": now,
+            "updatedAt": now,
+            "createdBy": user_oid,
+            "updatedBy": user_oid
+        }
+        
+        return bookmark
+    
+    @staticmethod
+    def update_bookmark(data: Dict[str, Any], user_id: str) -> Dict[str, Any]:
+        """Create update document for bookmark"""
+        update_data = {}
+        
+        update_fields = [
+            "title", "notes", "tags", "position", "isActive"
+        ]
+        
+        for field in update_fields:
+            if field in data:
+                update_data[field] = data[field]
+        
+        # Always update these fields
+        update_data["updatedAt"] = datetime.utcnow()
+        update_data["updatedBy"] = ObjectId(user_id)
+        
+        return update_data
+    
+    @staticmethod
+    def serialize_bookmark(bookmark_doc: Dict[str, Any]) -> Dict[str, Any]:
+        """Serialize bookmark document for API response"""
+        if not bookmark_doc:
+            return None
+        
+        serialized = bookmark_doc.copy()
+        
+        # Convert ObjectId to string
+        id_fields = ["_id", "userId", "courseId", "sectionId", "contentId", "createdBy", "updatedBy"]
+        for field in id_fields:
+            if field in serialized and isinstance(serialized[field], ObjectId):
+                serialized[field] = str(serialized[field])
+        
+        # Convert datetime to ISO format strings
+        for date_field in ["createdAt", "updatedAt"]:
+            if date_field in serialized and isinstance(serialized[date_field], datetime):
+                serialized[date_field] = serialized[date_field].isoformat()
+        
+        return serialized
+    
+    @staticmethod
+    def serialize_bookmark_list(bookmarks: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+        """Serialize list of bookmark documents"""
+        return [SectionBookmarkModel.serialize_bookmark(bookmark) for bookmark in bookmarks if bookmark]
+```
+
+== routers/section_bookmarks.py
+```
+from fastapi import APIRouter, HTTPException, Depends, Query, Header, Response
+from typing import List, Dict, Any, Optional
+
+from db.conn import get_database
+from services.section_bookmark_service import SectionBookmarkService
+from auth.dependencies import get_current_active_user
+
+router = APIRouter()
+
+def get_section_bookmark_service():
+    db = get_database()
+    collection = db["sectionBookmarks"]
+    return SectionBookmarkService(collection)
+
+@router.get("/bookmarks", response_model=List[Dict[str, Any]])
+async def get_user_bookmarks(
+    skip: int = Query(0, ge=0),
+    limit: int = Query(100, ge=1, le=1000),
+    course_id: Optional[str] = Query(None, description="Filter by course ID"),
+    include_inactive: bool = Query(False, description="Include inactive bookmarks"),
+    service: SectionBookmarkService = Depends(get_section_bookmark_service),
+    current_user: dict = Depends(get_current_active_user)
+):
+    """Get all bookmarks for the current user"""
+    user_id = current_user["_id"]
+    return service.get_user_bookmarks(
+        user_id=user_id,
+        skip=skip,
+        limit=limit,
+        course_id=course_id,
+        is_active=not include_inactive
+    )
+
+@router.get("/bookmarks/{bookmark_id}", response_model=Dict[str, Any])
+async def get_bookmark(
+    bookmark_id: str,
+    response: Response,
+    service: SectionBookmarkService = Depends(get_section_bookmark_service),
+    current_user: dict = Depends(get_current_active_user)
+):
+    """Get specific bookmark by ID"""
+    user_id = current_user["_id"]
+    bookmark, etag = service.get_bookmark_with_etag(bookmark_id, user_id)
+    
+    if not bookmark:
+        raise HTTPException(status_code=404, detail="Bookmark not found")
+    
+    # Add ETag to response headers
+    if etag:
+        response.headers["ETag"] = etag
+        response.headers["Cache-Control"] = "must-revalidate"
+    
+    return bookmark
+
+@router.head("/bookmarks/{bookmark_id}")
+async def head_bookmark(
+    bookmark_id: str,
+    response: Response,
+    service: SectionBookmarkService = Depends(get_section_bookmark_service),
+    current_user: dict = Depends(get_current_active_user)
+):
+    """HEAD request to get bookmark metadata including ETag"""
+    user_id = current_user["_id"]
+    bookmark, etag = service.get_bookmark_with_etag(bookmark_id, user_id)
+    
+    if not bookmark:
+        raise HTTPException(status_code=404, detail="Bookmark not found")
+    
+    # Add ETag to response headers
+    if etag:
+        response.headers["ETag"] = etag
+        response.headers["Cache-Control"] = "must-revalidate"
+    
+    return Response(headers=dict(response.headers))
+
+@router.post("/bookmarks", response_model=Dict[str, Any])
+async def create_bookmark(
+    bookmark_data: Dict[str, Any],
+    response: Response,
+    service: SectionBookmarkService = Depends(get_section_bookmark_service),
+    current_user: dict = Depends(get_current_active_user)
+):
+    """Create a new bookmark"""
+    try:
+        user_id = current_user["_id"]
+        
+        # Ensure the bookmark is created for the current user
+        if bookmark_data.get("userId") != user_id:
+            raise HTTPException(status_code=403, detail="Cannot create bookmark for another user")
+        
+        bookmark = service.create_bookmark(bookmark_data, user_id)
+        
+        # Generate and add ETag for the newly created resource
+        bookmark_with_etag, etag = service.get_bookmark_with_etag(bookmark["_id"], user_id)
+        if etag:
+            response.headers["ETag"] = etag
+            response.headers["Location"] = f"/api/v1/bookmarks/{bookmark['_id']}"
+            response.status_code = 201  # Created
+        
+        return bookmark
+    except ValueError as e:
+        if "already exists" in str(e):
+            raise HTTPException(status_code=409, detail=str(e))
+        raise HTTPException(status_code=400, detail=str(e))
+
+@router.put("/bookmarks/{bookmark_id}", response_model=Dict[str, Any])
+async def update_bookmark(
+    bookmark_id: str,
+    bookmark_data: Dict[str, Any],
+    response: Response,
+    if_match: Optional[str] = Header(None, alias="If-Match"),
+    service: SectionBookmarkService = Depends(get_section_bookmark_service),
+    current_user: dict = Depends(get_current_active_user)
+):
+    """Update a bookmark"""
+    try:
+        user_id = current_user["_id"]
+        
+        if if_match:
+            # Atomic update with ETag verification
+            updated_bookmark = service.atomic_update_bookmark(bookmark_id, bookmark_data, user_id, if_match)
+            if not updated_bookmark:
+                raise HTTPException(status_code=412, detail="Precondition Failed - ETag mismatch")
+        else:
+            # Regular update without ETag verification
+            updated_bookmark, _ = service.update_bookmark(bookmark_id, bookmark_data, user_id)
+        
+        if not updated_bookmark:
+            raise HTTPException(status_code=404, detail="Bookmark not found")
+        
+        # Generate new ETag for updated resource
+        _, new_etag = service.get_bookmark_with_etag(bookmark_id, user_id)
+        if new_etag:
+            response.headers["ETag"] = new_etag
+        
+        return updated_bookmark
+        
+    except ValueError as e:
+        if "ETag mismatch" in str(e):
+            raise HTTPException(status_code=412, detail="Precondition Failed - Resource has been modified")
+        raise HTTPException(status_code=400, detail=str(e))
+
+@router.delete("/bookmarks/{bookmark_id}")
+async def delete_bookmark(
+    bookmark_id: str,
+    permanent: bool = Query(False, description="Permanently delete instead of soft delete"),
+    if_match: Optional[str] = Header(None, alias="If-Match"),
+    service: SectionBookmarkService = Depends(get_section_bookmark_service),
+    current_user: dict = Depends(get_current_active_user)
+):
+    """Delete a bookmark (soft delete by default)"""
+    user_id = current_user["_id"]
+    
+    if permanent:
+        deleted, etag_match = service.hard_delete_bookmark(bookmark_id, user_id, if_match)
+    else:
+        deleted, etag_match = service.delete_bookmark(bookmark_id, user_id, if_match)
+    
+    if not etag_match:
+        raise HTTPException(status_code=412, detail="Precondition Failed - ETag mismatch")
+    
+    if not deleted:
+        raise HTTPException(status_code=404, detail="Bookmark not found")
+    
+    action = "permanently deleted" if permanent else "deleted"
+    return {"message": f"Bookmark {action} successfully"}
+
+@router.get("/bookmarks/search", response_model=List[Dict[str, Any]])
+async def search_bookmarks(
+    query: str = Query(..., description="Search in title and notes"),
+    tags: str = Query(None, description="Comma-separated tags to filter by"),
+    course_id: Optional[str] = Query(None, description="Filter by course ID"),
+    skip: int = Query(0, ge=0),
+    limit: int = Query(100, ge=1, le=1000),
+    service: SectionBookmarkService = Depends(get_section_bookmark_service),
+    current_user: dict = Depends(get_current_active_user)
+):
+    """Search bookmarks by title, notes, or tags"""
+    try:
+        user_id = current_user["_id"]
+        
+        tag_list = [tag.strip() for tag in tags.split(",")] if tags else None
+        
+        results = service.search_bookmarks(
+            user_id=user_id,
+            query=query,
+            tags=tag_list,
+            course_id=course_id,
+            skip=skip,
+            limit=limit
+        )
+        
+        return results
+        
+    except Exception as e:
+        logger.error(f"Error searching bookmarks: {e}")
+        raise HTTPException(status_code=500, detail="Search failed")
+
+@router.get("/sections/{section_id}/bookmarks", response_model=List[Dict[str, Any]])
+async def get_section_bookmarks(
+    section_id: str,
+    service: SectionBookmarkService = Depends(get_section_bookmark_service),
+    current_user: dict = Depends(get_current_active_user)
+):
+    """Get all bookmarks for a specific section"""
+    user_id = current_user["_id"]
+    bookmarks = service.get_bookmarks_by_section(user_id, section_id)
+    return bookmarks
+
+@router.get("/bookmarks/stats", response_model=Dict[str, Any])
+async def get_bookmark_stats(
+    service: SectionBookmarkService = Depends(get_section_bookmark_service),
+    current_user: dict = Depends(get_current_active_user)
+):
+    """Get bookmark statistics for the current user"""
+    user_id = current_user["_id"]
+    stats = service.get_bookmark_stats(user_id)
+    return stats
+
+@router.patch("/bookmarks/{bookmark_id}/restore")
+async def restore_bookmark(
+    bookmark_id: str,
+    service: SectionBookmarkService = Depends(get_section_bookmark_service),
+    current_user: dict = Depends(get_current_active_user)
+):
+    """Restore a soft-deleted bookmark"""
+    user_id = current_user["_id"]
+    
+    updated_bookmark, _ = service.update_bookmark(
+        bookmark_id, 
+        {"isActive": True}, 
+        user_id
+    )
+    
+    if not updated_bookmark:
+        raise HTTPException(status_code=404, detail="Bookmark not found")
+    
+    return {"message": "Bookmark restored successfully", "bookmark": updated_bookmark}
+```
+
+== services/section_bookmark_service.py
+```
+from bson import ObjectId
+from typing import List, Optional, Dict, Any
+import logging
+
+from models.section_bookmark import SectionBookmarkModel
+from utils.validation import validate_object_id
+from utils.etag import generate_etag, verify_etag
+
+logger = logging.getLogger(__name__)
+
+class SectionBookmarkService:
+    def __init__(self, collection):
+        self.collection = collection
+
+    def get_user_bookmarks(self, user_id: str, skip: int = 0, limit: int = 100, 
+                          course_id: Optional[str] = None, is_active: bool = True) -> List[Dict[str, Any]]:
+        """Get all bookmarks for a user"""
+        try:
+            if not validate_object_id(user_id):
+                return []
+            
+            query = {"userId": ObjectId(user_id), "isActive": is_active}
+            
+            if course_id and validate_object_id(course_id):
+                query["courseId"] = ObjectId(course_id)
+            
+            cursor = self.collection.find(query).sort("updatedAt", -1).skip(skip).limit(limit)
+            bookmarks = list(cursor)
+            
+            logger.info(f"Retrieved {len(bookmarks)} bookmarks for user {user_id}")
+            return SectionBookmarkModel.serialize_bookmark_list(bookmarks)
+        except Exception as e:
+            logger.error(f"Error retrieving bookmarks for user {user_id}: {e}")
+            raise
+
+    def get_bookmark_by_id(self, bookmark_id: str, user_id: str) -> Optional[Dict[str, Any]]:
+        """Get specific bookmark by ID (user-scoped)"""
+        try:
+            if not validate_object_id(bookmark_id) or not validate_object_id(user_id):
+                return None
+            
+            bookmark = self.collection.find_one({
+                "_id": ObjectId(bookmark_id),
+                "userId": ObjectId(user_id)
+            })
+            
+            return SectionBookmarkModel.serialize_bookmark(bookmark)
+        except Exception as e:
+            logger.error(f"Error retrieving bookmark {bookmark_id} for user {user_id}: {e}")
+            raise
+
+    def get_bookmark_with_etag(self, bookmark_id: str, user_id: str) -> tuple[Optional[Dict[str, Any]], Optional[str]]:
+        """Get bookmark with its ETag"""
+        try:
+            if not validate_object_id(bookmark_id) or not validate_object_id(user_id):
+                return None, None
+            
+            bookmark = self.collection.find_one({
+                "_id": ObjectId(bookmark_id),
+                "userId": ObjectId(user_id)
+            })
+            
+            if not bookmark:
+                return None, None
+            
+            serialized_bookmark = SectionBookmarkModel.serialize_bookmark(bookmark)
+            etag = generate_etag(bookmark)
+            
+            return serialized_bookmark, etag
+        except Exception as e:
+            logger.error(f"Error retrieving bookmark with ETag {bookmark_id}: {e}")
+            raise
+
+    def create_bookmark(self, bookmark_data: Dict[str, Any], user_id: str) -> Dict[str, Any]:
+        """Create a new bookmark"""
+        try:
+            # Validate required fields
+            required_fields = ["userId", "courseId", "sectionId"]
+            for field in required_fields:
+                if field not in bookmark_data:
+                    raise ValueError(f"Missing required field: {field}")
+                if not validate_object_id(bookmark_data[field]):
+                    raise ValueError(f"Invalid {field} format")
+            
+            # Check if bookmark already exists for this user and section
+            existing_bookmark = self.collection.find_one({
+                "userId": ObjectId(bookmark_data["userId"]),
+                "sectionId": ObjectId(bookmark_data["sectionId"]),
+                "isActive": True
+            })
+            
+            if existing_bookmark:
+                raise ValueError("Bookmark already exists for this section")
+            
+            # Create bookmark document
+            bookmark_doc = SectionBookmarkModel.create_bookmark(bookmark_data, user_id)
+            
+            # Insert into database
+            result = self.collection.insert_one(bookmark_doc)
+            
+            # Retrieve created bookmark
+            created_bookmark = self.collection.find_one({"_id": result.inserted_id})
+            logger.info(f"Created bookmark with ID: {result.inserted_id} for user {user_id}")
+            
+            return SectionBookmarkModel.serialize_bookmark(created_bookmark)
+        except Exception as e:
+            logger.error(f"Error creating bookmark: {e}")
+            raise
+
+    def update_bookmark(self, bookmark_id: str, bookmark_data: Dict[str, Any], 
+                       user_id: str, if_match: str = None) -> tuple[Optional[Dict[str, Any]], bool]:
+        """Update bookmark with ETag verification"""
+        try:
+            if not validate_object_id(bookmark_id) or not validate_object_id(user_id):
+                return None, False
+            
+            # Get current bookmark data for ETag verification
+            current_bookmark = self.collection.find_one({
+                "_id": ObjectId(bookmark_id),
+                "userId": ObjectId(user_id)
+            })
+            
+            if not current_bookmark:
+                return None, False
+            
+            # Verify ETag if provided
+            if if_match and not verify_etag(current_bookmark, if_match):
+                logger.warning(f"ETag mismatch for bookmark {bookmark_id}")
+                return None, False
+            
+            # Create update document
+            update_doc = SectionBookmarkModel.update_bookmark(bookmark_data, user_id)
+            
+            if not update_doc:
+                return None, True  # No changes, but ETag matches
+            
+            # Update in database
+            result = self.collection.update_one(
+                {
+                    "_id": ObjectId(bookmark_id),
+                    "userId": ObjectId(user_id)
+                },
+                {"$set": update_doc}
+            )
+            
+            if result.modified_count == 0:
+                return None, True  # No changes made, but ETag matches
+            
+            # Retrieve updated bookmark
+            updated_bookmark = self.collection.find_one({"_id": ObjectId(bookmark_id)})
+            logger.info(f"Updated bookmark with ID: {bookmark_id}")
+            
+            return SectionBookmarkModel.serialize_bookmark(updated_bookmark), True
+        except Exception as e:
+            logger.error(f"Error updating bookmark {bookmark_id}: {e}")
+            raise
+
+    def atomic_update_bookmark(self, bookmark_id: str, bookmark_data: Dict[str, Any], 
+                              user_id: str, if_match: str) -> Optional[Dict[str, Any]]:
+        """Atomic update with mandatory ETag verification"""
+        updated_bookmark, etag_match = self.update_bookmark(bookmark_id, bookmark_data, user_id, if_match)
+        
+        if not etag_match:
+            raise ValueError("ETag mismatch - resource has been modified")
+        
+        return updated_bookmark
+
+    def delete_bookmark(self, bookmark_id: str, user_id: str, if_match: str = None) -> tuple[bool, bool]:
+        """Soft delete bookmark with ETag verification"""
+        try:
+            if not validate_object_id(bookmark_id) or not validate_object_id(user_id):
+                return False, False
+            
+            # Get current bookmark data for ETag verification
+            current_bookmark = self.collection.find_one({
+                "_id": ObjectId(bookmark_id),
+                "userId": ObjectId(user_id)
+            })
+            
+            if not current_bookmark:
+                return False, False
+            
+            # Verify ETag if provided
+            if if_match and not verify_etag(current_bookmark, if_match):
+                logger.warning(f"ETag mismatch for bookmark deletion {bookmark_id}")
+                return False, False
+            
+            # Soft delete by setting isActive to False
+            result = self.collection.update_one(
+                {
+                    "_id": ObjectId(bookmark_id),
+                    "userId": ObjectId(user_id)
+                },
+                {
+                    "$set": {
+                        "isActive": False,
+                        "updatedAt": datetime.utcnow(),
+                        "updatedBy": ObjectId(user_id)
+                    }
+                }
+            )
+            
+            deleted = result.modified_count > 0
+            
+            if deleted:
+                logger.info(f"Soft deleted bookmark with ID: {bookmark_id}")
+            
+            return deleted, True
+        except Exception as e:
+            logger.error(f"Error deleting bookmark {bookmark_id}: {e}")
+            raise
+
+    def hard_delete_bookmark(self, bookmark_id: str, user_id: str, if_match: str = None) -> tuple[bool, bool]:
+        """Permanently delete bookmark with ETag verification"""
+        try:
+            if not validate_object_id(bookmark_id) or not validate_object_id(user_id):
+                return False, False
+            
+            # Get current bookmark data for ETag verification
+            current_bookmark = self.collection.find_one({
+                "_id": ObjectId(bookmark_id),
+                "userId": ObjectId(user_id)
+            })
+            
+            if not current_bookmark:
+                return False, False
+            
+            # Verify ETag if provided
+            if if_match and not verify_etag(current_bookmark, if_match):
+                logger.warning(f"ETag mismatch for bookmark hard deletion {bookmark_id}")
+                return False, False
+            
+            result = self.collection.delete_one({
+                "_id": ObjectId(bookmark_id),
+                "userId": ObjectId(user_id)
+            })
+            
+            deleted = result.deleted_count > 0
+            
+            if deleted:
+                logger.info(f"Hard deleted bookmark with ID: {bookmark_id}")
+            
+            return deleted, True
+        except Exception as e:
+            logger.error(f"Error hard deleting bookmark {bookmark_id}: {e}")
+            raise
+
+    def search_bookmarks(self, user_id: str, query: str, tags: List[str] = None,
+                        course_id: Optional[str] = None, skip: int = 0, limit: int = 100) -> List[Dict[str, Any]]:
+        """Search bookmarks by title, notes, or tags"""
+        try:
+            if not validate_object_id(user_id):
+                return []
+            
+            search_conditions = [{"userId": ObjectId(user_id), "isActive": True}]
+            
+            if query:
+                search_conditions.append({
+                    "$or": [
+                        {"title": {"$regex": query, "$options": "i"}},
+                        {"notes": {"$regex": query, "$options": "i"}}
+                    ]
+                })
+            
+            if tags:
+                search_conditions.append({"tags": {"$in": tags}})
+            
+            if course_id and validate_object_id(course_id):
+                search_conditions.append({"courseId": ObjectId(course_id)})
+            
+            # Combine conditions with AND logic
+            final_query = {"$and": search_conditions} if len(search_conditions) > 1 else search_conditions[0]
+            
+            cursor = self.collection.find(final_query).sort("updatedAt", -1).skip(skip).limit(limit)
+            bookmarks = list(cursor)
+            
+            logger.info(f"Found {len(bookmarks)} bookmarks matching search criteria for user {user_id}")
+            return SectionBookmarkModel.serialize_bookmark_list(bookmarks)
+        except Exception as e:
+            logger.error(f"Error searching bookmarks: {e}")
+            raise
+
+    def get_bookmarks_by_section(self, user_id: str, section_id: str) -> List[Dict[str, Any]]:
+        """Get all bookmarks for a specific section"""
+        try:
+            if not validate_object_id(user_id) or not validate_object_id(section_id):
+                return []
+            
+            cursor = self.collection.find({
+                "userId": ObjectId(user_id),
+                "sectionId": ObjectId(section_id),
+                "isActive": True
+            }).sort("createdAt", -1)
+            
+            bookmarks = list(cursor)
+            return SectionBookmarkModel.serialize_bookmark_list(bookmarks)
+        except Exception as e:
+            logger.error(f"Error retrieving bookmarks for section {section_id}: {e}")
+            raise
+
+    def get_bookmark_stats(self, user_id: str) -> Dict[str, Any]:
+        """Get bookmark statistics for a user"""
+        try:
+            if not validate_object_id(user_id):
+                return {}
+            
+            total_bookmarks = self.collection.count_documents({
+                "userId": ObjectId(user_id),
+                "isActive": True
+            })
+            
+            # Bookmarks by course
+            course_stats = list(self.collection.aggregate([
+                {"$match": {"userId": ObjectId(user_id), "isActive": True}},
+                {"$group": {"_id": "$courseId", "count": {"$sum": 1}}}
+            ]))
+            
+            # Recent bookmarks (last 7 days)
+            week_ago = datetime.utcnow().replace(hour=0, minute=0, second=0, microsecond=0)
+            week_ago = week_ago.replace(day=week_ago.day-7)
+            
+            recent_bookmarks = self.collection.count_documents({
+                "userId": ObjectId(user_id),
+                "isActive": True,
+                "createdAt": {"$gte": week_ago}
+            })
+            
+            return {
+                "total_bookmarks": total_bookmarks,
+                "bookmarks_by_course": [
+                    {"courseId": str(stat["_id"]), "count": stat["count"]} 
+                    for stat in course_stats
+                ],
+                "recent_bookmarks_7_days": recent_bookmarks
+            }
+        except Exception as e:
+            logger.error(f"Error getting bookmark stats for user {user_id}: {e}")
+            raise
+```
+
+== db/conn.py
+```
+import os
+from pymongo import MongoClient
+from pymongo.database import Database
+import logging
+
+logger = logging.getLogger(__name__)
+
+# Global database connection
+_client = None
+_database = None
+
+def get_database() -> Database:
+    """
+    Get MongoDB database connection (synchronous)
+    """
+    global _client, _database
+    
+    if _database is not None:
+        return _database
+    
+    mongo_uri = os.getenv('MONGO_URI', 'mongodb://localhost:27017')
+    db_name = os.getenv('MONGO_DB', 'courseScanner')
+    
+    try:
+        _client = MongoClient(mongo_uri)
+        _database = _client[db_name]
+        
+        # Test connection
+        _database.command('ping')
+        logger.info(f"Successfully connected to database: {db_name}")
+        return _database
+    except Exception as e:
+        logger.error(f"Error connecting to MongoDB: {e}")
+        raise
+
+def close_connection():
+    """Close MongoDB connection"""
+    global _client
+    if _client:
+        _client.close()
+        logger.info("MongoDB connection closed")
+```

@@ -78,3 +78,36 @@ async def get_current_admin_user(
             detail="Not enough permissions"
         )
     return current_user
+
+async def get_current_active_user_optional(
+    credentials: Optional[HTTPAuthorizationCredentials] = Depends(security),
+    auth_service: AuthService = Depends(get_auth_service)
+):
+    """Optional dependency to get current user from JWT token (returns None if no auth)"""
+    try:
+        # If auth is disabled and no credentials provided, return dummy user
+        if not os.getenv("AUTH_ENABLED", "true").lower() == "true" and not credentials:
+            return {
+                "_id": "dummy-user-id",
+                "email": "dummy@example.com", 
+                "name": "Dummy User",
+                "is_active": True,
+                "is_admin": False,
+                "provider": "none"
+            }
+        
+        if not credentials:
+            return None
+        
+        token = credentials.credentials
+        token_data = auth_service.verify_token(token)
+        if token_data is None:
+            return None
+        
+        user = auth_service.get_user_by_id(token_data.user_id)
+        if user is None or not user.get("is_active", True):
+            return None
+        
+        return user
+    except Exception:
+        return None
