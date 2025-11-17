@@ -520,4 +520,8 @@ Returns only database connection and statistics.
 
 A comprehensive Continue Watching functionality similar to Netflix/YouTube with cross-devi
 
-## [Continue Watching API README](README_Continue_Watching.md)
+* ## [Continue Watching API README](README_Continue_Watching.md)
+
+# Admin Functionality
+
+* ## [Admin Functionality README](README_Admin_Features.md)
