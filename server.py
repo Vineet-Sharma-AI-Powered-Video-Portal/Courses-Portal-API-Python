@@ -104,6 +104,7 @@ async def shutdown_event():
 from routers import courses, course_contents, course_section_assets, health
 from routers.auth import router as auth_router
 from routers.section_bookmarks import router as section_bookmarks_router
+from routers.continue_watching import router as continue_watching_router
 
 app.include_router(courses.router, prefix="/api/v1", tags=["courses"])
 app.include_router(course_contents.router, prefix="/api/v1", tags=["course-contents"])
@@ -111,6 +112,8 @@ app.include_router(course_section_assets.router, prefix="/api/v1", tags=["course
 app.include_router(auth_router, prefix="/api/v1", tags=["authentication"])
 app.include_router(section_bookmarks_router, prefix="/api/v1", tags=["section-bookmarks"])
 app.include_router(health.router, prefix="/api/v1", tags=["health"])
+app.include_router(continue_watching_router, prefix="/api/v1", tags=["continue-watching"])
+
 
 @app.get("/")
 async def root():
