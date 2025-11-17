@@ -23,6 +23,18 @@ class ContinueWatchingModel:
             "lastWatchedAt": now,
             "completed": data.get("completed", False),
             "isActive": data.get("isActive", True),
+            # Device information
+            "deviceInfo": {
+                "platform": data.get("deviceInfo", {}).get("platform", ""),
+                "browser": data.get("deviceInfo", {}).get("browser", ""),
+                "deviceType": data.get("deviceInfo", {}).get("deviceType", ""),
+                "userAgent": data.get("deviceInfo", {}).get("userAgent", ""),
+                "ipAddress": data.get("deviceInfo", {}).get("ipAddress", ""),
+                "screenResolution": data.get("deviceInfo", {}).get("screenResolution", ""),
+                "isMobile": data.get("deviceInfo", {}).get("isMobile", False),
+                "isTablet": data.get("deviceInfo", {}).get("isTablet", False),
+                "isDesktop": data.get("deviceInfo", {}).get("isDesktop", False)
+            },
             "createdAt": now,
             "updatedAt": now,
             "createdBy": user_oid,
@@ -44,6 +56,10 @@ class ContinueWatchingModel:
         for field in update_fields:
             if field in data:
                 update_data[field] = data[field]
+        
+        # Update device info if provided
+        if "deviceInfo" in data:
+            update_data["deviceInfo"] = data["deviceInfo"]
         
         # Always update these fields
         update_data["lastWatchedAt"] = datetime.utcnow()

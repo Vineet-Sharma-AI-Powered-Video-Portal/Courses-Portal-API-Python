@@ -1,10 +1,13 @@
-from fastapi import APIRouter, HTTPException, Depends, Query, Header, Response
+from fastapi import APIRouter, HTTPException, Depends, Query, Header, Response, Request
 from typing import List, Dict, Any, Optional
+import logging
 
 from db.conn import get_database
 from services.continue_watching_service import ContinueWatchingService
-from auth.dependencies import get_current_active_user, get_current_active_user_optional
+from auth.dependencies import get_current_active_user, get_current_admin_user
 from utils.validation import validate_object_id
+
+logger = logging.getLogger(__name__)
 
 router = APIRouter()
 
@@ -25,7 +28,7 @@ async def get_continue_watching(
     try:
         # If user_id is provided and current user is admin, use provided user_id
         # Otherwise, use current user's ID
-        target_user_id = user_id if user_id and current_user.get("isAdmin") else current_user["_id"]
+        target_user_id = user_id if user_id and current_user.get("is_admin") else current_user["_id"]
         
         if not validate_object_id(target_user_id):
             raise HTTPException(status_code=400, detail="Invalid user ID format")
@@ -52,7 +55,7 @@ async def get_continue_watching_by_user(
     """Get continue watching items for a specific user (admin only)"""
     try:
         # Check if current user is admin or requesting their own data
-        if user_id != current_user["_id"] and not current_user.get("isAdmin"):
+        if user_id != current_user["_id"] and not current_user.get("is_admin"):
             raise HTTPException(status_code=403, detail="Insufficient permissions")
         
         if not validate_object_id(user_id):
@@ -78,7 +81,7 @@ async def get_content_progress(
 ):
     """Get watch progress for specific content"""
     try:
-        target_user_id = user_id if user_id and current_user.get("isAdmin") else current_user["_id"]
+        target_user_id = user_id if user_id and current_user.get("is_admin") else current_user["_id"]
         
         if not validate_object_id(target_user_id) or not validate_object_id(content_id):
             raise HTTPException(status_code=400, detail="Invalid ID format")
@@ -105,7 +108,7 @@ async def get_user_content_progress(
     """Get watch progress for specific content of a user (admin only)"""
     try:
         # Check if current user is admin or requesting their own data
-        if user_id != current_user["_id"] and not current_user.get("isAdmin"):
+        if user_id != current_user["_id"] and not current_user.get("is_admin"):
             raise HTTPException(status_code=403, detail="Insufficient permissions")
         
         if not validate_object_id(user_id) or not validate_object_id(content_id):
@@ -126,6 +129,7 @@ async def get_user_content_progress(
 @router.post("/continue-watching", response_model=Dict[str, Any])
 async def upsert_watch_progress(
     progress_data: Dict[str, Any],
+    request: Request,
     response: Response,
     user_id: Optional[str] = Query(None, description="User ID (admin only)"),
     service: ContinueWatchingService = Depends(get_continue_watching_service),
@@ -134,10 +138,28 @@ async def upsert_watch_progress(
     """Create or update watch progress"""
     try:
         # Determine target user ID
-        target_user_id = user_id if user_id and current_user.get("isAdmin") else current_user["_id"]
+        target_user_id = user_id if user_id and current_user.get("is_admin") else current_user["_id"]
         
         # Override userId in progress_data with target user ID
         progress_data["userId"] = target_user_id
+        
+        # Automatically capture device information if not provided
+        if "deviceInfo" not in progress_data:
+            try:
+                from utils.device_detection import DeviceDetection
+                progress_data["deviceInfo"] = DeviceDetection.detect_device_info(request)
+            except ImportError:
+                # Fallback if device detection is not available
+                progress_data["deviceInfo"] = {
+                    "platform": "Unknown",
+                    "browser": "Unknown",
+                    "deviceType": "Unknown",
+                    "userAgent": request.headers.get("user-agent", ""),
+                    "ipAddress": request.client.host if request.client else "unknown",
+                    "isMobile": False,
+                    "isTablet": False,
+                    "isDesktop": True
+                }
         
         progress = service.upsert_watch_progress(progress_data, target_user_id)
         
@@ -146,7 +168,7 @@ async def upsert_watch_progress(
         if etag:
             response.headers["ETag"] = etag
             response.headers["Location"] = f"/api/v1/continue-watching/{progress['_id']}"
-            response.status_code = 200  # OK (since it might be an update)
+            response.status_code = 200
         
         return progress
     except ValueError as e:
@@ -161,14 +183,10 @@ async def upsert_watch_progress_for_user(
     progress_data: Dict[str, Any],
     response: Response,
     service: ContinueWatchingService = Depends(get_continue_watching_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(get_current_admin_user)
 ):
     """Create or update watch progress for a specific user (admin only)"""
     try:
-        # Check if current user is admin
-        if not current_user.get("isAdmin"):
-            raise HTTPException(status_code=403, detail="Admin access required")
-        
         if not validate_object_id(user_id):
             raise HTTPException(status_code=400, detail="Invalid user ID format")
         
@@ -205,7 +223,7 @@ async def update_watch_progress(
 ):
     """Update watch progress"""
     try:
-        target_user_id = user_id if user_id and current_user.get("isAdmin") else current_user["_id"]
+        target_user_id = user_id if user_id and current_user.get("is_admin") else current_user["_id"]
         
         if not validate_object_id(progress_id) or not validate_object_id(target_user_id):
             raise HTTPException(status_code=400, detail="Invalid ID format")
@@ -242,7 +260,7 @@ async def mark_content_completed(
 ):
     """Mark content as completed"""
     try:
-        target_user_id = user_id if user_id and current_user.get("isAdmin") else current_user["_id"]
+        target_user_id = user_id if user_id and current_user.get("is_admin") else current_user["_id"]
         
         if not validate_object_id(target_user_id) or not validate_object_id(content_id):
             raise HTTPException(status_code=400, detail="Invalid ID format")
@@ -264,13 +282,10 @@ async def mark_user_content_completed(
     user_id: str,
     content_id: str,
     service: ContinueWatchingService = Depends(get_continue_watching_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(get_current_admin_user)
 ):
     """Mark content as completed for a specific user (admin only)"""
     try:
-        if not current_user.get("isAdmin"):
-            raise HTTPException(status_code=403, detail="Admin access required")
-        
         if not validate_object_id(user_id) or not validate_object_id(content_id):
             raise HTTPException(status_code=400, detail="Invalid ID format")
         
@@ -295,7 +310,7 @@ async def reset_content_progress(
 ):
     """Reset watch progress for content"""
     try:
-        target_user_id = user_id if user_id and current_user.get("isAdmin") else current_user["_id"]
+        target_user_id = user_id if user_id and current_user.get("is_admin") else current_user["_id"]
         
         if not validate_object_id(target_user_id) or not validate_object_id(content_id):
             raise HTTPException(status_code=400, detail="Invalid ID format")
@@ -321,7 +336,7 @@ async def get_recently_completed(
 ):
     """Get recently completed content"""
     try:
-        target_user_id = user_id if user_id and current_user.get("isAdmin") else current_user["_id"]
+        target_user_id = user_id if user_id and current_user.get("is_admin") else current_user["_id"]
         
         if not validate_object_id(target_user_id):
             raise HTTPException(status_code=400, detail="Invalid user ID format")
@@ -341,7 +356,7 @@ async def get_watch_statistics(
 ):
     """Get watch statistics for a user"""
     try:
-        target_user_id = user_id if user_id and current_user.get("isAdmin") else current_user["_id"]
+        target_user_id = user_id if user_id and current_user.get("is_admin") else current_user["_id"]
         
         if not validate_object_id(target_user_id):
             raise HTTPException(status_code=400, detail="Invalid user ID format")
@@ -358,13 +373,10 @@ async def get_watch_statistics(
 async def get_user_watch_statistics(
     user_id: str,
     service: ContinueWatchingService = Depends(get_continue_watching_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(get_current_admin_user)
 ):
     """Get watch statistics for a specific user (admin only)"""
     try:
-        if not current_user.get("isAdmin"):
-            raise HTTPException(status_code=403, detail="Admin access required")
-        
         if not validate_object_id(user_id):
             raise HTTPException(status_code=400, detail="Invalid user ID format")
         
@@ -385,7 +397,7 @@ async def cleanup_old_progress(
 ):
     """Clean up old watch progress records"""
     try:
-        target_user_id = user_id if user_id and current_user.get("isAdmin") else current_user["_id"]
+        target_user_id = user_id if user_id and current_user.get("is_admin") else current_user["_id"]
         
         if not validate_object_id(target_user_id):
             raise HTTPException(status_code=400, detail="Invalid user ID format")
@@ -398,18 +410,91 @@ async def cleanup_old_progress(
     except Exception as e:
         logger.error(f"Error cleaning up old progress: {e}")
         raise HTTPException(status_code=500, detail="Internal server error")
+
+# Device-related endpoints
+@router.get("/continue-watching/device/stats", response_model=Dict[str, Any])
+async def get_device_statistics(
+    user_id: Optional[str] = Query(None, description="User ID (admin only)"),
+    service: ContinueWatchingService = Depends(get_continue_watching_service),
+    current_user: dict = Depends(get_current_active_user)
+):
+    """Get device usage statistics for a user"""
+    try:
+        target_user_id = user_id if user_id and current_user.get("is_admin") else current_user["_id"]
+        
+        if not validate_object_id(target_user_id):
+            raise HTTPException(status_code=400, detail="Invalid user ID format")
+        
+        stats = service.get_device_statistics(target_user_id)
+        return stats
+    except HTTPException:
+        raise
+    except Exception as e:
+        logger.error(f"Error retrieving device statistics: {e}")
+        raise HTTPException(status_code=500, detail="Internal server error")
+
+@router.get("/continue-watching/device/filter", response_model=List[Dict[str, Any]])
+async def get_progress_by_device(
+    device_type: Optional[str] = Query(None, description="Filter by device type"),
+    platform: Optional[str] = Query(None, description="Filter by platform"),
+    user_id: Optional[str] = Query(None, description="User ID (admin only)"),
+    limit: int = Query(20, ge=1, le=100),
+    service: ContinueWatchingService = Depends(get_continue_watching_service),
+    current_user: dict = Depends(get_current_active_user)
+):
+    """Get watch progress filtered by device information"""
+    try:
+        target_user_id = user_id if user_id and current_user.get("is_admin") else current_user["_id"]
+        
+        if not validate_object_id(target_user_id):
+            raise HTTPException(status_code=400, detail="Invalid user ID format")
+        
+        return service.get_watch_progress_by_device(
+            user_id=target_user_id,
+            device_type=device_type,
+            platform=platform,
+            limit=limit
+        )
+    except HTTPException:
+        raise
+    except Exception as e:
+        logger.error(f"Error retrieving progress by device: {e}")
+        raise HTTPException(status_code=500, detail="Internal server error")
+
+@router.post("/continue-watching/device/migrate")
+async def migrate_device_progress(
+    migration_data: Dict[str, Any],
+    service: ContinueWatchingService = Depends(get_continue_watching_service),
+    current_user: dict = Depends(get_current_active_user)
+):
+    """Migrate progress from one device to another"""
+    try:
+        user_id = current_user["_id"]
+        
+        old_device_info = migration_data.get("oldDeviceInfo", {})
+        new_device_info = migration_data.get("newDeviceInfo", {})
+        
+        if not old_device_info or not new_device_info:
+            raise HTTPException(status_code=400, detail="Both old and new device info are required")
+        
+        result = service.migrate_progress_to_new_device(user_id, old_device_info, new_device_info)
+        return result
+    except HTTPException:
+        raise
+    except Exception as e:
+        logger.error(f"Error migrating device progress: {e}")
+        raise HTTPException(status_code=500, detail="Internal server error")
+
+# Admin-only endpoints
 @router.get("/admin/continue-watching", response_model=List[Dict[str, Any]])
 async def get_all_continue_watching(
     limit: int = Query(100, ge=1, le=1000),
     skip: int = Query(0, ge=0),
     service: ContinueWatchingService = Depends(get_continue_watching_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(get_current_admin_user)
 ):
     """Get all continue watching items (admin only)"""
     try:
-        if not current_user.get("isAdmin"):
-            raise HTTPException(status_code=403, detail="Admin access required")
-        
         return service.get_all_continue_watching(limit=limit, skip=skip)
     except HTTPException:
         raise
@@ -422,13 +507,10 @@ async def get_continue_watching_by_course(
     course_id: str,
     limit: int = Query(100, ge=1, le=1000),
     service: ContinueWatchingService = Depends(get_continue_watching_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(get_current_admin_user)
 ):
     """Get continue watching items for a course (admin only)"""
     try:
-        if not current_user.get("isAdmin"):
-            raise HTTPException(status_code=403, detail="Admin access required")
-        
         if not validate_object_id(course_id):
             raise HTTPException(status_code=400, detail="Invalid course ID format")
         
@@ -444,13 +526,10 @@ async def get_recent_activity(
     hours: int = Query(24, ge=1, le=168, description="Hours to look back"),
     limit: int = Query(100, ge=1, le=1000),
     service: ContinueWatchingService = Depends(get_continue_watching_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(get_current_admin_user)
 ):
     """Get recent watch activity (admin only)"""
     try:
-        if not current_user.get("isAdmin"):
-            raise HTTPException(status_code=403, detail="Admin access required")
-        
         return service.get_recent_activity(hours=hours, limit=limit)
     except HTTPException:
         raise
@@ -462,13 +541,10 @@ async def get_recent_activity(
 async def bulk_update_progress(
     updates: List[Dict[str, Any]],
     service: ContinueWatchingService = Depends(get_continue_watching_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(get_current_admin_user)
 ):
     """Bulk update watch progress (admin only)"""
     try:
-        if not current_user.get("isAdmin"):
-            raise HTTPException(status_code=403, detail="Admin access required")
-        
         results = service.bulk_update_progress(updates)
         return results
     except HTTPException:
@@ -476,7 +552,18 @@ async def bulk_update_progress(
     except Exception as e:
         logger.error(f"Error in bulk update: {e}")
         raise HTTPException(status_code=500, detail="Internal server error")
-        
-# Add missing logger import at the top of the file
-import logging
-logger = logging.getLogger(__name__)
+
+@router.get("/admin/continue-watching/devices/popular", response_model=List[Dict[str, Any]])
+async def get_popular_devices(
+    limit: int = Query(10, ge=1, le=50),
+    service: ContinueWatchingService = Depends(get_continue_watching_service),
+    current_user: dict = Depends(get_current_admin_user)
+):
+    """Get most popular devices across platform (admin only)"""
+    try:
+        return service.get_popular_devices_across_platform(limit=limit)
+    except HTTPException:
+        raise
+    except Exception as e:
+        logger.error(f"Error retrieving popular devices: {e}")
+        raise HTTPException(status_code=500, detail="Internal server error")
