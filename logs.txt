@@ -83,3 +83,57 @@
 2025-11-18 13:40:52,874 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
 2025-11-18 13:41:39,694 - server - INFO - Shutting down Course Video API Server
 2025-11-18 13:41:39,707 - db.conn - INFO - MongoDB connection closed
+2025-11-18 15:04:48,608 - server - INFO - Starting Course Video API Server
+2025-11-18 15:04:48,609 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-18 15:04:48,637 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-18 15:04:48,638 - server - INFO - Successfully connected to MongoDB
+2025-11-18 15:04:48,642 - server - INFO - Database indexes ensured
+2025-11-18 15:06:46,273 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-18 15:06:46,407 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-18 15:06:46,420 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-18 15:07:21,180 - auth.service - ERROR - Invalid access token: Signature verification failed
+2025-11-18 15:07:42,606 - auth.service - ERROR - Invalid access token: Signature verification failed
+2025-11-18 15:08:14,995 - services.course_service - INFO - Retrieved 47 courses
+2025-11-18 15:08:38,797 - services.course_content_service - INFO - Retrieved 100 course contents
+2025-11-18 15:09:32,588 - services.section_bookmark_service - INFO - Retrieved 0 bookmarks for user 691c2bc5d7f16355cba073c7
+2025-11-18 15:10:31,282 - services.section_bookmark_service - INFO - Retrieved 0 bookmarks for user 691c2bc5d7f16355cba073c7
+2025-11-18 15:10:32,059 - services.section_bookmark_service - INFO - Retrieved 0 bookmarks for user 691c2bc5d7f16355cba073c7
+2025-11-18 15:10:39,829 - services.section_bookmark_service - INFO - Retrieved 0 bookmarks for user 691c2bc5d7f16355cba073c7
+2025-11-18 15:10:40,649 - services.section_bookmark_service - INFO - Retrieved 0 bookmarks for user 691c2bc5d7f16355cba073c7
+2025-11-18 15:11:36,537 - services.section_bookmark_service - INFO - Retrieved 0 bookmarks for user 691c2bc5d7f16355cba073c7
+2025-11-18 15:11:37,459 - services.section_bookmark_service - INFO - Retrieved 0 bookmarks for user 691c2bc5d7f16355cba073c7
+2025-11-18 15:11:46,417 - services.section_bookmark_service - INFO - Retrieved 0 bookmarks for user 691c2bc5d7f16355cba073c7
+2025-11-18 15:12:06,679 - services.section_bookmark_service - INFO - Retrieved 0 bookmarks for user 691c2bc5d7f16355cba073c7
+2025-11-18 15:12:13,704 - services.section_bookmark_service - INFO - Retrieved 0 bookmarks for user 691c2bc5d7f16355cba073c7
+2025-11-18 15:12:36,997 - services.section_bookmark_service - INFO - Retrieved 0 bookmarks for user 691c2bc5d7f16355cba073c7
+2025-11-18 15:12:37,753 - services.section_bookmark_service - INFO - Retrieved 0 bookmarks for user 691c2bc5d7f16355cba073c7
+2025-11-18 15:13:14,686 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c2bc5d7f16355cba073c7
+2025-11-18 15:14:31,693 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 691c2bc5d7f16355cba073c7
+2025-11-18 15:14:44,813 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 691c2bc5d7f16355cba073c7
+2025-11-18 15:15:04,672 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 691c2bc5d7f16355cba073c7
+2025-11-18 15:18:07,694 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-18 15:18:07,823 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-18 15:18:07,833 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-18 15:18:32,654 - services.course_content_service - INFO - Retrieved 100 course contents
+2025-11-18 15:20:33,774 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-18 15:20:33,891 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-18 15:20:33,900 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-18 15:21:23,300 - services.course_service - INFO - Retrieved 47 courses
+2025-11-18 15:23:24,158 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-18 15:23:24,275 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-18 15:23:24,287 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-18 15:23:49,429 - services.course_service - INFO - Retrieved 47 courses
+2025-11-18 15:24:35,953 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 691c2bc5d7f16355cba073c7
+2025-11-18 15:25:16,007 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 691c2bc5d7f16355cba073c7
+2025-11-18 15:25:24,209 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 691c2bc5d7f16355cba073c7
+2025-11-18 15:29:55,712 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-18 15:29:55,839 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-18 15:29:55,869 - auth.service - INFO - Created new user: eradiance@gmail.com
+2025-11-18 15:30:46,321 - services.continue_watching_service - INFO - Retrieved 0 continue watching items for user 691c439bdf497edaa5860277
+2025-11-18 15:31:12,750 - services.continue_watching_service - INFO - Retrieved 0 continue watching items for user 691c439bdf497edaa5860277
+2025-11-18 15:31:23,846 - services.continue_watching_service - INFO - Retrieved 0 continue watching items for user 691c439bdf497edaa5860277
+2025-11-18 15:31:43,081 - services.continue_watching_service - INFO - Retrieved 1 continue watching items for user 691c2bc5d7f16355cba073c7
+2025-11-18 15:32:04,066 - services.continue_watching_service - INFO - Retrieved 1 continue watching items for user 691c2bc5d7f16355cba073c7
+2025-11-18 15:32:18,155 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 691c2bc5d7f16355cba073c7
+2025-11-18 15:32:28,094 - services.continue_watching_service - INFO - Retrieved 1 continue watching items for user 691c2bc5d7f16355cba073c7
+2025-11-18 15:32:44,517 - services.continue_watching_service - INFO - Retrieved 1 continue watching items for user 691c2bc5d7f16355cba073c7

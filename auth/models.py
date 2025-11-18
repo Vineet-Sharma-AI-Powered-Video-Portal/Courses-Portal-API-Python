@@ -1,6 +1,6 @@
-from typing import Optional, Dict, Any
+from typing import Any, Dict, List, Optional
 from datetime import datetime
-from bson import ObjectId
+from auth.roles import ensure_user_roles, normalize_roles
 
 class UserModel:
     @staticmethod
@@ -18,12 +18,13 @@ class UserModel:
             "picture": profile_data.get("picture", ""),
             "locale": profile_data.get("locale", ""),
             "is_active": True,
-            "is_admin": False,
             "last_login": now,
             "created_at": now,
             "updated_at": now
         }
-        
+
+        user["roles"] = normalize_roles(profile_data.get("roles"), ensure_default=True)
+        user["is_admin"] = "admin" in user["roles"]
         return user
     
     @staticmethod
@@ -32,7 +33,7 @@ class UserModel:
         if not user_doc:
             return None
         
-        serialized = user_doc.copy()
+        serialized = ensure_user_roles(user_doc.copy())
         
         # Convert ObjectId to string
         if "_id" in serialized:
@@ -49,7 +50,8 @@ class UserModel:
         return serialized
 
 class TokenData:
-    def __init__(self, user_id: str, email: str, is_admin: bool = False):
+    def __init__(self, user_id: str, email: str, is_admin: bool = False, roles: Optional[List[str]] = None):
         self.user_id = user_id
         self.email = email
         self.is_admin = is_admin
+        self.roles = roles or []

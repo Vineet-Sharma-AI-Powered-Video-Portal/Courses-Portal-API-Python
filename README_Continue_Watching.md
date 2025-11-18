@@ -1180,7 +1180,7 @@ const userManager = new UserProgressManager('user-manager', 'admin_jwt_token');
 
 ## 🛡️ Security Features
 
-1. **Role-Based Access**: Only users with `is_admin: true` can access admin endpoints
+1. **Role-Based Access**: Personal endpoints require the `learner` (or higher) role, and admin endpoints require the `admin` role (the legacy `is_admin` flag stays in sync automatically)
 2. **Input Validation**: All user IDs and parameters are validated
 3. **Error Handling**: Proper error messages without exposing sensitive information
 4. **Rate Limiting**: Can be integrated with FastAPI rate limiting middleware

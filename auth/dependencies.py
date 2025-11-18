@@ -1,8 +1,10 @@
 import os
-from typing import Optional
+from typing import Callable, Optional, Sequence
+
 from fastapi import Depends, HTTPException, status
 from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
 
+from auth.roles import ensure_user_roles, has_required_roles, normalize_roles
 from auth.service import AuthService
 from db.conn import get_database
 
@@ -21,14 +23,16 @@ async def get_current_user(
     """Dependency to get current user from JWT token"""
     # If auth is disabled and no credentials provided, return dummy user
     if not os.getenv("AUTH_ENABLED", "true").lower() == "true" and not credentials:
-        return {
+        user = ensure_user_roles({
             "_id": "dummy-user-id",
             "email": "dummy@example.com", 
             "name": "Dummy User",
             "is_active": True,
             "is_admin": False,
-            "provider": "none"
-        }
+            "provider": "none",
+            "roles": ["learner"],
+        })
+        return user
     
     if not credentials:
         raise HTTPException(
@@ -55,7 +59,7 @@ async def get_current_user(
             headers={"WWW-Authenticate": "Bearer"},
         )
     
-    return user
+    return ensure_user_roles(user)
 
 async def get_current_active_user(
     current_user: dict = Depends(get_current_user)
@@ -72,7 +76,7 @@ async def get_current_admin_user(
     current_user: dict = Depends(get_current_active_user)
 ):
     """Dependency to get current admin user"""
-    if not current_user.get("is_admin", False):
+    if not has_required_roles(current_user, ["admin"], allow_admin_override=False):
         raise HTTPException(
             status_code=status.HTTP_403_FORBIDDEN,
             detail="Not enough permissions"
@@ -87,14 +91,15 @@ async def get_current_active_user_optional(
     try:
         # If auth is disabled and no credentials provided, return dummy user
         if not os.getenv("AUTH_ENABLED", "true").lower() == "true" and not credentials:
-            return {
+            return ensure_user_roles({
                 "_id": "dummy-user-id",
                 "email": "dummy@example.com", 
                 "name": "Dummy User",
                 "is_active": True,
                 "is_admin": False,
-                "provider": "none"
-            }
+                "provider": "none",
+                "roles": ["learner"],
+            })
         
         if not credentials:
             return None
@@ -108,6 +113,35 @@ async def get_current_active_user_optional(
         if user is None or not user.get("is_active", True):
             return None
         
-        return user
+        return ensure_user_roles(user)
     except Exception:
         return None
+
+
+def require_roles(
+    required_roles: Sequence[str],
+    *,
+    require_all: bool = False,
+    allow_admin_override: bool = True,
+) -> Callable:
+    """
+    Build a dependency that ensures the current user has specific roles.
+    """
+    normalized = normalize_roles(required_roles, ensure_default=False)
+    if not normalized:
+        raise ValueError("At least one role must be specified for role requirement checks.")
+
+    async def dependency(current_user: dict = Depends(get_current_active_user)):
+        if not has_required_roles(
+            current_user,
+            normalized,
+            require_all=require_all,
+            allow_admin_override=allow_admin_override,
+        ):
+            raise HTTPException(
+                status_code=status.HTTP_403_FORBIDDEN,
+                detail="Insufficient role permissions",
+            )
+        return current_user
+
+    return dependency
