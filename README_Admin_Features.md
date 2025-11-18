@@ -3,7 +3,7 @@
 ## 🔧 Admin Implementation Details
 
 ### 1. Admin Dependency Check
-The system uses `get_current_admin_user` dependency that checks if the user has `is_admin: true` in their user document:
+The system uses `get_current_admin_user` / `require_roles(["admin"])` dependencies that confirm the requester carries the `admin` role (the legacy `is_admin` flag is kept in sync automatically):
 
 ```python
 # From auth/dependencies.py
@@ -11,7 +11,7 @@ async def get_current_admin_user(
     current_user: dict = Depends(get_current_active_user)
 ):
     """Dependency to get current admin user"""
-    if not current_user.get("is_admin", False):
+    if not has_required_roles(current_user, ["admin"], allow_admin_override=False):
         raise HTTPException(
             status_code=status.HTTP_403_FORBIDDEN,
             detail="Not enough permissions"
@@ -20,7 +20,7 @@ async def get_current_admin_user(
 ```
 
 ### 2. User Structure for Admin Access
-For a user to have admin access, their document in the `users` collection should have:
+For a user to have admin access, their document in the `users` collection should contain the `admin` role (the `is_admin` flag will be derived automatically for backward compatibility):
 
 ```javascript
 {
@@ -28,14 +28,83 @@ For a user to have admin access, their document in the `users` collection should
   "email": "admin@example.com",
   "name": "Admin User",
   "is_active": true,
-  "is_admin": true,  // This enables admin access
+  "roles": ["admin"],
+  "is_admin": true,  // Derived field for legacy checks
   "provider": "email"
 }
 ```
 
+### 3. Available Roles & Promotion Flow
+| Role        | Description                                      | Typical Access                               |
+|-------------|--------------------------------------------------|----------------------------------------------|
+| `learner`   | Default role for anyone who signs in             | Personal progress endpoints                  |
+| `moderator` | Future moderation workflows (content reviews)    | Learner access + moderation tooling (TBD)    |
+| `instructor`| Course/content management features               | Learner access + instructor dashboards (TBD) |
+| `admin`     | Full platform control / analytics                | Everything, including `/admin/*` APIs        |
+
+Every user automatically receives the `learner` role the first time they authenticate (Google or any OpenID provider). To grant elevated access:
+
+1. **List users and inspect roles**
+   ```bash
+   curl -H "Authorization: Bearer <admin_token>" \
+     "http://localhost:8000/api/v1/admin/users?limit=50&skip=0"
+   ```
+2. **Promote to admin (replace entire role list)**
+   ```bash
+   curl -X PUT -H "Authorization: Bearer <admin_token>" \
+        -H "Content-Type: application/json" \
+        -d '{"roles":["admin"]}' \
+        "http://localhost:8000/api/v1/admin/users/507f1f77bcf86cd799439011/roles"
+   ```
+   This ensures the user now carries only the `admin` role (and the legacy `is_admin` flag becomes `true`).
+
+3. **Add or remove a single role (incremental updates)**
+   ```bash
+   # Add instructor role in addition to existing roles
+   curl -X POST -H "Authorization: Bearer <admin_token>" \
+        "http://localhost:8000/api/v1/admin/users/507f1f77bcf86cd799439011/roles/instructor"
+
+   # Remove instructor role but keep others (at least learner remains)
+   curl -X DELETE -H "Authorization: Bearer <admin_token>" \
+        "http://localhost:8000/api/v1/admin/users/507f1f77bcf86cd799439011/roles/instructor"
+   ```
+
+> **Tip:** If you previously toggled `is_admin` directly in MongoDB, make sure to also set `roles: ["admin"]` (or use the endpoints above) so new role-based helpers stay in sync.
+
 ## 🚀 Complete Admin Endpoints Usage
 
-### 1. Get All Continue Watching Items (Platform-wide)
+### 1. User & Role Management
+
+**List users**
+```bash
+curl -H "Authorization: Bearer <admin_token>" \
+  "http://localhost:8000/api/v1/admin/users?limit=50&skip=0"
+```
+
+**Fetch a single user**
+```bash
+curl -H "Authorization: Bearer <admin_token>" \
+  "http://localhost:8000/api/v1/admin/users/507f1f77bcf86cd799439011"
+```
+
+**Replace roles**
+```bash
+curl -X PUT -H "Authorization: Bearer <admin_token>" \
+     -H "Content-Type: application/json" \
+     -d '{"roles":["admin"]}' \
+     "http://localhost:8000/api/v1/admin/users/507f1f77bcf86cd799439011/roles"
+```
+
+**Add / remove a single role**
+```bash
+curl -X POST -H "Authorization: Bearer <admin_token>" \
+  "http://localhost:8000/api/v1/admin/users/507f1f77bcf86cd799439011/roles/instructor"
+
+curl -X DELETE -H "Authorization: Bearer <admin_token>" \
+  "http://localhost:8000/api/v1/admin/users/507f1f77bcf86cd799439011/roles/instructor"
+```
+
+### 2. Get All Continue Watching Items (Platform-wide)
 
 **Endpoint:** `GET /admin/continue-watching`
 
@@ -72,7 +141,7 @@ curl -H "Authorization: Bearer <admin_token>" \
 ]
 ```
 
-### 2. Get Continue Watching by Course
+### 3. Get Continue Watching by Course
 
 **Endpoint:** `GET /admin/continue-watching/course/{course_id}`
 
@@ -84,7 +153,7 @@ curl -H "Authorization: Bearer <admin_token>" \
 
 **Use Case:** Course analytics - see how users are progressing through a specific course.
 
-### 3. Get Recent Platform Activity
+### 4. Get Recent Platform Activity
 
 **Endpoint:** `GET /admin/continue-watching/activity/recent`
 
@@ -100,7 +169,7 @@ curl -H "Authorization: Bearer <admin_token>" \
 
 **Use Case:** Real-time dashboard of platform activity.
 
-### 4. Get Popular Devices Across Platform
+### 5. Get Popular Devices Across Platform
 
 **Endpoint:** `GET /admin/continue-watching/devices/popular`
 
@@ -134,7 +203,7 @@ curl -H "Authorization: Bearer <admin_token>" \
 
 **Use Case:** Device analytics for platform optimization.
 
-### 5. Bulk Update Progress
+### 6. Bulk Update Progress
 
 **Endpoint:** `POST /admin/continue-watching/bulk-update`
 
@@ -486,7 +555,7 @@ const userManager = new UserProgressManager('user-manager', 'admin_jwt_token');
 
 ## 🛡️ Security Features
 
-1. **Role-Based Access**: Only users with `is_admin: true` can access admin endpoints
+1. **Role-Based Access**: Learner endpoints require the `learner` role, while `/admin/*` endpoints enforce the `admin` role (the `is_admin` flag mirrors this automatically)
 2. **Input Validation**: All user IDs and parameters are validated
 3. **Error Handling**: Proper error messages without exposing sensitive information
 4. **Rate Limiting**: Can be integrated with FastAPI rate limiting middleware

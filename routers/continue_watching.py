@@ -4,12 +4,16 @@ import logging
 
 from db.conn import get_database
 from services.continue_watching_service import ContinueWatchingService
-from auth.dependencies import get_current_active_user, get_current_admin_user
+from auth.dependencies import require_roles
+from auth.roles import user_has_role
 from utils.validation import validate_object_id
 
 logger = logging.getLogger(__name__)
 
 router = APIRouter()
+
+learner_access = require_roles(["learner"])
+admin_access = require_roles(["admin"], allow_admin_override=False)
 
 def get_continue_watching_service():
     db = get_database()
@@ -22,13 +26,13 @@ async def get_continue_watching(
     limit: int = Query(20, ge=1, le=50, description="Number of items to return"),
     include_completed: bool = Query(False, description="Include completed content"),
     service: ContinueWatchingService = Depends(get_continue_watching_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(learner_access)
 ):
     """Get continue watching items for a user"""
     try:
         # If user_id is provided and current user is admin, use provided user_id
         # Otherwise, use current user's ID
-        target_user_id = user_id if user_id and current_user.get("is_admin") else current_user["_id"]
+        target_user_id = user_id if user_id and user_has_role(current_user, "admin") else current_user["_id"]
         
         if not validate_object_id(target_user_id):
             raise HTTPException(status_code=400, detail="Invalid user ID format")
@@ -50,12 +54,12 @@ async def get_continue_watching_by_user(
     limit: int = Query(20, ge=1, le=50, description="Number of items to return"),
     include_completed: bool = Query(False, description="Include completed content"),
     service: ContinueWatchingService = Depends(get_continue_watching_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(learner_access)
 ):
     """Get continue watching items for a specific user (admin only)"""
     try:
         # Check if current user is admin or requesting their own data
-        if user_id != current_user["_id"] and not current_user.get("is_admin"):
+        if user_id != current_user["_id"] and not user_has_role(current_user, "admin"):
             raise HTTPException(status_code=403, detail="Insufficient permissions")
         
         if not validate_object_id(user_id):
@@ -77,11 +81,11 @@ async def get_content_progress(
     content_id: str,
     user_id: Optional[str] = Query(None, description="User ID (admin only)"),
     service: ContinueWatchingService = Depends(get_continue_watching_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(learner_access)
 ):
     """Get watch progress for specific content"""
     try:
-        target_user_id = user_id if user_id and current_user.get("is_admin") else current_user["_id"]
+        target_user_id = user_id if user_id and user_has_role(current_user, "admin") else current_user["_id"]
         
         if not validate_object_id(target_user_id) or not validate_object_id(content_id):
             raise HTTPException(status_code=400, detail="Invalid ID format")
@@ -103,12 +107,12 @@ async def get_user_content_progress(
     user_id: str,
     content_id: str,
     service: ContinueWatchingService = Depends(get_continue_watching_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(learner_access)
 ):
     """Get watch progress for specific content of a user (admin only)"""
     try:
         # Check if current user is admin or requesting their own data
-        if user_id != current_user["_id"] and not current_user.get("is_admin"):
+        if user_id != current_user["_id"] and not user_has_role(current_user, "admin"):
             raise HTTPException(status_code=403, detail="Insufficient permissions")
         
         if not validate_object_id(user_id) or not validate_object_id(content_id):
@@ -133,12 +137,12 @@ async def upsert_watch_progress(
     response: Response,
     user_id: Optional[str] = Query(None, description="User ID (admin only)"),
     service: ContinueWatchingService = Depends(get_continue_watching_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(learner_access)
 ):
     """Create or update watch progress"""
     try:
         # Determine target user ID
-        target_user_id = user_id if user_id and current_user.get("is_admin") else current_user["_id"]
+        target_user_id = user_id if user_id and user_has_role(current_user, "admin") else current_user["_id"]
         
         # Override userId in progress_data with target user ID
         progress_data["userId"] = target_user_id
@@ -183,7 +187,7 @@ async def upsert_watch_progress_for_user(
     progress_data: Dict[str, Any],
     response: Response,
     service: ContinueWatchingService = Depends(get_continue_watching_service),
-    current_user: dict = Depends(get_current_admin_user)
+    current_user: dict = Depends(admin_access)
 ):
     """Create or update watch progress for a specific user (admin only)"""
     try:
@@ -219,11 +223,11 @@ async def update_watch_progress(
     user_id: Optional[str] = Query(None, description="User ID (admin only)"),
     if_match: Optional[str] = Header(None, alias="If-Match"),
     service: ContinueWatchingService = Depends(get_continue_watching_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(learner_access)
 ):
     """Update watch progress"""
     try:
-        target_user_id = user_id if user_id and current_user.get("is_admin") else current_user["_id"]
+        target_user_id = user_id if user_id and user_has_role(current_user, "admin") else current_user["_id"]
         
         if not validate_object_id(progress_id) or not validate_object_id(target_user_id):
             raise HTTPException(status_code=400, detail="Invalid ID format")
@@ -256,11 +260,11 @@ async def mark_content_completed(
     content_id: str,
     user_id: Optional[str] = Query(None, description="User ID (admin only)"),
     service: ContinueWatchingService = Depends(get_continue_watching_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(learner_access)
 ):
     """Mark content as completed"""
     try:
-        target_user_id = user_id if user_id and current_user.get("is_admin") else current_user["_id"]
+        target_user_id = user_id if user_id and user_has_role(current_user, "admin") else current_user["_id"]
         
         if not validate_object_id(target_user_id) or not validate_object_id(content_id):
             raise HTTPException(status_code=400, detail="Invalid ID format")
@@ -282,7 +286,7 @@ async def mark_user_content_completed(
     user_id: str,
     content_id: str,
     service: ContinueWatchingService = Depends(get_continue_watching_service),
-    current_user: dict = Depends(get_current_admin_user)
+    current_user: dict = Depends(admin_access)
 ):
     """Mark content as completed for a specific user (admin only)"""
     try:
@@ -306,11 +310,11 @@ async def reset_content_progress(
     content_id: str,
     user_id: Optional[str] = Query(None, description="User ID (admin only)"),
     service: ContinueWatchingService = Depends(get_continue_watching_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(learner_access)
 ):
     """Reset watch progress for content"""
     try:
-        target_user_id = user_id if user_id and current_user.get("is_admin") else current_user["_id"]
+        target_user_id = user_id if user_id and user_has_role(current_user, "admin") else current_user["_id"]
         
         if not validate_object_id(target_user_id) or not validate_object_id(content_id):
             raise HTTPException(status_code=400, detail="Invalid ID format")
@@ -332,11 +336,11 @@ async def get_recently_completed(
     user_id: Optional[str] = Query(None, description="User ID (admin only)"),
     limit: int = Query(10, ge=1, le=50),
     service: ContinueWatchingService = Depends(get_continue_watching_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(learner_access)
 ):
     """Get recently completed content"""
     try:
-        target_user_id = user_id if user_id and current_user.get("is_admin") else current_user["_id"]
+        target_user_id = user_id if user_id and user_has_role(current_user, "admin") else current_user["_id"]
         
         if not validate_object_id(target_user_id):
             raise HTTPException(status_code=400, detail="Invalid user ID format")
@@ -352,11 +356,11 @@ async def get_recently_completed(
 async def get_watch_statistics(
     user_id: Optional[str] = Query(None, description="User ID (admin only)"),
     service: ContinueWatchingService = Depends(get_continue_watching_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(learner_access)
 ):
     """Get watch statistics for a user"""
     try:
-        target_user_id = user_id if user_id and current_user.get("is_admin") else current_user["_id"]
+        target_user_id = user_id if user_id and user_has_role(current_user, "admin") else current_user["_id"]
         
         if not validate_object_id(target_user_id):
             raise HTTPException(status_code=400, detail="Invalid user ID format")
@@ -373,7 +377,7 @@ async def get_watch_statistics(
 async def get_user_watch_statistics(
     user_id: str,
     service: ContinueWatchingService = Depends(get_continue_watching_service),
-    current_user: dict = Depends(get_current_admin_user)
+    current_user: dict = Depends(admin_access)
 ):
     """Get watch statistics for a specific user (admin only)"""
     try:
@@ -393,11 +397,11 @@ async def cleanup_old_progress(
     user_id: Optional[str] = Query(None, description="User ID (admin only)"),
     days_old: int = Query(90, ge=30, le=365, description="Clean up progress older than X days"),
     service: ContinueWatchingService = Depends(get_continue_watching_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(learner_access)
 ):
     """Clean up old watch progress records"""
     try:
-        target_user_id = user_id if user_id and current_user.get("is_admin") else current_user["_id"]
+        target_user_id = user_id if user_id and user_has_role(current_user, "admin") else current_user["_id"]
         
         if not validate_object_id(target_user_id):
             raise HTTPException(status_code=400, detail="Invalid user ID format")
@@ -416,11 +420,11 @@ async def cleanup_old_progress(
 async def get_device_statistics(
     user_id: Optional[str] = Query(None, description="User ID (admin only)"),
     service: ContinueWatchingService = Depends(get_continue_watching_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(learner_access)
 ):
     """Get device usage statistics for a user"""
     try:
-        target_user_id = user_id if user_id and current_user.get("is_admin") else current_user["_id"]
+        target_user_id = user_id if user_id and user_has_role(current_user, "admin") else current_user["_id"]
         
         if not validate_object_id(target_user_id):
             raise HTTPException(status_code=400, detail="Invalid user ID format")
@@ -440,11 +444,11 @@ async def get_progress_by_device(
     user_id: Optional[str] = Query(None, description="User ID (admin only)"),
     limit: int = Query(20, ge=1, le=100),
     service: ContinueWatchingService = Depends(get_continue_watching_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(learner_access)
 ):
     """Get watch progress filtered by device information"""
     try:
-        target_user_id = user_id if user_id and current_user.get("is_admin") else current_user["_id"]
+        target_user_id = user_id if user_id and user_has_role(current_user, "admin") else current_user["_id"]
         
         if not validate_object_id(target_user_id):
             raise HTTPException(status_code=400, detail="Invalid user ID format")
@@ -465,7 +469,7 @@ async def get_progress_by_device(
 async def migrate_device_progress(
     migration_data: Dict[str, Any],
     service: ContinueWatchingService = Depends(get_continue_watching_service),
-    current_user: dict = Depends(get_current_active_user)
+    current_user: dict = Depends(learner_access)
 ):
     """Migrate progress from one device to another"""
     try:
@@ -491,7 +495,7 @@ async def get_all_continue_watching(
     limit: int = Query(100, ge=1, le=1000),
     skip: int = Query(0, ge=0),
     service: ContinueWatchingService = Depends(get_continue_watching_service),
-    current_user: dict = Depends(get_current_admin_user)
+    current_user: dict = Depends(admin_access)
 ):
     """Get all continue watching items (admin only)"""
     try:
@@ -507,7 +511,7 @@ async def get_continue_watching_by_course(
     course_id: str,
     limit: int = Query(100, ge=1, le=1000),
     service: ContinueWatchingService = Depends(get_continue_watching_service),
-    current_user: dict = Depends(get_current_admin_user)
+    current_user: dict = Depends(admin_access)
 ):
     """Get continue watching items for a course (admin only)"""
     try:
@@ -526,7 +530,7 @@ async def get_recent_activity(
     hours: int = Query(24, ge=1, le=168, description="Hours to look back"),
     limit: int = Query(100, ge=1, le=1000),
     service: ContinueWatchingService = Depends(get_continue_watching_service),
-    current_user: dict = Depends(get_current_admin_user)
+    current_user: dict = Depends(admin_access)
 ):
     """Get recent watch activity (admin only)"""
     try:
@@ -541,7 +545,7 @@ async def get_recent_activity(
 async def bulk_update_progress(
     updates: List[Dict[str, Any]],
     service: ContinueWatchingService = Depends(get_continue_watching_service),
-    current_user: dict = Depends(get_current_admin_user)
+    current_user: dict = Depends(admin_access)
 ):
     """Bulk update watch progress (admin only)"""
     try:
@@ -557,7 +561,7 @@ async def bulk_update_progress(
 async def get_popular_devices(
     limit: int = Query(10, ge=1, le=50),
     service: ContinueWatchingService = Depends(get_continue_watching_service),
-    current_user: dict = Depends(get_current_admin_user)
+    current_user: dict = Depends(admin_access)
 ):
     """Get most popular devices across platform (admin only)"""
     try:
