@@ -25,7 +25,8 @@ def get_optional_user_dependency():
                 "name": "Dummy User",
                 "is_active": True,
                 "is_admin": False,
-                "provider": "none"
+                "provider": "none",
+                "roles": ["learner"],
             }
         return get_dummy_user
 
@@ -45,7 +46,8 @@ def get_optional_admin_dependency():
                 "name": "Dummy Admin",
                 "is_active": True,
                 "is_admin": True,
-                "provider": "none"
+                "provider": "none",
+                "roles": ["admin"],
             }
         return get_dummy_admin_user
 
