@@ -73,3 +73,13 @@
 2025-11-17 21:46:43,879 - db.conn - INFO - Successfully connected to database: courseScanner
 2025-11-17 21:46:43,880 - server - INFO - Successfully connected to MongoDB
 2025-11-17 21:46:43,882 - server - INFO - Database indexes ensured
+2025-11-18 13:40:32,741 - server - INFO - Starting Course Video API Server
+2025-11-18 13:40:32,741 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-18 13:40:32,759 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-18 13:40:32,761 - server - INFO - Successfully connected to MongoDB
+2025-11-18 13:40:32,771 - server - INFO - Database indexes ensured
+2025-11-18 13:40:52,716 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-18 13:40:52,862 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-18 13:40:52,874 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-18 13:41:39,694 - server - INFO - Shutting down Course Video API Server
+2025-11-18 13:41:39,707 - db.conn - INFO - MongoDB connection closed
