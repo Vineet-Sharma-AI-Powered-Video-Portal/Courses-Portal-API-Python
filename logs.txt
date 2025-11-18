@@ -73,3 +73,26 @@
 2025-11-17 21:46:43,879 - db.conn - INFO - Successfully connected to database: courseScanner
 2025-11-17 21:46:43,880 - server - INFO - Successfully connected to MongoDB
 2025-11-17 21:46:43,882 - server - INFO - Database indexes ensured
+2025-11-18 06:57:56,637 - server - INFO - Starting Course Video API Server
+2025-11-18 06:57:56,637 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-18 06:57:56,678 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-18 06:57:56,681 - server - INFO - Successfully connected to MongoDB
+2025-11-18 06:57:56,697 - server - INFO - Database indexes ensured
+2025-11-18 06:58:29,495 - server - INFO - Shutting down Course Video API Server
+2025-11-18 06:58:29,498 - db.conn - INFO - MongoDB connection closed
+2025-11-18 06:58:33,430 - server - INFO - Starting Course Video API Server
+2025-11-18 06:58:33,430 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-18 06:58:33,440 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-18 06:58:33,442 - server - INFO - Successfully connected to MongoDB
+2025-11-18 06:58:33,444 - server - INFO - Database indexes ensured
+2025-11-18 06:59:02,343 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-18 06:59:02,459 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-18 06:59:02,471 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-18 06:59:18,074 - server - INFO - Shutting down Course Video API Server
+2025-11-18 06:59:18,077 - db.conn - INFO - MongoDB connection closed
+2025-11-18 06:59:25,589 - server - INFO - Starting Course Video API Server
+2025-11-18 06:59:25,590 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-18 06:59:25,599 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-18 06:59:25,600 - server - INFO - Successfully connected to MongoDB
+2025-11-18 06:59:25,603 - server - INFO - Database indexes ensured
+2025-11-18 07:00:05,459 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 691b8075a45d2c9f93a6d39c
