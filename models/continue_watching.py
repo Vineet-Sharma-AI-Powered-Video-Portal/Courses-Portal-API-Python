@@ -9,12 +9,47 @@ class ContinueWatchingModel:
         now = datetime.utcnow()
         user_oid = ObjectId(user_id)
         
+        # watch_progress = {
+        #     "userId": ObjectId(data["userId"]),
+        #     "courseId": ObjectId(data["courseId"]),
+        #     "sectionId": ObjectId(data["sectionId"]),
+        #     "contentId": ObjectId(data.get("contentId", data["sectionId"])),
+        #     "title": data.get("title", ""),
+        #     "description": data.get("description", ""),
+        #     "thumbnail": data.get("thumbnail", ""),
+        #     "currentTime": data.get("currentTime", 0),
+        #     "duration": data.get("duration", 0),
+        #     "progressPercentage": data.get("progressPercentage", 0),
+        #     "lastWatchedAt": now,
+        #     "completed": data.get("completed", False),
+        #     "isActive": data.get("isActive", True),
+        #     # Device information
+        #     "deviceInfo": {
+        #         "platform": data.get("deviceInfo", {}).get("platform", ""),
+        #         "browser": data.get("deviceInfo", {}).get("browser", ""),
+        #         "deviceType": data.get("deviceInfo", {}).get("deviceType", ""),
+        #         "userAgent": data.get("deviceInfo", {}).get("userAgent", ""),
+        #         "ipAddress": data.get("deviceInfo", {}).get("ipAddress", ""),
+        #         "screenResolution": data.get("deviceInfo", {}).get("screenResolution", ""),
+        #         "isMobile": data.get("deviceInfo", {}).get("isMobile", False),
+        #         "isTablet": data.get("deviceInfo", {}).get("isTablet", False),
+        #         "isDesktop": data.get("deviceInfo", {}).get("isDesktop", False)
+        #     },
+        #     "createdAt": now,
+        #     "updatedAt": now,
+        #     "createdBy": user_oid,
+        #     "updatedBy": user_oid
+        # }
+        
         watch_progress = {
             "userId": ObjectId(data["userId"]),
             "courseId": ObjectId(data["courseId"]),
             "sectionId": ObjectId(data["sectionId"]),
             "contentId": ObjectId(data.get("contentId", data["sectionId"])),
-            "title": data.get("title", ""),
+            "courserTitle": data.get("courserTitle", ""),
+            "sectionTitle": data.get("sectionTitle", ""),
+            "videoTitle": data.get("videoTitle", ""),
+            "videoFile": data.get("videoFile", ""),
             "description": data.get("description", ""),
             "thumbnail": data.get("thumbnail", ""),
             "currentTime": data.get("currentTime", 0),
@@ -40,19 +75,18 @@ class ContinueWatchingModel:
             "createdBy": user_oid,
             "updatedBy": user_oid
         }
-        
         return watch_progress
     
     @staticmethod
     def update_watch_progress(data: Dict[str, Any], user_id: str) -> Dict[str, Any]:
         """Create update document for watch progress"""
         update_data = {}
-        
+                
         update_fields = [
-            "title", "description", "thumbnail", "currentTime", "duration",
+            "courserTitle", "sectionTitle", "videoTitle", "videoURL", "description", "thumbnail", "currentTime", "duration",
             "progressPercentage", "completed", "isActive"
         ]
-        
+
         for field in update_fields:
             if field in data:
                 update_data[field] = data[field]

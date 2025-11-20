@@ -4563,3 +4563,1180 @@
 2025-11-20 16:22:45,469 - db.conn - INFO - Successfully connected to database: courseScanner
 2025-11-20 16:22:45,471 - server - INFO - Successfully connected to MongoDB
 2025-11-20 16:22:45,475 - server - INFO - Database indexes ensured
+2025-11-20 16:25:20,539 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-20 16:25:20,783 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-20 16:25:20,791 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-20 16:25:42,214 - auth.service - ERROR - Access token has expired
+2025-11-20 16:25:55,328 - services.course_service - INFO - Retrieved 10 courses
+2025-11-20 16:25:59,044 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 16:25:59,106 - services.section_bookmark_service - INFO - Retrieved 9 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:26:03,729 - services.section_bookmark_service - INFO - Retrieved 9 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:26:49,442 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 16:26:49,494 - services.section_bookmark_service - INFO - Retrieved 9 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:26:51,639 - services.section_bookmark_service - INFO - Retrieved 9 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:26:58,913 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691c7d76cd9a938e4f8b1595
+2025-11-20 16:27:24,124 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 16:27:24,173 - services.section_bookmark_service - INFO - Retrieved 9 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:27:27,750 - services.section_bookmark_service - INFO - Retrieved 9 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:27:33,181 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691c7d76cd9a938e4f8b1595
+2025-11-20 16:28:06,426 - services.section_bookmark_service - INFO - Hard deleted bookmark with ID: 691c897ccd9a938e4f8b15a0
+2025-11-20 16:28:08,379 - services.section_bookmark_service - INFO - Hard deleted bookmark with ID: 691c7d76cd9a938e4f8b1595
+2025-11-20 16:28:09,544 - services.section_bookmark_service - INFO - Hard deleted bookmark with ID: 691c8b09cd9a938e4f8b15a9
+2025-11-20 16:28:11,535 - services.section_bookmark_service - INFO - Hard deleted bookmark with ID: 691dd0e54183b2f42d5377b7
+2025-11-20 16:28:12,665 - services.section_bookmark_service - INFO - Hard deleted bookmark with ID: 691daab34183b2f42d5377b2
+2025-11-20 16:28:13,682 - services.section_bookmark_service - INFO - Hard deleted bookmark with ID: 691daab74183b2f42d5377b3
+2025-11-20 16:28:19,160 - services.section_bookmark_service - INFO - Hard deleted bookmark with ID: 691dda9c4183b2f42d5377b8
+2025-11-20 16:28:22,631 - services.section_bookmark_service - INFO - Hard deleted bookmark with ID: 691ddf774183b2f42d5377b9
+2025-11-20 16:28:39,885 - services.section_bookmark_service - INFO - Hard deleted bookmark with ID: 691dee934183b2f42d5377bb
+2025-11-20 16:28:46,958 - services.course_section_assets_service - INFO - Retrieved 20 section assets for course 690e3aeba665142da640b72a
+2025-11-20 16:28:48,180 - services.section_bookmark_service - INFO - Retrieved 0 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:28:49,562 - services.course_section_assets_service - INFO - Retrieved 20 section assets for course 690e3aeba665142da640b72a
+2025-11-20 16:28:51,432 - services.section_bookmark_service - INFO - Retrieved 0 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:29:06,472 - services.section_bookmark_service - INFO - Created bookmark with ID: 691ef47a2851aa2a4edd8167 for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:29:16,370 - services.course_section_assets_service - INFO - Retrieved 20 section assets for course 690e3aeba665142da640b72a
+2025-11-20 16:29:17,362 - services.section_bookmark_service - INFO - Retrieved 1 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:29:20,950 - services.section_bookmark_service - INFO - Created bookmark with ID: 691ef4882851aa2a4edd8168 for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:29:25,003 - services.course_section_assets_service - INFO - Retrieved 20 section assets for course 690e3aeba665142da640b72a
+2025-11-20 16:29:25,938 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:29:29,325 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef47a2851aa2a4edd8167
+2025-11-20 16:29:36,483 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 16:29:36,535 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:29:41,275 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:30:11,970 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 16:30:12,018 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:30:21,826 - services.section_bookmark_service - INFO - Hard deleted bookmark with ID: 691ef4882851aa2a4edd8168
+2025-11-20 16:30:25,256 - services.course_section_assets_service - INFO - Retrieved 20 section assets for course 690e3aeba665142da640b72a
+2025-11-20 16:30:26,139 - services.section_bookmark_service - INFO - Retrieved 1 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:30:34,190 - services.continue_watching_service - INFO - Created watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:30:34,368 - services.section_bookmark_service - INFO - Created bookmark with ID: 691ef4d22851aa2a4edd816a for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:30:35,178 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:30:36,184 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:30:37,181 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:30:38,178 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:30:39,176 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:30:40,178 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:30:40,437 - services.course_section_assets_service - INFO - Retrieved 20 section assets for course 690e3aeba665142da640b72a
+2025-11-20 16:30:41,199 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:30:41,324 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:30:42,178 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:30:43,176 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:30:44,183 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:30:45,176 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:30:46,175 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:30:47,183 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:30:48,175 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:30:49,183 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:30:50,185 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:30:51,176 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:30:52,184 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:30:53,186 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:30:54,183 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:30:55,191 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:30:56,185 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:30:57,180 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:30:58,179 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:30:59,187 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:00,187 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:01,186 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:02,181 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:03,189 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:04,189 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:05,186 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:06,188 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:07,195 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:08,182 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:09,182 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:10,191 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:11,196 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:12,183 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:13,191 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:14,192 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:15,196 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:16,189 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:17,193 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:18,191 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:19,186 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:20,193 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:21,194 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:22,187 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:23,188 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:24,196 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:25,199 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:26,194 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:27,191 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:28,189 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:29,197 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:30,191 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:31,200 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:32,196 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:33,192 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:34,195 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:35,198 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:36,200 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:37,194 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:38,205 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:39,201 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:40,202 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:41,194 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:42,194 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:43,201 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:44,202 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:45,198 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:46,195 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:47,201 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:48,202 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:49,203 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:50,206 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:51,204 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:52,204 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:53,199 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:54,197 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:55,206 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:56,207 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:57,218 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:58,199 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:31:59,206 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:00,210 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:01,208 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:02,201 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:03,207 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:04,208 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:05,206 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:06,201 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:07,221 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:08,225 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:09,204 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:10,204 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:11,207 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:12,204 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:13,204 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:14,208 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:15,215 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:16,216 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:17,211 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:18,210 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:19,212 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:20,210 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:21,207 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:22,214 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:23,215 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:24,209 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:25,213 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:26,215 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:27,218 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:28,210 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:29,214 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:30,214 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:31,215 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:32,208 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:33,207 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:34,231 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:35,273 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:36,229 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:37,215 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:38,215 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:39,217 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:40,220 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:41,218 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:42,216 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:43,224 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:44,223 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:45,221 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:46,219 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:47,219 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:48,219 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:49,219 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:50,243 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:51,230 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:52,220 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:53,224 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:54,230 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:55,230 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:56,228 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:57,221 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:58,230 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:32:59,228 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:00,232 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:01,223 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:02,229 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:03,235 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:04,224 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:05,238 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:06,231 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:07,233 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:08,231 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:09,231 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:10,228 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:11,232 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:12,227 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:13,228 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:14,233 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:15,239 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:16,227 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:17,228 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:18,234 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:19,250 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:20,231 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:21,234 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:22,235 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:23,240 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:24,230 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:25,243 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:26,234 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:27,232 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:28,231 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:29,237 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:30,240 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:31,233 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:32,242 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:33,239 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:34,236 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:35,240 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:36,237 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:37,234 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:38,236 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:39,236 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:40,093 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 16:33:40,150 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:33:40,258 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:41,256 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:42,249 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:43,268 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:44,266 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:45,256 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:46,267 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:47,264 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:48,257 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:49,261 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-11-20 16:33:50,679 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 16:33:50,743 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:33:56,186 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:34:04,450 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef47a2851aa2a4edd8167
+2025-11-20 16:34:10,079 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 16:34:10,131 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:34:18,453 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:34:21,986 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef47a2851aa2a4edd8167
+2025-11-20 16:34:24,604 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 16:34:24,654 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:34:28,235 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:34:33,673 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef47a2851aa2a4edd8167
+2025-11-20 16:34:36,627 - services.section_bookmark_service - INFO - Hard deleted bookmark with ID: 691ef47a2851aa2a4edd8167
+2025-11-20 16:34:44,343 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 16:34:44,395 - services.section_bookmark_service - INFO - Retrieved 1 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:34:49,233 - services.section_bookmark_service - INFO - Retrieved 1 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:34:54,886 - services.section_bookmark_service - INFO - Created bookmark with ID: 691ef5d62851aa2a4edd816b for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:35:04,939 - services.course_section_assets_service - INFO - Retrieved 20 section assets for course 690e3aeba665142da640b72a
+2025-11-20 16:35:06,313 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:35:14,820 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef5d62851aa2a4edd816b
+2025-11-20 16:35:17,492 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 16:35:17,536 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:35:21,411 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:35:27,307 - services.section_bookmark_service - INFO - Hard deleted bookmark with ID: 691ef5d62851aa2a4edd816b
+2025-11-20 16:35:36,096 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 16:35:36,142 - services.section_bookmark_service - INFO - Retrieved 1 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:35:39,202 - services.section_bookmark_service - INFO - Retrieved 1 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:38:10,228 - services.course_section_assets_service - INFO - Retrieved 20 section assets for course 690e3aeba665142da640b72a
+2025-11-20 16:38:11,295 - services.section_bookmark_service - INFO - Retrieved 1 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:38:15,441 - services.section_bookmark_service - INFO - Created bookmark with ID: 691ef69f2851aa2a4edd816c for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:38:18,344 - services.course_section_assets_service - INFO - Retrieved 20 section assets for course 690e3aeba665142da640b72a
+2025-11-20 16:38:19,582 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:39:42,146 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef69f2851aa2a4edd816c
+2025-11-20 16:40:05,302 - services.course_section_assets_service - INFO - Retrieved 20 section assets for course 690e3aeba665142da640b72a
+2025-11-20 16:40:06,228 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:40:09,888 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:40:10,004 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 16:40:19,365 - services.section_bookmark_service - INFO - Hard deleted bookmark with ID: 691ef69f2851aa2a4edd816c
+2025-11-20 16:43:32,490 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 16:43:32,531 - services.section_bookmark_service - INFO - Retrieved 1 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:43:45,021 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 16:43:45,078 - services.section_bookmark_service - INFO - Retrieved 1 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:43:56,663 - services.section_bookmark_service - INFO - Created bookmark with ID: 691ef7f42851aa2a4edd816d for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:45:33,423 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef7f42851aa2a4edd816d
+2025-11-20 16:45:51,253 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 16:45:51,307 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:46:05,480 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 16:46:05,534 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:46:13,329 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:47:39,133 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 16:47:39,199 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:48:28,798 - auth.service - ERROR - Access token has expired
+2025-11-20 16:48:43,749 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-20 16:48:43,877 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-20 16:48:43,887 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-20 16:49:15,765 - services.section_bookmark_service - ERROR - Error deleting bookmark 691ef7f42851aa2a4edd816d: name 'datetime' is not defined
+2025-11-20 16:49:41,287 - services.section_bookmark_service - ERROR - Error deleting bookmark 691ef7f42851aa2a4edd816d: name 'datetime' is not defined
+2025-11-20 16:50:04,426 - server - INFO - Shutting down Course Video API Server
+2025-11-20 16:50:04,429 - db.conn - INFO - MongoDB connection closed
+2025-11-20 16:50:08,579 - server - INFO - Starting Course Video API Server
+2025-11-20 16:50:08,579 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-20 16:50:08,604 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-20 16:50:08,607 - server - INFO - Successfully connected to MongoDB
+2025-11-20 16:50:08,610 - server - INFO - Database indexes ensured
+2025-11-20 16:50:14,983 - services.section_bookmark_service - INFO - Hard deleted bookmark with ID: 691ef7f42851aa2a4edd816d
+2025-11-20 16:50:37,734 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 16:50:37,795 - services.section_bookmark_service - INFO - Retrieved 1 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:50:41,445 - services.section_bookmark_service - INFO - Retrieved 1 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:50:49,202 - services.section_bookmark_service - INFO - Created bookmark with ID: 691ef99197c0cf41172f9f66 for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:50:55,123 - services.course_section_assets_service - INFO - Retrieved 20 section assets for course 690e3aeba665142da640b72a
+2025-11-20 16:50:56,100 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 16:55:10,734 - auth.service - ERROR - Access token has expired
+2025-11-20 16:55:38,843 - auth.service - ERROR - Access token has expired
+2025-11-20 16:59:56,624 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:02:03,886 - auth.service - ERROR - Access token has expired
+2025-11-20 17:02:03,888 - auth.service - ERROR - Access token has expired
+2025-11-20 17:02:16,887 - auth.service - ERROR - Access token has expired
+2025-11-20 17:02:38,938 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:02:39,059 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:02:44,661 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:03:18,142 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:03:18,205 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:03:26,141 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:03:26,302 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:04:59,848 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:04:59,908 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:05:05,606 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:05:12,184 - services.section_bookmark_service - ERROR - Error creating bookmark: E11000 duplicate key error collection: courseScanner.sectionBookmarks index: userId_1_sectionId_1 dup key: { userId: ObjectId('691c7c20cd9a938e4f8b1592'), sectionId: ObjectId('690e3aeba665142da640b72c') }, full error: {'index': 0, 'code': 11000, 'errmsg': "E11000 duplicate key error collection: courseScanner.sectionBookmarks index: userId_1_sectionId_1 dup key: { userId: ObjectId('691c7c20cd9a938e4f8b1592'), sectionId: ObjectId('690e3aeba665142da640b72c') }", 'keyPattern': {'userId': 1, 'sectionId': 1}, 'keyValue': {'userId': ObjectId('691c7c20cd9a938e4f8b1592'), 'sectionId': ObjectId('690e3aeba665142da640b72c')}}
+2025-11-20 17:05:20,686 - services.section_bookmark_service - ERROR - Error creating bookmark: E11000 duplicate key error collection: courseScanner.sectionBookmarks index: userId_1_sectionId_1 dup key: { userId: ObjectId('691c7c20cd9a938e4f8b1592'), sectionId: ObjectId('690e3aeba665142da640b72c') }, full error: {'index': 0, 'code': 11000, 'errmsg': "E11000 duplicate key error collection: courseScanner.sectionBookmarks index: userId_1_sectionId_1 dup key: { userId: ObjectId('691c7c20cd9a938e4f8b1592'), sectionId: ObjectId('690e3aeba665142da640b72c') }", 'keyPattern': {'userId': 1, 'sectionId': 1}, 'keyValue': {'userId': ObjectId('691c7c20cd9a938e4f8b1592'), 'sectionId': ObjectId('690e3aeba665142da640b72c')}}
+2025-11-20 17:05:29,189 - server - INFO - Shutting down Course Video API Server
+2025-11-20 17:05:29,192 - db.conn - INFO - MongoDB connection closed
+2025-11-20 17:05:32,446 - server - INFO - Starting Course Video API Server
+2025-11-20 17:05:32,447 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-20 17:05:32,461 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-20 17:05:32,462 - server - INFO - Successfully connected to MongoDB
+2025-11-20 17:05:32,464 - server - INFO - Database indexes ensured
+2025-11-20 17:05:40,326 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:05:40,441 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:05:50,795 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:05:59,623 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:06:28,420 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:06:41,365 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:06:41,533 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:06:47,084 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:07:04,693 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:07:18,102 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:07:18,201 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:07:22,593 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:07:28,753 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:07:45,610 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:07:45,702 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:07:52,141 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:07:58,949 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:09:14,226 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:09:14,337 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:09:36,346 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:09:36,430 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:09:47,690 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:09:55,209 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:09:55,277 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:10:05,665 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:10:14,131 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:10:14,269 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:10:18,403 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:10:21,779 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:10:29,596 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:10:29,675 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:10:33,116 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:10:41,797 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:10:52,910 - services.course_section_assets_service - INFO - Retrieved 20 section assets for course 690e3aeba665142da640b72a
+2025-11-20 17:10:54,052 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:10:59,407 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:10:59,484 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:11:04,412 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:11:06,875 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:11:13,626 - services.section_bookmark_service - ERROR - Error creating bookmark: E11000 duplicate key error collection: courseScanner.sectionBookmarks index: userId_1_sectionId_1 dup key: { userId: ObjectId('691c7c20cd9a938e4f8b1592'), sectionId: ObjectId('690e3aeba665142da640b72c') }, full error: {'index': 0, 'code': 11000, 'errmsg': "E11000 duplicate key error collection: courseScanner.sectionBookmarks index: userId_1_sectionId_1 dup key: { userId: ObjectId('691c7c20cd9a938e4f8b1592'), sectionId: ObjectId('690e3aeba665142da640b72c') }", 'keyPattern': {'userId': 1, 'sectionId': 1}, 'keyValue': {'userId': ObjectId('691c7c20cd9a938e4f8b1592'), 'sectionId': ObjectId('690e3aeba665142da640b72c')}}
+2025-11-20 17:11:17,947 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:11:17,996 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:11:27,514 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:11:27,736 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:11:37,345 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:11:45,387 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:11:51,254 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:11:51,329 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:12:09,201 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:12:29,702 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:12:29,797 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:12:33,652 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:12:40,367 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:12:59,512 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:12:59,734 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:13:13,285 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:13:16,933 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:13:21,699 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:13:21,834 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:18:13,947 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:18:14,252 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:18:19,760 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:18:23,491 - services.section_bookmark_service - ERROR - Error creating bookmark: Bookmark already exists for this section
+2025-11-20 17:18:39,967 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:18:40,194 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:19:10,479 - auth.service - ERROR - Access token has expired
+2025-11-20 17:19:19,565 - auth.service - ERROR - Access token has expired
+2025-11-20 17:19:38,000 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-20 17:19:38,136 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-20 17:19:38,175 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-20 17:20:02,222 - auth.service - ERROR - Invalid access token: Invalid header string: 'utf-8' codec can't decode byte 0xc7 in position 1: invalid continuation byte
+2025-11-20 17:20:08,237 - auth.service - ERROR - Invalid access token: Invalid header string: 'utf-8' codec can't decode byte 0xc7 in position 1: invalid continuation byte
+2025-11-20 17:20:47,047 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:20:47,133 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:20:56,560 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:21:14,588 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:21:27,189 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:21:27,267 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:21:33,012 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:21:41,679 - services.section_bookmark_service - ERROR - Error creating bookmark: E11000 duplicate key error collection: courseScanner.sectionBookmarks index: userId_1_sectionId_1 dup key: { userId: ObjectId('691c7c20cd9a938e4f8b1592'), sectionId: ObjectId('690e3aeba665142da640b72c') }, full error: {'index': 0, 'code': 11000, 'errmsg': "E11000 duplicate key error collection: courseScanner.sectionBookmarks index: userId_1_sectionId_1 dup key: { userId: ObjectId('691c7c20cd9a938e4f8b1592'), sectionId: ObjectId('690e3aeba665142da640b72c') }", 'keyPattern': {'userId': 1, 'sectionId': 1}, 'keyValue': {'userId': ObjectId('691c7c20cd9a938e4f8b1592'), 'sectionId': ObjectId('690e3aeba665142da640b72c')}}
+2025-11-20 17:22:02,525 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:23:05,968 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:23:06,071 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:23:10,123 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:23:13,598 - services.section_bookmark_service - ERROR - Error creating bookmark: Bookmark already exists for this section
+2025-11-20 17:23:44,667 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:23:45,255 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:24:10,766 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:24:26,619 - services.section_bookmark_service - ERROR - Error creating bookmark: E11000 duplicate key error collection: courseScanner.sectionBookmarks index: userId_1_sectionId_1 dup key: { userId: ObjectId('691c7c20cd9a938e4f8b1592'), sectionId: ObjectId('690e3aeba665142da640b72c') }, full error: {'index': 0, 'code': 11000, 'errmsg': "E11000 duplicate key error collection: courseScanner.sectionBookmarks index: userId_1_sectionId_1 dup key: { userId: ObjectId('691c7c20cd9a938e4f8b1592'), sectionId: ObjectId('690e3aeba665142da640b72c') }", 'keyPattern': {'userId': 1, 'sectionId': 1}, 'keyValue': {'userId': ObjectId('691c7c20cd9a938e4f8b1592'), 'sectionId': ObjectId('690e3aeba665142da640b72c')}}
+2025-11-20 17:26:52,859 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:26:53,157 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:26:58,208 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:27:04,650 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:27:14,496 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:27:38,725 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:27:42,499 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:28:49,961 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:28:51,082 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:29:07,792 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:29:17,639 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:29:31,406 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:29:31,787 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:30:43,957 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:30:47,098 - services.section_bookmark_service - ERROR - Error creating bookmark: Bookmark already exists for this section
+2025-11-20 17:30:49,457 - services.section_bookmark_service - ERROR - Error creating bookmark: Bookmark already exists for this section
+2025-11-20 17:30:57,530 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:30:57,772 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:31:11,147 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:31:44,331 - services.section_bookmark_service - ERROR - Error creating bookmark: E11000 duplicate key error collection: courseScanner.sectionBookmarks index: userId_1_sectionId_1 dup key: { userId: ObjectId('691c7c20cd9a938e4f8b1592'), sectionId: ObjectId('690e3aeba665142da640b72c') }, full error: {'index': 0, 'code': 11000, 'errmsg': "E11000 duplicate key error collection: courseScanner.sectionBookmarks index: userId_1_sectionId_1 dup key: { userId: ObjectId('691c7c20cd9a938e4f8b1592'), sectionId: ObjectId('690e3aeba665142da640b72c') }", 'keyPattern': {'userId': 1, 'sectionId': 1}, 'keyValue': {'userId': ObjectId('691c7c20cd9a938e4f8b1592'), 'sectionId': ObjectId('690e3aeba665142da640b72c')}}
+2025-11-20 17:34:22,208 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:34:22,299 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:34:27,524 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:34:29,956 - services.section_bookmark_service - ERROR - Error creating bookmark: Bookmark already exists for this section
+2025-11-20 17:34:31,907 - services.section_bookmark_service - ERROR - Error creating bookmark: Bookmark already exists for this section
+2025-11-20 17:34:49,369 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 17:34:50,282 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 17:34:51,229 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 17:34:52,296 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 17:34:53,264 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 17:34:54,231 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 17:34:55,227 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 17:34:56,220 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 17:35:01,236 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 17:35:09,189 - services.section_bookmark_service - ERROR - Error creating bookmark: Bookmark already exists for this section
+2025-11-20 17:35:18,732 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 17:35:19,274 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 17:35:20,254 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 17:35:21,359 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 17:35:22,347 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 17:35:23,265 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 17:35:24,271 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 17:35:25,261 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 17:35:26,273 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 17:35:31,271 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 17:35:35,734 - services.section_bookmark_service - ERROR - Error creating bookmark: Bookmark already exists for this section
+2025-11-20 17:35:44,555 - services.section_bookmark_service - ERROR - Error creating bookmark: Bookmark already exists for this section
+2025-11-20 17:44:45,202 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:44:45,282 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:44:54,920 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:44:54,979 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:45:03,951 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:45:06,335 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:45:08,684 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:45:10,942 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:45:12,450 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:45:20,066 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:45:32,843 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:45:43,495 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:45:52,408 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:45:52,491 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:45:56,047 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:45:57,668 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:45:59,280 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:46:00,765 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:46:03,901 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:46:06,320 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:46:40,803 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:46:40,886 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:46:55,031 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:47:10,656 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:47:12,421 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:47:18,232 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:47:18,294 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:47:28,392 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:48:10,830 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:48:10,891 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:48:18,001 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:48:18,116 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:48:23,629 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:48:33,803 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:48:49,152 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:51:38,550 - auth.service - ERROR - Access token has expired
+2025-11-20 17:51:38,558 - auth.service - ERROR - Access token has expired
+2025-11-20 17:51:45,207 - auth.service - ERROR - Access token has expired
+2025-11-20 17:51:48,692 - auth.service - ERROR - Access token has expired
+2025-11-20 17:51:56,655 - auth.service - ERROR - Access token has expired
+2025-11-20 17:52:09,201 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-20 17:52:09,339 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-20 17:52:09,350 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-20 17:52:31,161 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:52:31,223 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:52:39,141 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:52:41,150 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:52:51,726 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:53:01,408 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:53:02,985 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:53:08,728 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:53:08,864 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:55:09,664 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:55:09,790 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:55:17,170 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:55:17,351 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:55:23,532 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:55:25,078 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:55:28,648 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:55:29,570 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:55:30,865 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:57:40,546 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:57:40,704 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:57:47,568 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:57:47,652 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:57:52,693 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:57:55,028 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:57:56,995 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:57:58,973 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:58:03,083 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:58:16,088 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:58:19,539 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:58:21,300 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:58:23,701 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:58:27,687 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:58:32,817 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:58:58,739 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:58:58,801 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:59:03,866 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:59:05,401 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:59:06,301 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:59:07,417 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:59:08,304 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef99197c0cf41172f9f66
+2025-11-20 17:59:10,120 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef4d22851aa2a4edd816a
+2025-11-20 17:59:11,207 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691ef4d22851aa2a4edd816a
+2025-11-20 17:59:13,048 - services.section_bookmark_service - INFO - Created bookmark with ID: 691f0999f1bea3eb451dc5ce for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:59:15,611 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691f0999f1bea3eb451dc5ce
+2025-11-20 17:59:48,622 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 17:59:48,664 - services.section_bookmark_service - INFO - Retrieved 0 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:59:52,982 - services.section_bookmark_service - INFO - Retrieved 0 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:59:57,251 - services.section_bookmark_service - INFO - Created bookmark with ID: 691f09c5f1bea3eb451dc5cf for user 691c7c20cd9a938e4f8b1592
+2025-11-20 18:00:00,331 - services.course_section_assets_service - INFO - Retrieved 20 section assets for course 690e3aeba665142da640b72a
+2025-11-20 18:00:01,153 - services.section_bookmark_service - INFO - Retrieved 1 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 18:00:07,549 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691f09c5f1bea3eb451dc5cf
+2025-11-20 18:00:11,295 - services.course_section_assets_service - INFO - Retrieved 20 section assets for course 690e3aeba665142da640b72a
+2025-11-20 18:00:12,327 - services.section_bookmark_service - INFO - Retrieved 1 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 18:00:19,628 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691f09c5f1bea3eb451dc5cf
+2025-11-20 18:00:22,586 - services.course_section_assets_service - INFO - Retrieved 20 section assets for course 690e3aeba665142da640b72a
+2025-11-20 18:00:23,794 - services.section_bookmark_service - INFO - Retrieved 1 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 18:00:27,194 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691f09c5f1bea3eb451dc5cf
+2025-11-20 18:00:30,097 - services.course_section_assets_service - INFO - Retrieved 20 section assets for course 690e3aeba665142da640b72a
+2025-11-20 18:00:31,271 - services.section_bookmark_service - INFO - Retrieved 1 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 18:00:35,220 - services.section_bookmark_service - INFO - Created bookmark with ID: 691f09ebf1bea3eb451dc5d0 for user 691c7c20cd9a938e4f8b1592
+2025-11-20 18:00:38,862 - services.course_section_assets_service - INFO - Retrieved 20 section assets for course 690e3aeba665142da640b72a
+2025-11-20 18:00:39,745 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 18:00:47,851 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691f09c5f1bea3eb451dc5cf
+2025-11-20 18:00:54,353 - services.course_section_assets_service - INFO - Retrieved 20 section assets for course 690e3aeba665142da640b72a
+2025-11-20 18:00:55,188 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 18:01:13,274 - services.section_bookmark_service - INFO - Created bookmark with ID: 691f0a11f1bea3eb451dc5d1 for user 691c7c20cd9a938e4f8b1592
+2025-11-20 18:01:16,260 - services.course_section_assets_service - INFO - Retrieved 20 section assets for course 690e3aeba665142da640b72a
+2025-11-20 18:01:17,171 - services.section_bookmark_service - INFO - Retrieved 3 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 18:01:23,825 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691f0a11f1bea3eb451dc5d1
+2025-11-20 18:01:28,306 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 18:01:28,359 - services.section_bookmark_service - INFO - Retrieved 3 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 18:01:35,056 - services.section_bookmark_service - INFO - Retrieved 3 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 18:01:49,542 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691f0a11f1bea3eb451dc5d1
+2025-11-20 18:01:56,412 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 18:01:56,463 - services.section_bookmark_service - INFO - Retrieved 3 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 18:02:36,451 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 18:02:36,494 - services.section_bookmark_service - INFO - Retrieved 3 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 18:02:39,675 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:02:40,627 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:02:41,525 - services.section_bookmark_service - INFO - Retrieved 3 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 18:02:41,622 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:02:42,618 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:02:43,625 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:02:44,618 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:02:45,633 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:02:46,619 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:02:47,622 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:02:48,618 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:02:49,621 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:02:50,620 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:02:51,621 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:02:52,623 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:02:53,621 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:02:54,625 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:02:55,626 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:02:56,620 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:02:57,626 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:02:58,635 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:02:59,620 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:03:00,622 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:03:01,621 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:03:02,630 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:03:03,621 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:03:04,622 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:03:05,621 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:03:06,621 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:03:07,634 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:03:08,631 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:03:09,625 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:03:10,622 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:03:11,310 - services.course_section_assets_service - INFO - Retrieved 20 section assets for course 690e3aeba665142da640b72a
+2025-11-20 18:03:11,628 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:03:12,632 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:03:13,633 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:03:14,630 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:03:15,638 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:03:16,640 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:03:17,638 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:03:18,632 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:03:19,646 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:03:20,639 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:03:21,650 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:03:22,641 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:03:23,631 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:03:24,635 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:03:25,645 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:03:26,723 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:03:27,723 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:03:28,684 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 18:03:30,398 - server - INFO - Shutting down Course Video API Server
+2025-11-20 18:03:30,417 - db.conn - INFO - MongoDB connection closed
+2025-11-20 12:34:44,408 - server - INFO - Starting Course Video API Server
+2025-11-20 12:34:44,409 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-20 12:34:44,441 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-20 12:34:44,443 - server - INFO - Successfully connected to MongoDB
+2025-11-20 12:34:44,446 - server - INFO - Database indexes ensured
+2025-11-20 12:34:44,490 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 12:34:45,480 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 12:34:46,479 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 12:34:47,476 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 12:34:48,515 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 12:34:49,482 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 12:34:50,475 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 12:34:51,477 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 12:34:52,478 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 12:34:53,472 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 12:34:54,473 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 12:34:55,478 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 12:34:56,520 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 12:34:57,481 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 12:34:58,507 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 12:34:59,478 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 12:35:00,487 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 12:35:01,508 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 12:35:22,979 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 12:35:23,142 - services.section_bookmark_service - INFO - Retrieved 3 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 12:35:27,463 - services.section_bookmark_service - INFO - Retrieved 3 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 12:35:56,164 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691f0a11f1bea3eb451dc5d1
+2025-11-20 12:36:09,933 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691f0a11f1bea3eb451dc5d1
+2025-11-20 12:36:12,617 - services.course_section_assets_service - INFO - Retrieved 20 section assets for course 690e3aeba665142da640b72a
+2025-11-20 12:36:35,679 - services.section_bookmark_service - INFO - Retrieved 3 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 12:36:52,770 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691f0a11f1bea3eb451dc5d1
+2025-11-20 12:36:57,292 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691f0a11f1bea3eb451dc5d1
+2025-11-20 12:37:06,859 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691f0a11f1bea3eb451dc5d1
+2025-11-20 12:37:13,133 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 12:37:13,220 - services.section_bookmark_service - INFO - Retrieved 3 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 12:37:19,176 - services.section_bookmark_service - INFO - Retrieved 3 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 12:37:32,666 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691f0a11f1bea3eb451dc5d1
+2025-11-20 12:37:35,659 - services.section_bookmark_service - INFO - Retrieved 3 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 12:37:35,747 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 12:37:39,087 - services.section_bookmark_service - INFO - Retrieved 3 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 12:37:45,049 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691f0a11f1bea3eb451dc5d1
+2025-11-20 12:37:50,040 - services.course_section_assets_service - INFO - Retrieved 20 section assets for course 690e3aeba665142da640b72a
+2025-11-20 12:37:51,238 - services.section_bookmark_service - INFO - Retrieved 3 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 12:42:44,184 - services.section_bookmark_service - INFO - Retrieved 3 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 12:42:44,309 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 12:42:51,037 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 12:42:51,081 - services.section_bookmark_service - INFO - Retrieved 3 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 12:42:59,541 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691f09c5f1bea3eb451dc5cf
+2025-11-20 12:43:01,647 - services.section_bookmark_service - INFO - Retrieved 3 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 12:43:06,190 - services.section_bookmark_service - INFO - Updated bookmark with ID: 691f09c5f1bea3eb451dc5cf
+2025-11-20 12:43:11,075 - services.course_section_assets_service - INFO - Retrieved 20 section assets for course 690e3aeba665142da640b72a
+2025-11-20 12:43:12,112 - services.section_bookmark_service - INFO - Retrieved 3 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 12:43:20,048 - services.section_bookmark_service - INFO - Created bookmark with ID: 691f0ce80f4aa1825a483bc3 for user 691c7c20cd9a938e4f8b1592
+2025-11-20 12:43:23,355 - services.course_section_assets_service - INFO - Retrieved 20 section assets for course 690e3aeba665142da640b72a
+2025-11-20 12:43:24,318 - services.section_bookmark_service - INFO - Retrieved 4 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 12:45:11,359 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 12:45:11,408 - services.section_bookmark_service - INFO - Retrieved 4 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 13:15:44,720 - auth.service - ERROR - Access token has expired
+2025-11-20 13:16:50,430 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-20 13:16:50,740 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-20 13:16:50,748 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-20 13:17:12,882 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 13:17:12,991 - services.section_bookmark_service - INFO - Retrieved 4 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 13:18:45,428 - services.continue_watching_service - INFO - Retrieved 20 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 13:32:42,981 - services.continue_watching_service - INFO - Retrieved 20 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 13:35:10,841 - services.continue_watching_service - INFO - Retrieved 20 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 13:42:07,946 - services.continue_watching_service - INFO - Retrieved 20 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 13:49:38,216 - auth.service - ERROR - Access token has expired
+2025-11-20 13:49:43,018 - auth.service - ERROR - Access token has expired
+2025-11-20 13:49:56,647 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-20 13:49:56,885 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-20 13:49:56,902 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-20 13:50:21,534 - services.continue_watching_service - INFO - Retrieved 20 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 13:50:38,642 - services.continue_watching_service - INFO - Retrieved 20 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 13:58:59,409 - services.continue_watching_service - INFO - Retrieved 20 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 14:00:27,812 - services.continue_watching_service - INFO - Retrieved 20 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 14:04:28,419 - services.continue_watching_service - INFO - Retrieved 20 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 14:07:39,816 - services.continue_watching_service - INFO - Retrieved 20 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 14:07:45,550 - services.continue_watching_service - INFO - Retrieved 20 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 14:10:37,803 - services.continue_watching_service - INFO - Retrieved 20 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 14:15:01,547 - services.continue_watching_service - INFO - Retrieved 20 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 14:15:30,347 - services.continue_watching_service - INFO - Retrieved 20 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 14:15:55,198 - services.section_bookmark_service - INFO - Retrieved 7 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 14:15:55,380 - services.course_content_service - INFO - Retrieved 112 contents for course 690e3aeca665142da640b8af
+2025-11-20 14:16:01,572 - services.continue_watching_service - INFO - Created watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:02,477 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:03,468 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:04,465 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:05,472 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:06,472 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:07,475 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:08,476 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:09,477 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:10,476 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:11,474 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:12,470 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:13,477 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:14,476 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:15,472 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:16,480 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:17,501 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:18,489 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:19,515 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:20,495 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:21,499 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:22,507 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:23,494 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:24,486 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:25,492 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:26,535 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:27,495 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:28,512 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:29,508 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:30,490 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:31,493 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:32,523 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:33,514 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:34,490 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:35,505 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:36,494 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:37,495 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:38,507 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:39,493 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:40,512 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:41,491 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:42,510 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:43,497 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:44,499 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:45,492 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:46,497 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:47,491 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:48,486 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:49,498 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:50,493 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:51,496 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:52,495 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:53,498 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:54,497 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:55,494 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:56,495 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:57,499 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:58,497 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:16:59,496 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:00,493 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:01,498 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:02,497 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:03,504 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:04,502 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:05,496 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:06,504 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:07,500 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:08,494 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:09,504 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:10,502 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:11,495 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:12,503 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:13,502 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:14,504 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:15,504 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:16,502 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:17,504 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:18,498 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:19,505 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:20,510 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:21,508 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:22,536 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:23,503 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:24,514 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:25,541 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:26,514 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:27,506 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:28,510 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:29,515 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:30,505 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:31,533 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:32,512 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:33,512 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:34,512 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:35,546 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:36,510 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:37,514 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:38,522 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:39,518 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:40,512 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:41,513 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:42,509 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:43,524 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:44,514 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:45,515 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:46,516 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:47,517 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:48,516 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:49,518 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:50,518 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:51,515 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:52,517 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:53,535 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:54,521 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:55,516 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:56,519 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:57,517 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:58,512 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:17:59,520 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:00,533 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:01,538 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:02,517 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:03,512 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:04,523 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:05,516 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:06,517 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:07,522 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:08,518 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:09,525 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:10,523 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:11,520 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:12,522 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:13,523 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:14,523 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:15,523 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:16,528 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:17,524 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:18,518 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:19,525 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:20,522 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:21,540 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:22,520 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:23,541 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:24,531 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:25,526 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:26,533 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:27,525 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:28,533 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:29,537 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:30,528 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:31,526 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:32,527 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:33,524 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:34,547 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:35,537 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:36,557 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:37,530 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:38,533 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:39,528 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:40,529 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:41,348 - services.continue_watching_service - INFO - Retrieved 20 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 14:18:41,580 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:42,531 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:43,530 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:44,530 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:45,528 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:46,532 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:47,545 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:48,536 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:49,538 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:50,532 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:18:55,586 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b6
+2025-11-20 14:19:02,064 - services.continue_watching_service - INFO - Retrieved 20 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 14:46:10,683 - server - INFO - Shutting down Course Video API Server
+2025-11-20 14:46:10,691 - db.conn - INFO - MongoDB connection closed
+2025-11-20 20:23:09,288 - server - INFO - Starting Course Video API Server
+2025-11-20 20:23:09,290 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-20 20:23:09,308 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-20 20:23:09,309 - server - INFO - Successfully connected to MongoDB
+2025-11-20 20:23:09,313 - server - INFO - Database indexes ensured
+2025-11-20 20:24:22,314 - auth.service - ERROR - Access token has expired
+2025-11-20 20:24:50,808 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-20 20:24:50,933 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-20 20:24:50,940 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-20 20:25:22,255 - services.continue_watching_service - INFO - Retrieved 20 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 20:27:10,467 - services.continue_watching_service - INFO - Retrieved 20 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 20:30:35,146 - server - INFO - Shutting down Course Video API Server
+2025-11-20 20:30:35,149 - db.conn - INFO - MongoDB connection closed
+2025-11-20 20:30:37,200 - server - INFO - Starting Course Video API Server
+2025-11-20 20:30:37,200 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-20 20:30:37,216 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-20 20:30:37,217 - server - INFO - Successfully connected to MongoDB
+2025-11-20 20:30:37,219 - server - INFO - Database indexes ensured
+2025-11-20 20:34:35,144 - server - INFO - Shutting down Course Video API Server
+2025-11-20 20:34:35,147 - db.conn - INFO - MongoDB connection closed
+2025-11-20 20:34:36,990 - server - INFO - Starting Course Video API Server
+2025-11-20 20:34:36,991 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-20 20:34:37,007 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-20 20:34:37,010 - server - INFO - Successfully connected to MongoDB
+2025-11-20 20:34:37,016 - server - INFO - Database indexes ensured
+2025-11-20 20:34:55,084 - services.continue_watching_service - INFO - Retrieved 20 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 20:35:10,900 - server - INFO - Shutting down Course Video API Server
+2025-11-20 20:35:10,904 - db.conn - INFO - MongoDB connection closed
+2025-11-20 20:35:30,560 - server - INFO - Starting Course Video API Server
+2025-11-20 20:35:30,561 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-20 20:35:30,603 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-20 20:35:30,606 - server - INFO - Successfully connected to MongoDB
+2025-11-20 20:35:30,609 - server - INFO - Database indexes ensured
+2025-11-20 20:35:36,556 - services.continue_watching_service - INFO - Retrieved 20 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 20:38:29,011 - services.continue_watching_service - INFO - Retrieved 1 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 20:41:31,952 - services.continue_watching_service - INFO - Retrieved 1 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 20:42:21,864 - server - INFO - Shutting down Course Video API Server
+2025-11-20 20:42:21,870 - db.conn - INFO - MongoDB connection closed
+2025-11-20 20:42:24,265 - server - INFO - Starting Course Video API Server
+2025-11-20 20:42:24,265 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-20 20:42:24,280 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-20 20:42:24,281 - server - INFO - Successfully connected to MongoDB
+2025-11-20 20:42:24,287 - server - INFO - Database indexes ensured
+2025-11-20 20:43:15,628 - server - INFO - Shutting down Course Video API Server
+2025-11-20 20:43:15,631 - db.conn - INFO - MongoDB connection closed
+2025-11-20 20:43:17,199 - server - INFO - Starting Course Video API Server
+2025-11-20 20:43:17,200 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-20 20:43:17,215 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-20 20:43:17,216 - server - INFO - Successfully connected to MongoDB
+2025-11-20 20:43:17,221 - server - INFO - Database indexes ensured
+2025-11-20 20:43:32,080 - services.course_service - INFO - Retrieved 10 courses
+2025-11-20 20:43:33,220 - services.course_service - INFO - Retrieved 10 courses
+2025-11-20 20:43:33,255 - services.course_service - INFO - Retrieved 10 courses
+2025-11-20 20:43:33,725 - services.course_service - INFO - Retrieved 10 courses
+2025-11-20 20:43:36,788 - services.course_service - INFO - Retrieved 10 courses
+2025-11-20 20:43:38,019 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 20:43:38,107 - services.section_bookmark_service - INFO - Retrieved 4 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 20:45:21,993 - server - INFO - Starting Course Video API Server
+2025-11-20 20:45:21,993 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-20 20:45:22,014 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-20 20:45:22,016 - server - INFO - Successfully connected to MongoDB
+2025-11-20 20:45:22,019 - server - INFO - Database indexes ensured
+2025-11-20 20:45:26,218 - services.continue_watching_service - INFO - Created watch progress for content 690e3aeba665142da640b72c
+2025-11-20 20:45:40,242 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 20:45:41,236 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 20:45:42,226 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 20:45:43,235 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 20:45:48,233 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 20:46:31,249 - services.continue_watching_service - INFO - Created watch progress for content 690e3aeba665142da640b72c
+2025-11-20 20:46:32,240 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 20:46:37,242 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:01:20,804 - server - INFO - Shutting down Course Video API Server
+2025-11-20 21:01:20,809 - db.conn - INFO - MongoDB connection closed
+2025-11-20 21:01:22,445 - server - INFO - Starting Course Video API Server
+2025-11-20 21:01:22,445 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-20 21:01:22,460 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-20 21:01:22,462 - server - INFO - Successfully connected to MongoDB
+2025-11-20 21:01:22,465 - server - INFO - Database indexes ensured
+2025-11-20 21:01:33,911 - auth.service - ERROR - Access token has expired
+2025-11-20 21:01:43,688 - auth.service - ERROR - Access token has expired
+2025-11-20 21:01:51,999 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-20 21:01:52,140 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-20 21:01:52,163 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-20 21:02:13,222 - auth.service - ERROR - Invalid access token: Invalid header string: 'utf-8' codec can't decode byte 0xc7 in position 1: invalid continuation byte
+2025-11-20 21:02:37,444 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 21:02:37,509 - services.section_bookmark_service - INFO - Retrieved 4 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 21:02:50,986 - services.continue_watching_service - INFO - Created watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:02:51,229 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:02:51,753 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:02:52,728 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:02:53,716 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:02:54,847 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:02:55,760 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:02:56,838 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:02:57,815 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:02:58,790 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:02:59,745 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:03:00,756 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:03:01,748 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:03:02,762 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:03:03,776 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:03:04,772 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:03:05,850 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:03:06,862 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:03:07,864 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:03:08,967 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:03:10,549 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:03:11,555 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:03:11,926 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:03:13,069 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:03:18,042 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:04:58,088 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 21:04:58,188 - services.section_bookmark_service - INFO - Retrieved 4 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 21:05:10,334 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:11,432 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:12,274 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:13,321 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:14,278 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:15,274 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:16,298 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:17,289 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:18,287 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:19,280 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:20,283 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:21,274 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:22,271 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:23,273 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:24,304 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:25,296 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:26,312 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:27,278 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:28,307 - services.continue_watching_service - INFO - Created watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:29,279 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:30,310 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:31,298 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:32,320 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:33,302 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:34,294 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:35,294 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:36,302 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:37,296 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:38,291 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:39,301 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:40,312 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:41,292 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:42,314 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:43,311 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:44,300 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:45,306 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:46,318 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:05:47,316 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b731
+2025-11-20 21:06:00,204 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 21:06:00,356 - services.section_bookmark_service - INFO - Retrieved 4 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 21:07:05,190 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 21:07:05,264 - services.section_bookmark_service - INFO - Retrieved 4 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 21:07:11,469 - services.continue_watching_service - INFO - Created watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:07:12,458 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:07:13,455 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:07:14,454 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:07:15,457 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:07:16,457 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:07:17,456 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:07:18,461 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:07:19,451 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:07:24,463 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:10:31,755 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 21:10:31,919 - services.section_bookmark_service - INFO - Retrieved 4 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 21:10:42,959 - services.continue_watching_service - INFO - Created watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:10:43,929 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:10:44,925 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:10:45,929 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:10:46,924 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:10:47,957 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:10:48,938 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:10:53,939 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:12:34,680 - server - INFO - Shutting down Course Video API Server
+2025-11-20 21:12:34,683 - db.conn - INFO - MongoDB connection closed
+2025-11-20 21:12:36,760 - server - INFO - Starting Course Video API Server
+2025-11-20 21:12:36,760 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-20 21:12:36,781 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-20 21:12:36,783 - server - INFO - Successfully connected to MongoDB
+2025-11-20 21:12:36,786 - server - INFO - Database indexes ensured
+2025-11-20 21:13:56,293 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 21:13:56,371 - services.section_bookmark_service - INFO - Retrieved 4 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 21:14:08,110 - services.continue_watching_service - INFO - Created watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:14:08,907 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:14:09,828 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:14:10,688 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:14:11,730 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:14:12,951 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:14:13,780 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:14:18,762 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:21:43,819 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:21:44,803 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:21:49,789 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:26:21,513 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 21:26:21,565 - services.section_bookmark_service - INFO - Retrieved 4 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 21:26:34,246 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 21:26:34,305 - services.section_bookmark_service - INFO - Retrieved 4 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 21:26:45,070 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-20 21:26:45,201 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-20 21:26:45,208 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-20 21:27:03,222 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 21:27:03,277 - services.section_bookmark_service - INFO - Retrieved 4 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 21:27:07,956 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 21:27:08,030 - services.section_bookmark_service - INFO - Retrieved 4 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 21:27:14,423 - services.continue_watching_service - INFO - Created watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:27:15,298 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:27:16,283 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:27:17,306 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:27:18,296 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:27:19,286 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:27:24,311 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:28:23,937 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 21:28:23,987 - services.section_bookmark_service - INFO - Retrieved 4 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 21:28:35,186 - services.continue_watching_service - INFO - Created watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:28:36,140 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:28:37,142 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:28:38,193 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:28:39,150 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:28:40,142 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:28:45,182 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:40:32,439 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:40:33,489 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:40:34,392 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:40:35,524 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:40:36,529 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:40:41,537 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:41:25,153 - services.continue_watching_service - INFO - Retrieved 1 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 21:42:56,209 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-20 21:42:56,590 - services.continue_watching_service - INFO - Created watch progress for content 690e3aeba665142da640b732
+2025-11-20 21:42:58,073 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b732
+2025-11-20 21:42:59,024 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b732
+2025-11-20 21:43:00,030 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b732
+2025-11-20 21:43:01,075 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b732
+2025-11-20 21:43:06,142 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b732
+2025-11-20 21:43:08,531 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 21:44:01,339 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 21:44:08,840 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 21:44:30,924 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 21:49:35,103 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 21:53:10,951 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 21:54:09,929 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 21:54:44,417 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 22:02:03,676 - auth.service - ERROR - Access token has expired
+2025-11-20 22:02:11,621 - auth.service - ERROR - Access token has expired
+2025-11-20 22:02:38,736 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-20 22:02:38,868 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-20 22:02:38,876 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-20 22:03:02,194 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 22:10:33,601 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 22:10:45,544 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 22:16:29,597 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 22:16:29,650 - auth.service - ERROR - Access token has expired
+2025-11-20 22:16:29,680 - auth.service - ERROR - Access token has expired
+2025-11-20 22:16:29,727 - auth.service - ERROR - Access token has expired
+2025-11-20 22:16:29,738 - auth.service - ERROR - Access token has expired
+2025-11-20 22:17:04,529 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 22:17:05,684 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 22:17:41,502 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 22:18:53,074 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 22:19:48,551 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 22:20:48,817 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 22:24:05,701 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-20 22:24:05,926 - services.section_bookmark_service - INFO - Retrieved 4 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 22:24:14,899 - services.section_bookmark_service - INFO - Retrieved 4 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 22:27:06,285 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 691c7c20cd9a938e4f8b1592
