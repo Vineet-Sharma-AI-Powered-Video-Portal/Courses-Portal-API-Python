@@ -13,13 +13,17 @@ class SectionBookmarkService:
         self.collection = collection
 
     def get_user_bookmarks(self, user_id: str, skip: int = 0, limit: int = 100, 
-                          course_id: Optional[str] = None, is_active: bool = True) -> List[Dict[str, Any]]:
+                          course_id: Optional[str] = None, is_active: Optional[bool] = None) -> List[Dict[str, Any]]:
         """Get all bookmarks for a user"""
         try:
             if not validate_object_id(user_id):
                 return []
             
-            query = {"userId": ObjectId(user_id), "isActive": is_active}
+            query = {"userId": ObjectId(user_id)}
+    
+            # Add isActive to query only if provided
+            if is_active is not None:
+                query["isActive"] = is_active
             
             if course_id and validate_object_id(course_id):
                 query["courseId"] = ObjectId(course_id)

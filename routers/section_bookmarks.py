@@ -17,18 +17,21 @@ async def get_user_bookmarks(
     skip: int = Query(0, ge=0),
     limit: int = Query(100, ge=1, le=1000),
     course_id: Optional[str] = Query(None, description="Filter by course ID"),
-    include_inactive: bool = Query(False, description="Include inactive bookmarks"),
+    include_inactive: bool = Query(True, description="Include inactive bookmarks"),
     service: SectionBookmarkService = Depends(get_section_bookmark_service),
     current_user: dict = Depends(get_current_active_user)
 ):
+    
     """Get all bookmarks for the current user"""
     user_id = current_user["_id"]
+    is_active_filter = None if include_inactive else True
+
     return service.get_user_bookmarks(
         user_id=user_id,
         skip=skip,
         limit=limit,
         course_id=course_id,
-        is_active=not include_inactive
+        is_active = is_active_filter
     )
 
 @router.get("/bookmarks/{bookmark_id}", response_model=Dict[str, Any])
