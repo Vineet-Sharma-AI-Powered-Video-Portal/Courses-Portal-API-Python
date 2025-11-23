@@ -5740,3 +5740,695 @@
 2025-11-20 22:24:05,926 - services.section_bookmark_service - INFO - Retrieved 4 bookmarks for user 691c7c20cd9a938e4f8b1592
 2025-11-20 22:24:14,899 - services.section_bookmark_service - INFO - Retrieved 4 bookmarks for user 691c7c20cd9a938e4f8b1592
 2025-11-20 22:27:06,285 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:04:20,783 - server - INFO - Starting Course Video API Server
+2025-11-20 17:04:20,785 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-20 17:04:20,812 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-20 17:04:20,815 - server - INFO - Successfully connected to MongoDB
+2025-11-20 17:04:20,823 - server - INFO - Database indexes ensured
+2025-11-20 17:06:48,611 - server - INFO - Shutting down Course Video API Server
+2025-11-20 17:06:48,623 - db.conn - INFO - MongoDB connection closed
+2025-11-20 17:06:58,079 - server - INFO - Starting Course Video API Server
+2025-11-20 17:06:58,079 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-20 17:06:58,114 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-20 17:06:58,115 - server - INFO - Successfully connected to MongoDB
+2025-11-20 17:06:58,119 - server - INFO - Database indexes ensured
+2025-11-20 17:07:14,200 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-20 17:07:14,539 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-20 17:07:14,574 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-20 17:07:41,961 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:08:18,510 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:09:11,406 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:14:22,096 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:16:09,920 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:16:15,122 - services.continue_watching_service - INFO - Retrieved 2 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:16:35,095 - auth.service - ERROR - Access token has expired
+2025-11-20 17:16:42,394 - services.course_service - INFO - Retrieved 10 courses
+2025-11-20 17:16:45,613 - services.course_service - INFO - Retrieved 10 courses
+2025-11-20 17:16:45,690 - services.course_service - INFO - Retrieved 10 courses
+2025-11-20 17:16:45,793 - services.course_service - INFO - Retrieved 10 courses
+2025-11-20 17:16:45,918 - services.course_service - INFO - Retrieved 10 courses
+2025-11-20 17:16:46,069 - services.course_service - INFO - Retrieved 10 courses
+2025-11-20 17:16:49,330 - services.course_service - INFO - Retrieved 10 courses
+2025-11-20 17:16:49,648 - services.course_content_service - INFO - Retrieved 112 contents for course 690e3aeca665142da640b8af
+2025-11-20 17:16:49,722 - services.section_bookmark_service - INFO - Retrieved 7 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:16:56,723 - services.continue_watching_service - INFO - Created watch progress for content 690e3aeca665142da640b8b3
+2025-11-20 17:16:57,739 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b3
+2025-11-20 17:16:58,722 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b3
+2025-11-20 17:16:59,733 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b3
+2025-11-20 17:17:00,716 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b3
+2025-11-20 17:17:01,721 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b3
+2025-11-20 17:17:02,709 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b3
+2025-11-20 17:17:03,452 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b3
+2025-11-20 17:17:03,529 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b3
+2025-11-20 17:17:03,883 - services.continue_watching_service - INFO - Created watch progress for content 690e3aeca665142da640b8be
+2025-11-20 17:17:05,727 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8be
+2025-11-20 17:17:06,714 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8be
+2025-11-20 17:17:07,717 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8be
+2025-11-20 17:17:08,719 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8be
+2025-11-20 17:17:12,130 - services.continue_watching_service - INFO - Retrieved 4 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:17:13,722 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8be
+2025-11-20 17:26:52,240 - services.continue_watching_service - INFO - Retrieved 4 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:32:50,165 - services.continue_watching_service - INFO - Retrieved 4 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:32:58,246 - services.continue_watching_service - INFO - Retrieved 4 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:36:25,742 - services.continue_watching_service - INFO - Retrieved 4 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:36:31,121 - services.continue_watching_service - INFO - Retrieved 4 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:40:08,641 - auth.service - ERROR - Access token has expired
+2025-11-20 17:40:18,456 - auth.service - ERROR - Access token has expired
+2025-11-20 17:40:39,701 - auth.service - ERROR - Access token has expired
+2025-11-20 17:40:57,485 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-20 17:40:57,782 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-20 17:40:57,792 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-20 17:41:18,239 - services.continue_watching_service - INFO - Retrieved 4 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:41:38,059 - services.continue_watching_service - INFO - Retrieved 4 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:41:49,957 - services.continue_watching_service - INFO - Retrieved 4 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:41:54,374 - services.continue_watching_service - INFO - Retrieved 4 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:44:57,338 - services.continue_watching_service - INFO - Retrieved 4 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:45:16,832 - services.continue_watching_service - INFO - Retrieved 4 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:46:16,364 - services.continue_watching_service - INFO - Retrieved 4 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:46:46,214 - services.continue_watching_service - INFO - Retrieved 4 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:48:01,853 - services.continue_watching_service - INFO - Retrieved 4 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:48:08,090 - services.continue_watching_service - INFO - Retrieved 4 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:48:17,880 - services.continue_watching_service - INFO - Retrieved 4 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 17:48:21,758 - services.continue_watching_service - INFO - Retrieved 4 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 18:27:30,661 - auth.service - ERROR - Access token has expired
+2025-11-20 18:27:36,376 - auth.service - ERROR - Access token has expired
+2025-11-20 18:27:53,228 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-20 18:27:53,422 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-20 18:27:53,433 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-20 18:28:28,513 - services.continue_watching_service - INFO - Retrieved 4 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 18:28:44,723 - services.continue_watching_service - INFO - Retrieved 4 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 18:51:36,978 - services.continue_watching_service - INFO - Retrieved 4 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 19:04:33,030 - auth.service - ERROR - Access token has expired
+2025-11-20 19:04:43,351 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-20 19:04:43,665 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-20 19:04:43,673 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-20 19:09:00,167 - services.continue_watching_service - INFO - Retrieved 4 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-20 19:12:09,680 - services.course_service - INFO - Retrieved 10 courses
+2025-11-20 19:12:21,484 - services.course_service - INFO - Retrieved 10 courses
+2025-11-20 19:15:21,046 - services.continue_watching_service - INFO - Retrieved 4 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-22 09:03:10,561 - auth.service - ERROR - Access token has expired
+2025-11-22 09:03:17,732 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 09:03:18,079 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 09:03:18,239 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 09:03:42,977 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 09:03:53,199 - services.continue_watching_service - INFO - Retrieved 4 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-22 09:08:52,319 - services.continue_watching_service - INFO - Retrieved 4 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-22 09:16:48,904 - services.course_service - INFO - Retrieved 117 courses
+2025-11-22 09:17:02,842 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 09:17:22,912 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 09:17:23,271 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 09:17:23,292 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 09:23:08,905 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 09:23:09,219 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 09:23:09,245 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 09:28:31,719 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 09:28:32,049 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 09:28:32,067 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 09:31:15,160 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 09:31:15,498 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 09:31:15,524 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 09:31:43,611 - services.course_content_service - INFO - Retrieved 112 contents for course 690e3aeca665142da640b8af
+2025-11-22 09:31:43,967 - services.section_bookmark_service - INFO - Retrieved 7 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-22 09:31:51,224 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 09:33:24,471 - auth.service - ERROR - Access token has expired
+2025-11-22 09:33:35,172 - auth.service - ERROR - Access token has expired
+2025-11-22 09:34:10,583 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 09:34:11,253 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 09:34:11,268 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 09:34:26,321 - auth.service - ERROR - Access token has expired
+2025-11-22 09:34:28,913 - auth.service - ERROR - Access token has expired
+2025-11-22 09:35:15,951 - auth.service - ERROR - Access token has expired
+2025-11-22 09:35:19,750 - auth.service - ERROR - Access token has expired
+2025-11-22 09:35:35,757 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 09:35:36,023 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 09:35:36,043 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 09:42:01,944 - auth.service - ERROR - Access token has expired
+2025-11-22 09:44:19,429 - auth.service - ERROR - Access token has expired
+2025-11-22 09:44:43,703 - auth.service - ERROR - Access token has expired
+2025-11-22 09:45:20,300 - auth.service - ERROR - Access token has expired
+2025-11-22 09:45:23,015 - auth.service - ERROR - Access token has expired
+2025-11-22 09:46:38,715 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 09:46:38,910 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 09:46:38,919 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 09:51:00,258 - auth.service - ERROR - Access token has expired
+2025-11-22 09:54:29,809 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 09:54:30,060 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 09:54:30,068 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 09:58:21,504 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 09:58:21,767 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 09:58:21,776 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 10:03:32,855 - auth.service - ERROR - Access token has expired
+2025-11-22 10:03:55,531 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 10:03:55,834 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 10:03:55,841 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 10:06:05,058 - auth.service - ERROR - Access token has expired
+2025-11-22 10:25:05,119 - server - INFO - Shutting down Course Video API Server
+2025-11-22 10:25:05,143 - db.conn - INFO - MongoDB connection closed
+2025-11-22 16:07:09,257 - server - INFO - Starting Course Video API Server
+2025-11-22 16:07:09,259 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-22 16:07:39,313 - db.conn - ERROR - Error connecting to MongoDB: localhost:27017: [Errno 111] Connection refused, Timeout: 30s, Topology Description: <TopologyDescription id: 69219255dda63553475b81ee, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [Errno 111] Connection refused')>]>
+2025-11-22 16:07:39,314 - server - WARNING - Failed to connect to MongoDB (attempt 1/5): localhost:27017: [Errno 111] Connection refused, Timeout: 30s, Topology Description: <TopologyDescription id: 69219255dda63553475b81ee, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [Errno 111] Connection refused')>]>
+2025-11-22 16:07:39,314 - server - INFO - Retrying in 3 seconds...
+2025-11-22 16:08:12,357 - server - WARNING - Failed to connect to MongoDB (attempt 2/5): localhost:27017: [Errno 111] Connection refused, Timeout: 30s, Topology Description: <TopologyDescription id: 69219255dda63553475b81ee, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [Errno 111] Connection refused')>]>
+2025-11-22 16:08:12,358 - server - INFO - Retrying in 3 seconds...
+2025-11-22 16:08:45,397 - server - WARNING - Failed to connect to MongoDB (attempt 3/5): localhost:27017: [Errno 111] Connection refused, Timeout: 30s, Topology Description: <TopologyDescription id: 69219255dda63553475b81ee, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [Errno 111] Connection refused')>]>
+2025-11-22 16:08:45,398 - server - INFO - Retrying in 3 seconds...
+2025-11-22 16:09:18,440 - server - WARNING - Failed to connect to MongoDB (attempt 4/5): localhost:27017: [Errno 111] Connection refused, Timeout: 30s, Topology Description: <TopologyDescription id: 69219255dda63553475b81ee, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [Errno 111] Connection refused')>]>
+2025-11-22 16:09:18,441 - server - INFO - Retrying in 3 seconds...
+2025-11-22 16:09:51,482 - server - ERROR - Failed to connect to MongoDB after 5 attempts: localhost:27017: [Errno 111] Connection refused, Timeout: 30s, Topology Description: <TopologyDescription id: 69219255dda63553475b81ee, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [Errno 111] Connection refused')>]>
+2025-11-22 16:09:51,482 - server - INFO - Application starting without database connection
+2025-11-22 16:22:42,374 - server - INFO - Starting Course Video API Server
+2025-11-22 16:22:42,376 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-22 16:23:12,434 - db.conn - ERROR - Error connecting to MongoDB: localhost:27017: [Errno 111] Connection refused, Timeout: 30s, Topology Description: <TopologyDescription id: 692195fab9f2cbd8e8001f2a, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [Errno 111] Connection refused')>]>
+2025-11-22 16:23:12,434 - server - WARNING - Failed to connect to MongoDB (attempt 1/5): localhost:27017: [Errno 111] Connection refused, Timeout: 30s, Topology Description: <TopologyDescription id: 692195fab9f2cbd8e8001f2a, topology_type: Unknown, servers: [<ServerDescription ('localhost', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('localhost:27017: [Errno 111] Connection refused')>]>
+2025-11-22 16:23:12,434 - server - INFO - Retrying in 3 seconds...
+2025-11-22 16:23:43,983 - server - INFO - Successfully connected to MongoDB
+2025-11-22 16:23:43,985 - server - INFO - Database indexes ensured
+2025-11-22 16:23:49,415 - auth.service - ERROR - Access token has expired
+2025-11-22 16:29:05,065 - auth.service - ERROR - Access token has expired
+2025-11-22 16:29:31,289 - server - INFO - Shutting down Course Video API Server
+2025-11-22 16:29:31,295 - db.conn - INFO - MongoDB connection closed
+2025-11-22 16:29:35,630 - server - INFO - Starting Course Video API Server
+2025-11-22 16:29:35,630 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-22 16:29:35,659 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-22 16:29:35,661 - server - INFO - Successfully connected to MongoDB
+2025-11-22 16:29:35,672 - server - INFO - Database indexes ensured
+2025-11-22 16:29:56,030 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 16:29:56,144 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 16:29:56,205 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 16:30:11,076 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 16:30:11,193 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 16:30:11,199 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 16:32:06,839 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 16:32:06,975 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 16:32:06,980 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 16:34:23,931 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 16:34:24,059 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 16:34:24,069 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 16:36:33,111 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 16:36:33,235 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 16:36:33,246 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 16:37:40,391 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 16:37:40,531 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 16:37:40,541 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 16:38:36,251 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 16:38:36,368 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 16:38:36,372 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 16:40:31,652 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 16:40:31,768 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 16:40:31,772 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 16:41:02,637 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 16:42:54,224 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 16:43:29,226 - auth.service - ERROR - Invalid access token: Not enough segments
+2025-11-22 16:43:40,554 - auth.service - ERROR - Invalid access token: Not enough segments
+2025-11-22 16:43:43,036 - auth.service - ERROR - Invalid access token: Not enough segments
+2025-11-22 16:44:30,530 - auth.service - ERROR - Invalid access token: Not enough segments
+2025-11-22 16:44:32,262 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 16:44:32,380 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 16:44:32,388 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 16:44:45,002 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 16:44:45,126 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 16:44:45,131 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 16:44:55,577 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 16:45:10,496 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 16:45:36,625 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 16:45:39,124 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 16:50:47,979 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 16:51:43,015 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 16:51:50,670 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 16:52:09,718 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 16:52:50,911 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 16:52:52,951 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 16:53:05,301 - auth.service - ERROR - Invalid access token: Invalid header string: 'utf-8' codec can't decode byte 0x85 in position 7: invalid start byte
+2025-11-22 16:53:11,754 - auth.service - ERROR - Invalid access token: Invalid header string: 'utf-8' codec can't decode byte 0x85 in position 7: invalid start byte
+2025-11-22 17:14:03,455 - auth.service - ERROR - Invalid access token: Invalid header string: 'utf-8' codec can't decode byte 0x85 in position 7: invalid start byte
+2025-11-22 17:27:18,037 - auth.service - ERROR - Invalid access token: Invalid header string: 'utf-8' codec can't decode byte 0x85 in position 7: invalid start byte
+2025-11-22 17:30:19,016 - auth.service - ERROR - Invalid access token: Invalid header string: 'utf-8' codec can't decode byte 0x85 in position 7: invalid start byte
+2025-11-22 17:40:32,343 - server - INFO - Shutting down Course Video API Server
+2025-11-22 17:40:32,352 - db.conn - INFO - MongoDB connection closed
+2025-11-22 17:40:34,982 - server - INFO - Starting Course Video API Server
+2025-11-22 17:40:34,982 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-22 17:40:35,006 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-22 17:40:35,007 - server - INFO - Successfully connected to MongoDB
+2025-11-22 17:40:35,011 - server - INFO - Database indexes ensured
+2025-11-22 17:40:50,212 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 17:40:50,434 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 17:40:50,463 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 17:46:44,088 - auth.service - ERROR - Invalid access token: Not enough segments
+2025-11-22 17:47:06,960 - auth.service - ERROR - Invalid access token: Not enough segments
+2025-11-22 17:47:20,765 - auth.service - ERROR - Invalid access token: Not enough segments
+2025-11-22 17:50:41,650 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 17:50:41,789 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 17:50:41,796 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 17:52:39,161 - auth.service - ERROR - Invalid access token: Not enough segments
+2025-11-22 17:53:05,115 - auth.service - ERROR - Invalid access token: Not enough segments
+2025-11-22 17:56:50,541 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 17:56:50,667 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 17:56:50,693 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 17:57:46,436 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 17:57:46,642 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 17:57:46,673 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 17:59:30,704 - auth.service - ERROR - Invalid access token: Not enough segments
+2025-11-22 18:00:05,419 - auth.service - ERROR - Access token has expired
+2025-11-22 18:00:35,050 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 18:01:18,469 - auth.service - ERROR - Invalid access token: Not enough segments
+2025-11-22 18:01:30,018 - auth.service - ERROR - Invalid access token: Not enough segments
+2025-11-22 18:01:54,342 - auth.service - ERROR - Invalid access token: Not enough segments
+2025-11-22 18:05:53,554 - server - INFO - Shutting down Course Video API Server
+2025-11-22 18:05:53,561 - db.conn - INFO - MongoDB connection closed
+2025-11-22 18:05:59,391 - server - INFO - Starting Course Video API Server
+2025-11-22 18:05:59,391 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-22 18:05:59,421 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-22 18:05:59,422 - server - INFO - Successfully connected to MongoDB
+2025-11-22 18:05:59,425 - server - INFO - Database indexes ensured
+2025-11-22 19:19:22,554 - server - INFO - Shutting down Course Video API Server
+2025-11-22 19:19:22,570 - db.conn - INFO - MongoDB connection closed
+2025-11-22 19:20:52,238 - server - INFO - Starting Course Video API Server
+2025-11-22 19:20:52,238 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-22 19:20:52,267 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-22 19:20:52,269 - server - INFO - Successfully connected to MongoDB
+2025-11-22 19:20:52,277 - server - INFO - Database indexes ensured
+2025-11-22 19:21:16,358 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 19:21:16,514 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 19:21:16,591 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 19:23:35,555 - server - INFO - Shutting down Course Video API Server
+2025-11-22 19:23:35,560 - db.conn - INFO - MongoDB connection closed
+2025-11-22 19:23:36,929 - server - INFO - Starting Course Video API Server
+2025-11-22 19:23:36,930 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-22 19:23:36,949 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-22 19:23:36,953 - server - INFO - Successfully connected to MongoDB
+2025-11-22 19:23:36,959 - server - INFO - Database indexes ensured
+2025-11-22 19:27:38,807 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 19:27:38,929 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 19:27:38,955 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 19:27:50,012 - server - INFO - Shutting down Course Video API Server
+2025-11-22 19:27:50,014 - db.conn - INFO - MongoDB connection closed
+2025-11-22 19:27:52,951 - server - INFO - Starting Course Video API Server
+2025-11-22 19:27:52,952 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-22 19:27:52,964 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-22 19:27:52,965 - server - INFO - Successfully connected to MongoDB
+2025-11-22 19:27:52,967 - server - INFO - Database indexes ensured
+2025-11-22 19:31:03,729 - server - INFO - Shutting down Course Video API Server
+2025-11-22 19:31:03,733 - db.conn - INFO - MongoDB connection closed
+2025-11-22 19:31:27,422 - server - INFO - Starting Course Video API Server
+2025-11-22 19:31:27,423 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-22 19:31:27,442 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-22 19:31:27,444 - server - INFO - Successfully connected to MongoDB
+2025-11-22 19:31:27,447 - server - INFO - Database indexes ensured
+2025-11-22 19:31:51,027 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 19:31:51,152 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 19:31:51,165 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 19:32:19,274 - server - INFO - Shutting down Course Video API Server
+2025-11-22 19:32:19,275 - db.conn - INFO - MongoDB connection closed
+2025-11-22 19:33:20,152 - server - INFO - Starting Course Video API Server
+2025-11-22 19:33:20,152 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-22 19:33:20,179 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-22 19:33:20,180 - server - INFO - Successfully connected to MongoDB
+2025-11-22 19:33:20,183 - server - INFO - Database indexes ensured
+2025-11-22 19:33:33,744 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 19:33:34,012 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 19:33:34,017 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 19:37:12,549 - server - INFO - Shutting down Course Video API Server
+2025-11-22 19:37:12,553 - db.conn - INFO - MongoDB connection closed
+2025-11-22 19:37:14,032 - server - INFO - Starting Course Video API Server
+2025-11-22 19:37:14,032 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-22 19:37:14,052 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-22 19:37:14,053 - server - INFO - Successfully connected to MongoDB
+2025-11-22 19:37:14,055 - server - INFO - Database indexes ensured
+2025-11-22 19:37:38,362 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 19:37:38,496 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 19:37:38,508 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 19:39:42,504 - server - INFO - Shutting down Course Video API Server
+2025-11-22 19:39:42,505 - db.conn - INFO - MongoDB connection closed
+2025-11-22 19:39:44,108 - server - INFO - Starting Course Video API Server
+2025-11-22 19:39:44,108 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-22 19:39:44,124 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-22 19:39:44,125 - server - INFO - Successfully connected to MongoDB
+2025-11-22 19:39:44,128 - server - INFO - Database indexes ensured
+2025-11-22 19:40:00,192 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 19:40:00,473 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 19:40:00,485 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 19:41:45,660 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 19:41:45,778 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 19:41:45,801 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 19:42:52,040 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 19:42:52,230 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 19:42:52,244 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 20:04:32,586 - server - INFO - Shutting down Course Video API Server
+2025-11-22 20:04:32,590 - db.conn - INFO - MongoDB connection closed
+2025-11-22 20:04:34,284 - server - INFO - Starting Course Video API Server
+2025-11-22 20:04:34,284 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-22 20:04:34,307 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-22 20:04:34,309 - server - INFO - Successfully connected to MongoDB
+2025-11-22 20:04:34,313 - server - INFO - Database indexes ensured
+2025-11-22 20:05:02,207 - server - INFO - Shutting down Course Video API Server
+2025-11-22 20:05:02,208 - db.conn - INFO - MongoDB connection closed
+2025-11-22 20:05:34,364 - server - INFO - Starting Course Video API Server
+2025-11-22 20:05:34,366 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-22 20:05:34,403 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-22 20:05:34,405 - server - INFO - Successfully connected to MongoDB
+2025-11-22 20:05:34,407 - server - INFO - Database indexes ensured
+2025-11-22 20:06:55,965 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 20:06:56,162 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 20:06:56,175 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 20:08:23,816 - server - INFO - Shutting down Course Video API Server
+2025-11-22 20:08:23,818 - db.conn - INFO - MongoDB connection closed
+2025-11-22 20:08:51,815 - server - INFO - Starting Course Video API Server
+2025-11-22 20:08:51,815 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-22 20:08:51,837 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-22 20:08:51,839 - server - INFO - Successfully connected to MongoDB
+2025-11-22 20:08:51,842 - server - INFO - Database indexes ensured
+2025-11-22 20:11:26,325 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 20:11:26,501 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 20:11:26,505 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 20:42:03,061 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 20:42:03,208 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 20:42:03,244 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 20:45:35,614 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 20:45:35,794 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 20:45:35,804 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 20:59:10,605 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 20:59:10,759 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 20:59:10,780 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 21:13:33,943 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 21:13:34,077 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 21:13:34,082 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 21:14:17,639 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 21:14:17,776 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 21:14:17,792 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 21:15:35,488 - server - INFO - Shutting down Course Video API Server
+2025-11-22 21:15:35,496 - db.conn - INFO - MongoDB connection closed
+2025-11-22 21:15:41,881 - server - INFO - Starting Course Video API Server
+2025-11-22 21:15:41,881 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-22 21:15:41,918 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-22 21:15:41,919 - server - INFO - Successfully connected to MongoDB
+2025-11-22 21:15:41,928 - server - INFO - Database indexes ensured
+2025-11-22 21:16:50,071 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 21:16:50,196 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 21:16:50,201 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 21:18:36,690 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 21:18:36,805 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 21:18:36,815 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 21:34:50,029 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 21:34:50,164 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 21:34:50,168 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 21:38:17,139 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 21:38:17,356 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 21:38:17,366 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 21:44:04,903 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 21:44:05,036 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 21:44:05,045 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 21:45:28,521 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 21:45:28,643 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 21:45:28,650 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 21:49:44,555 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 21:49:44,675 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 21:49:44,694 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 22:18:42,225 - server - INFO - Shutting down Course Video API Server
+2025-11-22 22:18:42,232 - db.conn - INFO - MongoDB connection closed
+2025-11-22 22:18:45,617 - server - INFO - Starting Course Video API Server
+2025-11-22 22:18:45,617 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-22 22:18:45,648 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-22 22:18:45,650 - server - INFO - Successfully connected to MongoDB
+2025-11-22 22:18:45,655 - server - INFO - Database indexes ensured
+2025-11-22 22:20:08,066 - server - INFO - Shutting down Course Video API Server
+2025-11-22 22:20:08,071 - db.conn - INFO - MongoDB connection closed
+2025-11-22 22:20:11,155 - server - INFO - Starting Course Video API Server
+2025-11-22 22:20:11,156 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-22 22:20:11,218 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-22 22:20:11,222 - server - INFO - Successfully connected to MongoDB
+2025-11-22 22:20:11,227 - server - INFO - Database indexes ensured
+2025-11-22 22:20:42,279 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 22:20:42,398 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 22:20:42,428 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 22:21:36,593 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 22:21:36,704 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 22:21:36,713 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 22:29:56,769 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 22:29:56,906 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 22:29:56,910 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 22:48:40,938 - server - INFO - Shutting down Course Video API Server
+2025-11-22 22:48:40,942 - db.conn - INFO - MongoDB connection closed
+2025-11-22 22:48:42,953 - server - INFO - Starting Course Video API Server
+2025-11-22 22:48:42,953 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-22 22:48:42,976 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-22 22:48:42,983 - server - INFO - Successfully connected to MongoDB
+2025-11-22 22:48:42,991 - server - INFO - Database indexes ensured
+2025-11-22 22:52:39,406 - server - INFO - Shutting down Course Video API Server
+2025-11-22 22:52:39,410 - db.conn - INFO - MongoDB connection closed
+2025-11-22 22:52:40,773 - server - INFO - Starting Course Video API Server
+2025-11-22 22:52:40,773 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-22 22:52:40,795 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-22 22:52:40,797 - server - INFO - Successfully connected to MongoDB
+2025-11-22 22:52:40,799 - server - INFO - Database indexes ensured
+2025-11-22 22:53:00,217 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 22:53:00,333 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 22:53:00,343 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 22:56:32,225 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 22:56:32,350 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 22:56:32,358 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 22:58:10,229 - server - INFO - Shutting down Course Video API Server
+2025-11-22 22:58:10,232 - db.conn - INFO - MongoDB connection closed
+2025-11-22 22:58:11,968 - server - INFO - Starting Course Video API Server
+2025-11-22 22:58:11,968 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-22 22:58:12,002 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-22 22:58:12,005 - server - INFO - Successfully connected to MongoDB
+2025-11-22 22:58:12,017 - server - INFO - Database indexes ensured
+2025-11-22 22:58:33,959 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 22:58:34,089 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 22:58:34,093 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 23:03:16,524 - server - INFO - Shutting down Course Video API Server
+2025-11-22 23:03:16,528 - db.conn - INFO - MongoDB connection closed
+2025-11-22 23:03:17,826 - server - INFO - Starting Course Video API Server
+2025-11-22 23:03:17,826 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-22 23:03:17,842 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-22 23:03:17,843 - server - INFO - Successfully connected to MongoDB
+2025-11-22 23:03:17,845 - server - INFO - Database indexes ensured
+2025-11-22 23:03:46,327 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 23:03:46,448 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 23:03:46,454 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 23:10:33,661 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-22 23:10:33,786 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-22 23:10:33,795 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-22 23:15:49,967 - auth.service - ERROR - Invalid access token: Not enough segments
+2025-11-22 23:15:57,506 - auth.service - ERROR - Invalid access token: Not enough segments
+2025-11-22 23:29:38,809 - auth.service - ERROR - Invalid access token: Not enough segments
+2025-11-22 23:29:46,512 - auth.service - ERROR - Invalid access token: Not enough segments
+2025-11-22 23:44:16,367 - auth.service - ERROR - Access token has expired
+2025-11-22 23:44:16,370 - auth.service - ERROR - Access token has expired
+2025-11-22 23:44:16,397 - auth.service - INFO - Tokens refreshed for user: m.vineetsharma@gmail.com
+2025-11-22 23:44:21,277 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:44:27,185 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:44:27,230 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:44:27,562 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:44:27,744 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:44:28,117 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:44:28,667 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:44:29,124 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:44:29,420 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:44:30,022 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:44:30,299 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:44:31,016 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:44:31,681 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:44:33,933 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:45:12,462 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:45:24,161 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:45:45,876 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:46:09,803 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:46:09,832 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:46:10,207 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:46:10,363 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:46:10,400 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:46:10,505 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:46:10,688 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:46:38,849 - services.continue_watching_service - INFO - Retrieved 4 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-22 23:47:04,905 - services.continue_watching_service - INFO - Retrieved 4 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-22 23:47:30,050 - server - INFO - Shutting down Course Video API Server
+2025-11-22 23:47:30,054 - db.conn - INFO - MongoDB connection closed
+2025-11-22 23:47:36,538 - server - INFO - Starting Course Video API Server
+2025-11-22 23:47:36,539 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-22 23:47:36,569 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-22 23:47:36,573 - server - INFO - Successfully connected to MongoDB
+2025-11-22 23:47:36,580 - server - INFO - Database indexes ensured
+2025-11-22 23:47:44,563 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:48:44,194 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:48:44,761 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:48:44,822 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:48:45,311 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:48:45,797 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:48:48,939 - services.course_service - INFO - Retrieved 7 courses
+2025-11-22 23:49:25,482 - auth.service - INFO - Tokens revoked for user: 691c7c20cd9a938e4f8b1592
+2025-11-22 23:49:28,849 - auth.service - INFO - Tokens revoked for user: 691c7c20cd9a938e4f8b1592
+2025-11-22 23:49:35,016 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:49:41,662 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:50:19,042 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:50:26,466 - server - INFO - Shutting down Course Video API Server
+2025-11-22 23:50:26,469 - db.conn - INFO - MongoDB connection closed
+2025-11-22 23:50:38,024 - server - INFO - Starting Course Video API Server
+2025-11-22 23:50:38,024 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-22 23:50:38,050 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-22 23:50:38,055 - server - INFO - Successfully connected to MongoDB
+2025-11-22 23:50:38,059 - server - INFO - Database indexes ensured
+2025-11-22 23:50:43,603 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:50:59,635 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:51:15,675 - auth.service - INFO - Tokens revoked for user: 691c7c20cd9a938e4f8b1592
+2025-11-22 23:52:27,021 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:53:21,022 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:56:30,980 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:56:33,780 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:56:33,805 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:56:34,182 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:56:34,334 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:56:34,694 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:56:34,943 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:56:40,659 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:58:16,738 - services.section_bookmark_service - INFO - Retrieved 4 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-22 23:58:30,661 - services.course_section_assets_service - INFO - Retrieved 20 section assets for course 690e3aeba665142da640b72a
+2025-11-22 23:58:37,557 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:58:39,565 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:58:39,626 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:58:40,102 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:58:40,256 - services.course_service - INFO - Retrieved 10 courses
+2025-11-22 23:58:45,910 - services.course_service - INFO - Retrieved 10 courses
+2025-11-23 00:00:11,022 - services.course_section_assets_service - INFO - Retrieved 20 section assets for course 690e3aeba665142da640b72a
+2025-11-23 00:00:13,552 - services.section_bookmark_service - INFO - Retrieved 4 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-23 00:08:16,216 - auth.service - ERROR - Invalid access token: Invalid header string: 'utf-8' codec can't decode byte 0x85 in position 7: invalid start byte
+2025-11-23 00:08:47,125 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-23 00:08:47,251 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-23 00:08:47,300 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-23 00:09:10,855 - server - INFO - Shutting down Course Video API Server
+2025-11-23 00:09:10,863 - db.conn - INFO - MongoDB connection closed
+2025-11-23 00:09:45,944 - server - INFO - Starting Course Video API Server
+2025-11-23 00:09:45,944 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-23 00:09:45,993 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-23 00:09:45,995 - server - INFO - Successfully connected to MongoDB
+2025-11-23 00:09:46,001 - server - INFO - Database indexes ensured
+2025-11-23 00:10:28,772 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-23 00:10:28,877 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-23 00:10:28,890 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-23 00:11:01,066 - services.course_service - INFO - Retrieved 10 courses
+2025-11-23 00:11:04,092 - services.course_service - INFO - Retrieved 10 courses
+2025-11-23 00:11:04,203 - services.course_service - INFO - Retrieved 10 courses
+2025-11-23 00:11:04,495 - services.course_service - INFO - Retrieved 10 courses
+2025-11-23 00:11:08,838 - services.course_service - INFO - Retrieved 10 courses
+2025-11-23 00:11:09,135 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-23 00:11:09,233 - services.section_bookmark_service - INFO - Retrieved 4 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-23 00:11:53,292 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:11:55,876 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:11:55,941 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:11:56,560 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:11:57,668 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:11:58,478 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:11:59,577 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:12:01,340 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:12:02,025 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:12:03,173 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:12:04,375 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:12:04,846 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:12:05,782 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:12:06,619 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:12:07,608 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:12:08,682 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:12:09,619 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:12:10,619 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:12:11,927 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:12:12,988 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:12:15,503 - services.section_bookmark_service - INFO - Retrieved 4 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-23 00:12:15,714 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:12:15,808 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:12:17,143 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:12:18,225 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:12:18,938 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:12:19,761 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:12:20,748 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:12:21,698 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:12:22,671 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:12:23,662 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:12:24,670 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:12:25,746 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:12:26,675 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:12:27,675 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:12:28,009 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-11-23 00:12:28,030 - services.course_service - INFO - Retrieved 10 courses
+2025-11-23 15:32:11,525 - auth.service - ERROR - Access token has expired
+2025-11-23 15:32:42,743 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-11-23 15:32:42,866 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-11-23 15:32:42,877 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-23 15:33:10,205 - auth.service - ERROR - Access token has expired
+2025-11-23 15:33:21,687 - services.course_service - INFO - Retrieved 10 courses
+2025-11-23 15:33:27,467 - services.course_service - INFO - Retrieved 10 courses
+2025-11-23 15:33:27,552 - services.course_service - INFO - Retrieved 10 courses
+2025-11-23 15:33:30,026 - services.course_service - INFO - Retrieved 10 courses
+2025-11-23 15:33:30,676 - services.course_service - INFO - Retrieved 10 courses
+2025-11-23 15:33:32,568 - services.course_service - INFO - Retrieved 10 courses
+2025-11-23 15:33:33,003 - services.course_service - INFO - Retrieved 10 courses
+2025-11-23 15:33:39,922 - services.course_service - INFO - Retrieved 10 courses
+2025-11-23 15:33:40,215 - services.course_service - INFO - Retrieved 10 courses
+2025-11-23 15:33:40,881 - services.course_service - INFO - Retrieved 10 courses
+2025-11-23 15:33:42,095 - services.course_service - INFO - Retrieved 10 courses
+2025-11-23 15:33:42,556 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-11-23 15:33:42,651 - services.section_bookmark_service - INFO - Retrieved 4 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-11-23 15:33:50,636 - services.continue_watching_service - INFO - Created watch progress for content 690e3aeba665142da640b72e
+2025-11-23 15:33:51,557 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72e
+2025-11-23 15:33:52,561 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72e
+2025-11-23 15:33:53,553 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72e
+2025-11-23 15:33:54,550 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72e
+2025-11-23 15:33:55,549 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72e
+2025-11-23 15:33:56,749 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72e
+2025-11-23 15:33:57,833 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72e
+2025-11-23 15:33:58,603 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72e
+2025-11-23 15:33:59,598 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72e
+2025-11-23 15:34:00,568 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72e
+2025-11-23 15:34:01,558 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72e
+2025-11-23 15:34:02,564 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72e
+2025-11-23 15:34:03,566 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72e
+2025-11-23 15:34:04,567 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72e
+2025-11-23 15:34:05,562 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72e
+2025-11-23 15:34:06,605 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72e
+2025-11-23 15:34:07,731 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72e
+2025-11-23 15:34:08,566 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72e
+2025-11-23 15:34:09,566 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72e
+2025-11-23 15:34:10,567 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72e
+2025-11-23 15:34:11,576 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72e
+2025-11-23 15:34:12,569 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72e
+2025-11-23 15:34:13,578 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72e
+2025-11-23 15:34:14,562 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72e
+2025-11-23 15:34:15,561 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72e
+2025-11-23 15:34:16,869 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72e
+2025-11-23 15:34:17,863 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72e
+2025-11-23 15:34:18,576 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72e
+2025-11-23 15:34:19,573 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72e
+2025-11-23 15:34:24,571 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72e
+2025-11-23 15:34:33,264 - services.continue_watching_service - INFO - Retrieved 5 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-23 15:35:57,734 - server - INFO - Shutting down Course Video API Server
+2025-11-23 15:35:57,747 - db.conn - INFO - MongoDB connection closed
+2025-11-23 10:06:23,723 - server - INFO - Starting Course Video API Server
+2025-11-23 10:06:23,724 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-23 10:06:23,753 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-23 10:06:23,754 - server - INFO - Successfully connected to MongoDB
+2025-11-23 10:06:23,758 - server - INFO - Database indexes ensured
+2025-11-23 10:07:45,442 - services.continue_watching_service - INFO - Retrieved 5 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-23 10:08:09,861 - services.continue_watching_service - INFO - Retrieved 5 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-23 10:09:59,065 - services.continue_watching_service - INFO - Retrieved 5 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-23 10:10:33,304 - services.continue_watching_service - INFO - Retrieved 5 continue watching items for user 691c7c20cd9a938e4f8b1592
+2025-11-23 10:13:24,220 - server - INFO - Shutting down Course Video API Server
+2025-11-23 10:13:24,226 - db.conn - INFO - MongoDB connection closed
+2025-11-23 10:13:27,245 - server - INFO - Starting Course Video API Server
+2025-11-23 10:13:27,246 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-23 10:13:27,264 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-23 10:13:27,266 - server - INFO - Successfully connected to MongoDB
+2025-11-23 10:13:27,270 - server - INFO - Database indexes ensured
+2025-11-23 10:15:26,617 - server - INFO - Shutting down Course Video API Server
+2025-11-23 10:15:26,636 - db.conn - INFO - MongoDB connection closed
+2025-11-23 10:15:28,789 - server - INFO - Starting Course Video API Server
+2025-11-23 10:15:28,790 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-23 10:15:28,809 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-23 10:15:28,811 - server - INFO - Successfully connected to MongoDB
+2025-11-23 10:15:28,815 - server - INFO - Database indexes ensured
+2025-11-23 10:15:57,822 - server - INFO - Shutting down Course Video API Server
+2025-11-23 10:15:57,825 - db.conn - INFO - MongoDB connection closed
+2025-11-23 10:15:59,764 - server - INFO - Starting Course Video API Server
+2025-11-23 10:15:59,764 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-23 10:15:59,784 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-23 10:15:59,787 - server - INFO - Successfully connected to MongoDB
+2025-11-23 10:15:59,792 - server - INFO - Database indexes ensured

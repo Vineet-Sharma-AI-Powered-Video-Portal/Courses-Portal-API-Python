@@ -46,7 +46,7 @@ class ContinueWatchingModel:
             "courseId": ObjectId(data["courseId"]),
             "sectionId": ObjectId(data["sectionId"]),
             "contentId": ObjectId(data.get("contentId", data["sectionId"])),
-            "courserTitle": data.get("courserTitle", ""),
+            "courseTitle": data.get("courserTitle", ""),
             "sectionTitle": data.get("sectionTitle", ""),
             "videoTitle": data.get("videoTitle", ""),
             "videoFile": data.get("videoFile", ""),
@@ -83,7 +83,7 @@ class ContinueWatchingModel:
         update_data = {}
                 
         update_fields = [
-            "courserTitle", "sectionTitle", "videoTitle", "videoURL", "description", "thumbnail", "currentTime", "duration",
+            "courseTitle", "sectionTitle", "videoTitle", "videoURL", "description", "thumbnail", "currentTime", "duration",
             "progressPercentage", "completed", "isActive"
         ]
 

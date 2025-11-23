@@ -44,7 +44,7 @@ async def login_with_provider(
     oauth_states[state] = True
     
     authorization_url = openid_service.get_authorization_url(provider, state)
-    
+    print("auth URL: " + authorization_url)
     if not authorization_url:
         raise HTTPException(status_code=400, detail="Failed to generate authorization URL")
     
@@ -62,11 +62,15 @@ async def auth_callback(
     # If auth is disabled, return informative message
     if not os.getenv("AUTH_ENABLED", "true").lower() == "true":
         return {"message": "Authentication is currently disabled"}
-    
+    print("Provider " + provider + "Code " + code + " state " + state )
     # Verify state parameter
     if state not in oauth_states:
         raise HTTPException(status_code=400, detail="Invalid state parameter")
     
+        # Get stored state data
+    #state_data = oauth_states[state]
+    #redirect_uri = state_data.get("redirect_uri", os.getenv("FRONTEND_URL", "http://localhost:3000") + "/auth/callback")
+    redirect_uri = "http://localhost:3000" + "/auth/callback"
     # Remove used state
     del oauth_states[state]
     
@@ -83,12 +87,26 @@ async def auth_callback(
     access_token = auth_service.create_access_token(user)
     refresh_token = auth_service.create_refresh_token(user)
     
+    # Create redirect URL with tokens
+    # Using query parameters (simpler)
+    redirect_url = f"{redirect_uri}?access_token={access_token}&refresh_token={refresh_token}&token_type=bearer&user_id={user.get('_id', '')}"
+    
+    # For better security, you might want to use HTTP-only cookies instead
+    # But for now, we'll use URL parameters
+    
+    print(f"Redirecting to: {redirect_url}")
+    # return RedirectResponse(
+    #     url=redirect_url, 
+    #     status_code=303  # Use 303 See Other for GET after POST
+    # )
+    #return RedirectResponse(url=redirect_url)
     return {
         "access_token": access_token,
         "refresh_token": refresh_token,
         "token_type": "bearer",
         "expires_in": auth_service.access_token_expire_minutes * 60,  # seconds
-        "user": user
+        "user": user,
+        "Ser" : " srv "
     }
 
 @router.post("/auth/refresh", response_model=Dict[str, Any])
