@@ -8642,3 +8642,10 @@
 2025-11-25 13:45:26,295 - db.conn - INFO - Successfully connected to database: courseScanner
 2025-11-25 13:45:26,298 - server - INFO - Successfully connected to MongoDB
 2025-11-25 13:45:26,301 - server - INFO - Database indexes ensured
+2025-11-25 13:47:27,270 - server - INFO - Shutting down Course Video API Server
+2025-11-25 13:47:27,274 - db.conn - INFO - MongoDB connection closed
+2025-11-25 13:47:38,672 - server - INFO - Starting Course Video API Server
+2025-11-25 13:47:38,673 - server - WARNING - 🔓 Authentication is DISABLED - all routes are publicly accessible
+2025-11-25 13:47:38,702 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-25 13:47:38,707 - server - INFO - Successfully connected to MongoDB
+2025-11-25 13:47:38,716 - server - INFO - Database indexes ensured
