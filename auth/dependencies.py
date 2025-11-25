@@ -24,7 +24,7 @@ async def get_current_user(
     # If auth is disabled and no credentials provided, return dummy user
     if not os.getenv("AUTH_ENABLED", "true").lower() == "true" and not credentials:
         user = ensure_user_roles({
-            "_id": "dummy-user-id",
+            "_id": "691c7c20cd9a938e4f8b1592",
             "email": "dummy@example.com", 
             "name": "Dummy User",
             "is_active": True,
@@ -92,7 +92,7 @@ async def get_current_active_user_optional(
         # If auth is disabled and no credentials provided, return dummy user
         if not os.getenv("AUTH_ENABLED", "true").lower() == "true" and not credentials:
             return ensure_user_roles({
-                "_id": "dummy-user-id",
+                "_id": "691c7c20cd9a938e4f8b1592",
                 "email": "dummy@example.com", 
                 "name": "Dummy User",
                 "is_active": True,

@@ -20,7 +20,7 @@ def get_optional_user_dependency():
         # Return a dummy user when auth is disabled
         async def get_dummy_user():
             return {
-                "_id": "dummy-user-id",
+                "_id": "691c7c20cd9a938e4f8b1592",
                 "email": "dummy@example.com",
                 "name": "Dummy User",
                 "is_active": True,
@@ -41,7 +41,7 @@ def get_optional_admin_dependency():
         # Return a dummy admin user when auth is disabled
         async def get_dummy_admin_user():
             return {
-                "_id": "dummy-admin-id",
+                "_id": "691c7c20cd9a938e4f8b1592",
                 "email": "admin@example.com",
                 "name": "Dummy Admin",
                 "is_active": True,
