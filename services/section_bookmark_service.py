@@ -115,6 +115,7 @@ class SectionBookmarkService:
                        user_id: str, if_match: str = None) -> tuple[Optional[Dict[str, Any]], bool]:
         """Update bookmark with ETag verification"""
         try:
+            
             if not validate_object_id(bookmark_id) or not validate_object_id(user_id):
                 return None, False
             
@@ -123,7 +124,7 @@ class SectionBookmarkService:
                 "_id": ObjectId(bookmark_id),
                 "userId": ObjectId(user_id)
             })
-            
+            print( bookmark_id + " - " + user_id)
             if not current_bookmark:
                 return None, False
             
@@ -217,26 +218,9 @@ class SectionBookmarkService:
     def hard_delete_bookmark(self, bookmark_id: str, user_id: str, if_match: str = None) -> tuple[bool, bool]:
         """Permanently delete bookmark with ETag verification"""
         try:
-            if not validate_object_id(bookmark_id) or not validate_object_id(user_id):
-                return False, False
-            
-            # Get current bookmark data for ETag verification
-            current_bookmark = self.collection.find_one({
-                "_id": ObjectId(bookmark_id),
-                "userId": ObjectId(user_id)
-            })
-            
-            if not current_bookmark:
-                return False, False
-            
-            # Verify ETag if provided
-            if if_match and not verify_etag(current_bookmark, if_match):
-                logger.warning(f"ETag mismatch for bookmark hard deletion {bookmark_id}")
-                return False, False
-            
+
             result = self.collection.delete_one({
-                "_id": ObjectId(bookmark_id),
-                "userId": ObjectId(user_id)
+                "_id": ObjectId(bookmark_id)
             })
             
             deleted = result.deleted_count > 0
@@ -245,6 +229,34 @@ class SectionBookmarkService:
                 logger.info(f"Hard deleted bookmark with ID: {bookmark_id}")
             
             return deleted, True
+            # if not validate_object_id(bookmark_id) or not validate_object_id(user_id):
+            #     return False, False
+            
+            # # Get current bookmark data for ETag verification
+            # current_bookmark = self.collection.find_one({
+            #     "_id": ObjectId(bookmark_id),
+            #     "userId": ObjectId(user_id)
+            # })
+            
+            # if not current_bookmark:
+            #     return False, False
+            
+            # # Verify ETag if provided
+            # if if_match and not verify_etag(current_bookmark, if_match):
+            #     logger.warning(f"ETag mismatch for bookmark hard deletion {bookmark_id}")
+            #     return False, False
+            
+            # result = self.collection.delete_one({
+            #     "_id": ObjectId(bookmark_id),
+            #     "userId": ObjectId(user_id)
+            # })
+            
+            # deleted = result.deleted_count > 0
+            
+            # if deleted:
+            #     logger.info(f"Hard deleted bookmark with ID: {bookmark_id}")
+            
+            # return deleted, True
         except Exception as e:
             logger.error(f"Error hard deleting bookmark {bookmark_id}: {e}")
             raise

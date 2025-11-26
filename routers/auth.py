@@ -70,7 +70,9 @@ async def auth_callback(
         # Get stored state data
     #state_data = oauth_states[state]
     #redirect_uri = state_data.get("redirect_uri", os.getenv("FRONTEND_URL", "http://localhost:3000") + "/auth/callback")
-    redirect_uri = "http://localhost:3000" + "/auth/callback"
+    #redirect_uri = "http://localhost:3000" + "/auth/callback"
+    redirect_uri = "http://192.168.1.8:3000" + "/auth/callback"
+    print("PY Callback : " + redirect_uri)
     # Remove used state
     del oauth_states[state]
     
@@ -95,19 +97,19 @@ async def auth_callback(
     # But for now, we'll use URL parameters
     
     print(f"Redirecting to: {redirect_url}")
-    # return RedirectResponse(
+   # return RedirectResponse(
     #     url=redirect_url, 
     #     status_code=303  # Use 303 See Other for GET after POST
     # )
-    #return RedirectResponse(url=redirect_url)
-    return {
-        "access_token": access_token,
-        "refresh_token": refresh_token,
-        "token_type": "bearer",
-        "expires_in": auth_service.access_token_expire_minutes * 60,  # seconds
-        "user": user,
-        "Ser" : " srv "
-    }
+    return RedirectResponse(url=redirect_url)
+    # return {
+    #     "access_token": access_token,
+    #     "refresh_token": refresh_token,
+    #     "token_type": "bearer",
+    #     "expires_in": auth_service.access_token_expire_minutes * 60,  # seconds
+    #     "user": user,
+    #     "Ser" : " srv "
+    # }
 
 @router.post("/auth/refresh", response_model=Dict[str, Any])
 async def refresh_tokens(

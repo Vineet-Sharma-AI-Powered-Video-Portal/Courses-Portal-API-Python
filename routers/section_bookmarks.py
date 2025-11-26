@@ -17,13 +17,15 @@ async def get_user_bookmarks(
     skip: int = Query(0, ge=0),
     limit: int = Query(100, ge=1, le=1000),
     course_id: Optional[str] = Query(None, description="Filter by course ID"),
+    user_id: Optional[str] = Query(None, description="Filter by User ID"),
     include_inactive: bool = Query(True, description="Include inactive bookmarks"),
     service: SectionBookmarkService = Depends(get_section_bookmark_service),
     current_user: dict = Depends(get_current_active_user)
 ):
     
     """Get all bookmarks for the current user"""
-    user_id = current_user["_id"]
+    #print(user_id) 
+    #user_id = current_user["_id"]
     is_active_filter = None if include_inactive else True
 
     return service.get_user_bookmarks(
@@ -84,12 +86,14 @@ async def create_bookmark(
     current_user: dict = Depends(get_current_active_user)
 ):
     """Create a new bookmark"""
+    print("Create " + current_user["_id"])
     try:
         user_id = current_user["_id"]
         
         # Ensure the bookmark is created for the current user
-        if bookmark_data.get("userId") != user_id:
-            raise HTTPException(status_code=403, detail="Cannot create bookmark for another user")
+        # No Check required
+        #if bookmark_data.get("userId") != user_id:
+        #    raise HTTPException(status_code=403, detail="Cannot create bookmark for another user")
         
         bookmark = service.create_bookmark(bookmark_data, user_id)
         
@@ -116,17 +120,21 @@ async def update_bookmark(
     current_user: dict = Depends(get_current_active_user)
 ):
     """Update a bookmark"""
+    print 
     try:
-        user_id = current_user["_id"]
-        
+        #user_id = current_user["_id"]
+        user_id = bookmark_data["userId"]
+        print(user_id) 
         if if_match:
             # Atomic update with ETag verification
             updated_bookmark = service.atomic_update_bookmark(bookmark_id, bookmark_data, user_id, if_match)
             if not updated_bookmark:
                 raise HTTPException(status_code=412, detail="Precondition Failed - ETag mismatch")
+            print("if_match")
         else:
             # Regular update without ETag verification
             updated_bookmark, _ = service.update_bookmark(bookmark_id, bookmark_data, user_id)
+            print("if_match NO")
         
         if not updated_bookmark:
             raise HTTPException(status_code=404, detail="Bookmark not found")
@@ -146,7 +154,7 @@ async def update_bookmark(
 @router.delete("/bookmarks/{bookmark_id}")
 async def delete_bookmark(
     bookmark_id: str,
-    permanent: bool = Query(False, description="Permanently delete instead of soft delete"),
+    permanent: bool = Query(True, description="Permanently delete instead of soft delete"),
     if_match: Optional[str] = Header(None, alias="If-Match"),
     service: SectionBookmarkService = Depends(get_section_bookmark_service),
     current_user: dict = Depends(get_current_active_user)

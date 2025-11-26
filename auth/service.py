@@ -115,7 +115,7 @@ class AuthService:
             user_id = str(user_data["_id"]) if "_id" in user_data else user_data.get("id")
             
             if not user_id:
-                raise ValueError("User ID is required for refresh token creation")
+                raise ValueError("User ID io87s required for refresh token creation")
             
             to_encode = {
                 "sub": user_id,
@@ -133,14 +133,8 @@ class AuthService:
             raise
 
     def verify_token(self, token: str, token_type: str = "access") -> Optional[TokenData]:
-        """Verify JWT token and return token data"""
-        
-    
-        # Pathc for ignore Token verification if auth false
-        if os.getenv("AUTH_ENABLED", "true").lower() == "false":  
-            return TokenData(user_id="691c7c20cd9a938e4f8b1592", email="dummy@example.com", is_admin=True, roles="admin")
-
-        try:
+        """Verify JWT token and return token data"""        
+        try:                                                                                                                                                                                                                                                                                                                                                                                                                                            
             if not token:
                 return None
                 
