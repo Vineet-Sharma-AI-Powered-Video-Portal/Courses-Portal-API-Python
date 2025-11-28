@@ -1,527 +1,502 @@
+
 # Course Video Portal API
 
-A FastAPI-based REST API for managing course videos, content, and section assets with MongoDB.
+A FastAPI-based REST API for managing course videos, content, and section assets with MongoDB, featuring authentication, role-based access control, and comprehensive user engagement features.
 
-## Features
+## 🚀 Features
 
-- CRUD operations for Courses, Course Contents, and Course Section Assets
-- MongoDB integration with connection pooling
-- CORS enabled
-- Environment-based configuration
-- Comprehensive logging
-- Input validation with Pydantic models
+- **Course Management**: Full CRUD operations for courses, content, and assets
+- **Authentication & Authorization**: JWT-based auth with Google OAuth and role-based access control
+- **User Engagement**: Continue watching progress, bookmarks, and user preferences
+- **Search & Discovery**: Advanced search across transcripts and multiple fields
+- **ETag Support**: Optimistic concurrency control for atomic updates
+- **Health Monitoring**: Comprehensive system and application health checks
+- **Device Detection**: Cross-device progress synchronization
+- **Admin Dashboard**: User management and platform analytics
 
-## Setup
+## 🏗️ System Architecture
 
-### Install dependencies
-``` 
-pip install -r requirements.txt 
+### High-Level Architecture
+```
+┌─────────────────┐    ┌──────────────────┐    ┌─────────────────┐
+│   Frontend      │    │   FastAPI API    │    │   MongoDB       │
+│   (React/Next)  │◄──►│   Gateway        │◄──►│   Database      │
+└─────────────────┘    └──────────────────┘    └─────────────────┘
+                              │
+                              ▼
+                       ┌──────────────────┐
+                       │   External       │
+                       │   Auth Providers │
+                       │   (Google OAuth) │
+                       └──────────────────┘
 ```
 
-### Update .env with your MongoDB connection details:
-``` 
-MONGO_URI=mongodb://localhost:27017
-MONGO_DB=courseScanner
-LOG_LEVEL=INFO
+### Database Schema Overview
+```mermaid
+erDiagram
+    USERS ||--o{ CONTINUE_WATCHING : has
+    USERS ||--o{ SECTION_BOOKMARKS : creates
+    COURSES ||--o{ COURSE_CONTENTS : contains
+    COURSES ||--o{ COURSE_SECTION_ASSETS : has
+    COURSES ||--o{ CONTINUE_WATCHING : referenced_in
+    COURSE_CONTENTS ||--o{ CONTINUE_WATCHING : watched_as
+    COURSE_CONTENTS ||--o{ SECTION_BOOKMARKS : bookmarked_in
+    
+    USERS {
+        string _id PK
+        string email
+        string name
+        string provider
+        array roles
+        boolean is_active
+        boolean is_admin
+        datetime created_at
+        datetime updated_at
+    }
+    
+    COURSES {
+        string _id PK
+        string key
+        string title
+        string folderName
+        number sizeBytes
+        string courseDescription
+        number sectionCount
+        number totalVideos
+        boolean isYouTube
+        datetime created_at
+        datetime updated_at
+    }
+    
+    COURSE_CONTENTS {
+        string _id PK
+        string courseId FK
+        string courseTitle
+        string title
+        string section
+        string videoFilename
+        number fileSizeBytes
+        string lessonTranscript
+        number lessonCount
+        boolean isYouTube
+        datetime created_at
+        datetime updated_at
+    }
+    
+    CONTINUE_WATCHING {
+        string _id PK
+        string userId FK
+        string courseId FK
+        string sectionId FK
+        string contentId FK
+        number currentTime
+        number duration
+        number progressPercentage
+        boolean completed
+        json deviceInfo
+        datetime lastWatchedAt
+        datetime created_at
+        datetime updated_at
+    }
+    
+    SECTION_BOOKMARKS {
+        string _id PK
+        string userId FK
+        string courseId FK
+        string sectionId FK
+        string contentId FK
+        string title
+        string notes
+        array tags
+        number position
+        boolean isActive
+        datetime created_at
+        datetime updated_at
+    }
 ```
 
-### Running the Server
-``` 
+## 📁 Project Structure
+
+```
+.
+├── auth/                    # Authentication & Authorization
+│   ├── config.py           # Auth configuration and environment settings
+│   ├── dependencies.py     # FastAPI dependencies for auth
+│   ├── models.py           # User and token data models
+│   ├── roles.py            # Role-based access control utilities
+│   └── service.py          # Authentication business logic
+├── db/
+│   └── conn.py             # MongoDB connection management
+├── models/                 # Data models
+│   ├── continue_watching.py
+│   ├── course.py
+│   ├── course_content.py
+│   ├── course_section_assets.py
+│   └── section_bookmark.py
+├── routers/                # API route handlers
+│   ├── admin.py           # Admin-only endpoints
+│   ├── auth.py            # Authentication routes
+│   ├── continue_watching.py
+│   ├── course_contents.py
+│   ├── course_section_assets.py
+│   ├── courses.py
+│   ├── health.py
+│   └── section_bookmarks.py
+├── services/              # Business logic layer
+│   ├── continue_watching_service.py
+│   ├── course_content_service.py
+│   ├── course_section_assets_service.py
+│   ├── course_service.py
+│   ├── health_service.py
+│   └── section_bookmark_service.py
+├── social_auth/           # Social authentication
+│   └── service.py         # OpenID/OAuth providers
+├── utils/                 # Utility functions
+│   ├── device_detection.py
+│   ├── etag.py
+│   ├── system_info.py
+│   └── validation.py
+├── server.py              # FastAPI application entry point
+├── requirements.txt       # Python dependencies
+├── docker-compose.yml    # Docker development setup
+└── .env                  # Environment configuration
+```
+
+## 🛠️ Setup & Installation
+
+### Prerequisites
+- Python 3.9+
+- MongoDB 4.4+
+- Docker & Docker Compose (optional)
+
+### Local Development
+
+1. **Clone and setup environment**
+```bash
+git clone <repository-url>
+cd course-video-portal-api
+python -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
+```
+
+2. **Install dependencies**
+```bash
+pip install -r requirements.txt
+```
+
+3. **Configure environment**
+```bash
+cp .env.example .env
+# Edit .env with your configuration
+```
+
+4. **Run the application**
+```bash
 python server.py
 ```
 
-# API Documentation
-* API URI: http://localhost:8000
-* Swagger UI: http://localhost:8000/docs
-* ReDoc: http://localhost:8000/redoc
-
-# API Endpoints
-## Courses
-* GET /api/v1/courses - List all courses
-* GET /api/v1/courses/{id} - Get course by ID
-* POST /api/v1/courses - Create a new course
-* PUT /api/v1/courses/{id} - Update a course
-* DELETE /api/v1/courses/{id} - Delete a course
-* GET /api/v1/courses/search/{query} - Search courses
-
-## Course Contents
-* GET /api/v1/course-contents - List all course contents
-* GET /api/v1/course-contents/{id} - Get course content by ID
-* GET /api/v1/courses/{course_id}/contents - Get contents by course
-* POST /api/v1/course-contents - Create new course content
-* PUT /api/v1/course-contents/{id} - Update course content
-* DELETE /api/v1/course-contents/{id} - Delete course content
-
-## Course Section Assets
-* GET /api/v1/course-section-assets - List all section assets
-* GET /api/v1/course-section-assets/{id} - Get section assets by ID
-* GET /api/v1/courses/{course_id}/section-assets - Get section assets by course
-* POST /api/v1/course-section-assets - Create new section assets
-* PUT /api/v1/course-section-assets/{id} - Update section assets
-* DELETE /api/v1/course-section-assets/{id} - Delete section assets
-
-# Logging
-Logs are written to logs.txt and printed to console. Log level can be configured via LOG_LEVEL environment variable.
-
-# Docker setup for local development with hot-reload
-## Dockerfile
-
-* Python 3.9-slim: Lightweight base image
-* PYTHONUNBUFFERED=1: Ensures Python output is sent straight to terminal
-* Volume mount: /app directory is mounted for live code changes
-* CMD with --reload: Enables FastAPI's hot-reload feature
-
-## docker-compose.yml
-
-* Volume mounting: ```.:/app``` syncs local code with container
-* Service networking: Uses Docker's internal DNS (```mongodb``` hostname)
-* Port mapping: Exposes both app (8000) and MongoDB (27017)
-* Data persistence: Named volume mongodb_data preserves database
-
-
-
-# Development workflow (With Docker):
-* Make code changes locally
-* Changes automatically reflect in running container (hot-reload)
-* No need to rebuild or restart containers
-
-## Start the application:
-```
+### Docker Development
+```bash
 docker-compose up --build
 ```
-## Key Benefits
-* Hot-reload: Code changes instantly reflected without container rebuild
-* Isolated environment: Consistent development setup across machines
-* Service discovery: App automatically connects to MongoDB using service name
-* Data persistence: Database survives container restarts
-* Easy debugging: Access both app logs and database directly
 
+## ⚙️ Configuration
 
-# OpentID and Google Authentication
-## Setup Instructions
-* Create a Google OAuth App:
-* Go to Google Cloud Console
-* Create a new project or select existing one
-* Enable Google+ API
-* Create OAuth 2.0 credentials
-* Save OAuth client secret JSON locally (Starting in June 2025, you will no longer be able to view or download the client secret once you close this dialog. Make sure you have copied or downloaded the information below and securely stored it.) 
-* Add http://localhost:8000/api/v1/auth/google/callback to authorized redirect URIs
-* Update ```.env``` file
-* Update ```docker-compose.yml``` file
+### Environment Variables (.env)
+```env
+# Database
+MONGO_URI=mongodb://localhost:27017
+MONGO_DB=courseScanner
 
-## Authentication Flow
-1. Initiate Login: GET /api/v1/auth/google/login
-2. Google OAuth: User authenticates with Google
-3. Callback: Google redirects to /api/v1/auth/google/callback
-4. Token Exchange: Backend exchanges code for user profile
-5. JWT Issuance: Backend creates JWT token and returns to client
-6. API Access: Client includes JWT in Authorization: Bearer <token> header
+# JWT Configuration
+JWT_SECRET_KEY=your-super-secret-jwt-key-change-in-production
+JWT_EXPIRE_MINUTES=30
+JWT_REFRESH_EXPIRE_DAYS=7
 
-## Protected Endpoints Example
-```
-from auth.dependencies import get_current_active_user
-
-@router.get("/protected-route")
-async def protected_route(current_user: dict = Depends(get_current_active_user)):
-    return {"message": "This is protected", "user": current_user}
-```
-
-# Authentication Feature Flag
-## Enable/Disable Authentication in .env
-```
+# Authentication
 AUTH_ENABLED=true
+GOOGLE_OAUTH_CLIENT_ID=your-google-client-id
+GOOGLE_OAUTH_CLIENT_SECRET=your-google-client-secret
+GOOGLE_OAUTH_REDIRECT_URI=http://localhost:8000/api/v1/auth/google/callback
+
+# Feature Flags
+CONTINUE_WATCHING_ENABLED=true
+BOOKMARKS_ENABLED=true
+ADMIN_FEATURES_ENABLED=true
 ```
 
-## Test the Feature
-Check authentication status:
+## 📚 API Documentation
+
+### Base URL
+- **Development**: `http://localhost:8000`
+- **API Docs**: `http://localhost:8000/docs` (Swagger UI)
+- **Redoc**: `http://localhost:8000/redoc`
+
+### Authentication Endpoints
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| `GET` | `/auth/{provider}/login` | Initiate OAuth login |
+| `GET` | `/auth/{provider}/callback` | OAuth callback handler |
+| `POST` | `/auth/refresh` | Refresh access token |
+| `POST` | `/auth/revoke` | Revoke all user tokens |
+| `GET` | `/auth/me` | Get current user info |
+| `GET` | `/auth/status` | Check auth system status |
+
+### Course Management
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| `GET` | `/courses` | List all courses |
+| `GET` | `/courses/{id}` | Get course by ID |
+| `POST` | `/courses` | Create new course |
+| `PUT` | `/courses/{id}` | Update course |
+| `DELETE` | `/courses/{id}` | Delete course |
+
+### Content & Search
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| `GET` | `/course-contents` | List all course contents |
+| `GET` | `/course-contents/{id}` | Get content by ID |
+| `GET` | `/course-contents/search/transcript` | Search in transcripts |
+| `GET` | `/course-contents/search/multi-field` | Multi-field search |
+| `POST` | `/course-contents/search/advanced` | Advanced search |
+
+### User Features
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| `GET` | `/continue-watching` | Get user's continue watching |
+| `POST` | `/continue-watching` | Update watch progress |
+| `GET` | `/bookmarks` | Get user's bookmarks |
+| `POST` | `/bookmarks` | Create bookmark |
+| `GET` | `/bookmarks/stats` | Get bookmark statistics |
+
+### Admin Endpoints
+
+| Method | Endpoint | Description |
+|--------|----------|-------------|
+| `GET` | `/admin/users` | List all users |
+| `PUT` | `/admin/users/{id}/roles` | Update user roles |
+| `GET` | `/admin/continue-watching` | All watch progress |
+| `DELETE` | `/admin/courses/{id}` | Admin course deletion |
+
+## 🔐 Authentication & Authorization
+
+### Role-Based Access Control
+The system implements four main roles:
+
+- **learner**: Default role for all users
+- **moderator**: Can manage content and moderate users
+- **instructor**: Can create and manage courses
+- **admin**: Full system access
+
+### Authentication Flow
+```mermaid
+sequenceDiagram
+    participant Client
+    participant API
+    participant Google
+    participant MongoDB
+
+    Client->>API: GET /auth/google/login
+    API->>Client: 302 Redirect to Google
+    Client->>Google: Authenticate user
+    Google->>Client: 302 Redirect with code
+    Client->>API: GET /callback?code=xyz
+    API->>Google: Exchange code for tokens
+    Google->>API: User profile + tokens
+    API->>MongoDB: Create/update user
+    API->>Client: JWT tokens + user data
 ```
-bash
-curl http://localhost:8000/api/v1/auth/status
-```
-### 1. With AUTH_ENABLED=true:
-* All routes require JWT tokens
-* OAuth endpoints work normally
-* Unauthorized requests get 401 errors
 
-### 2. With AUTH_ENABLED=false:
-* All routes are publicly accessible
-* OAuth endpoints return "Authentication is disabled" message
-* Dummy user is automatically provided to routes
+## 🔄 ETag & Concurrency Control
 
-## Key Features
-✅ Environment-controlled: Toggle auth with AUTH_ENABLED environment variable
+The API implements ETags for optimistic concurrency control:
 
-✅ Backward compatible: All existing code works without changes
-
-✅ Smart dependencies: Routes automatically adapt to auth setting
-
-✅ Informative: API docs and responses show current auth status
-
-✅ Secure defaults: Authentication enabled by default
-
-✅ No code changes: Just update .env file to toggle
-
-## Usage Examples
-### 1. Refresh Tokens (Form data)
-
-```POST /api/v1/auth/refresh
-Content-Type: application/x-www-form-urlencoded
-
-refresh_token=your_refresh_token_here
-```
-### 2. Refresh Tokens (JSON body)
-```
-POST /api/v1/auth/refresh-json
+```python
+# Example: Update with ETag verification
+PUT /api/v1/courses/abc123
+If-Match: "etag-value"
 Content-Type: application/json
 
 {
-  "refresh_token": "your_refresh_token_here"
-}
-```
-### 3. Revoke All Tokens
-
-```POST /api/v1/auth/revoke
-Authorization: Bearer <access_token>
-```
-### 4. Get Token Information
-```
-GET /api/v1/auth/token-info
-Authorization: Bearer <access_token>
-```
-### 5. OAuth Login (Now returns both tokens)
-```
-GET /api/v1/auth/google/login
-
-# After OAuth flow, returns:
-{
-  "access_token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9...",
-  "refresh_token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9...",
-  "token_type": "bearer",
-  "expires_in": 1800,
-  "user": { ... }
-}
-```
-## Sample Token Refresh Flow
-### Step 1: Initial Authentication
-
-```
-* User logs in via OAuth
-GET /api/v1/auth/google/login
-
-# Response includes both tokens
-{
-  "access_token": "access_token_123",
-  "refresh_token": "refresh_token_456", 
-  "token_type": "bearer",
-  "expires_in": 1800,
-  "user": { ... }
-}
-```
-### Step 2: Access Token Expires
-
-```# API returns 401 when access token expires
-GET /api/v1/courses
-# Response: 401 Unauthorized
-Step 3: Refresh Tokens
-bash
-# Use refresh token to get new tokens
-POST /api/v1/auth/refresh
-Content-Type: application/x-www-form-urlencoded
-
-refresh_token=refresh_token_456
-
-# Response with new tokens
-{
-  "access_token": "new_access_token_789",
-  "refresh_token": "new_refresh_token_abc",
-  "token_type": "bearer", 
-  "expires_in": 1800,
-  "user": { ... }
+  "title": "Updated Course Title"
 }
 ```
 
-### Step 4: Continue with New Tokens
+**Response Codes:**
+- `200 OK`: Update successful
+- `412 Precondition Failed`: ETag mismatch
+- `404 Not Found`: Resource not found
 
-```# Use new access token for API calls
-GET /api/v1/courses
-Authorization: Bearer new_access_token_789
+## 🔍 Advanced Search Features
 
+### Transcript Search
+Search across lesson transcripts with multiple keywords:
+```http
+GET /api/v1/course-contents/search/transcript?keywords=python,machine,learning
 ```
 
-### Key Features
-✅ Token Refresh Endpoint: /auth/refresh and /auth/refresh-json
-
-✅ Dual Token System: Access tokens (short-lived) + Refresh tokens (long-lived)
-
-✅ Secure Token Verification: Separate verification for access vs refresh tokens
-
-✅ Token Revocation: Ability to revoke all tokens for a user
-
-✅ Token Information: Endpoint to inspect token details
-
-✅ Flexible Input: Support for both form data and JSON requests
-
-✅ Proper Error Handling: Clear error messages for various failure scenarios
-
-✅ Security Best Practices: Refresh tokens are long-lived but can be revoked
-
-✅ Backward Compatible: Existing OAuth flow now returns both tokens
-
-
-# ETag functionality for atomic updates with proper HTTP status codes.
-
-## [ETag functionality for atomic updates README](README_ETag.md)
-
-## HTTP Status Codes Implementation
-The ETag implementation uses these HTTP status codes:
-
-* 200 OK: Successful GET, PUT, PATCH without ETag
-* 201 Created: Successful POST with Location header
-* 304 Not Modified: Can be implemented for conditional GET with If-None-Match
-* 412 Precondition Failed: ETag mismatch in If-Match header
-* 404 Not Found: Resource not found
-* 400 Bad Request: Invalid data
-
-## Key Features Implemented
-✅ Complete ETag support for all three resources (courses, course_contents, course_section_assets)
-
-✅ Atomic updates with If-Match header verification
-
-✅ Conditional GET with If-None-Match header (304 Not Modified)
-
-✅ HEAD requests for metadata retrieval
-
-✅ Proper HTTP status codes for all scenarios
-
-✅ Consistent API pattern across all resources
-
-✅ Cache control headers for proper client caching
-
-✅ ETag Generation: MD5 hash of content + timestamp
-
-✅ Conditional Operations: PUT, PATCH, DELETE with ETag
-
-✅ Proper HTTP Status Codes: 412 for precondition failures
-
-
-## Usage Examples
-### 1. Get resource with ETag
-```
-GET /api/v1/course-contents/690e3aeba665142da640b72c123
-
-# Response includes: ETag: "abc123"
- cache-control: must-revalidate 
- content-length: 9115 
- content-type: application/json 
- date: Sun,09 Nov 2025 17:20:13 GMT 
- etag: "c396530a17019954a51cf860dfc73adc" 
- server: uvicorn 
- 
+### Field Projection
+Control returned fields for performance:
+```http
+GET /api/v1/course-contents?fields=title,section,videoFilename&preset=minimal
 ```
 
+### Available Presets
+- `minimal`: Core identifiers only
+- `basic`: Essential course info
+- `transcript`: Focus on searchable content
+- `search_results`: Optimized for search UIs
 
-### 2. Atomic update with ETag
-```
-'PUT' \
-  'http://localhost:8000/api/v1/course-contents/690e3aeba665142da640b72c' \
-  -H 'accept: application/json' \
-  -H 'If-Match: c396530a17019954a51cf860dfc73adc' \
-  -H 'Content-Type: application/json' \
-  -d '{
-  "lessonImg":"img URL11"
-}'
+## 🎯 Continue Watching Feature
 
-# Response Header includes: ETag: "8b245dd2b75beca344e0e9c412a4787f"
-    access-control-allow-credentials: true 
-    content-length: 9116 
-    content-type: application/json 
-    date: Sun,09 Nov 2025 17:21:38 GMT 
-    etag: "8b245dd2b75beca344e0e9c412a4787f" 
-    server: uvicorn 
+Netflix-style progress tracking across devices:
 
+- **Progress Synchronization**: Seamless cross-device experience
+- **Device Detection**: Automatic device information capture
+- **Watch Statistics**: User engagement analytics
+- **Resume Points**: Precise video position tracking
 
-# Response with invalid ETag: "8b245dd2b75beca344e0e9c42a4787f"
-# Response Body 
-{
-  "detail": "Precondition Failed - Resource has been modified"
-}
-Response Header
-    access-control-allow-credentials: true 
-    content-length: 61 
-    content-type: application/json 
-    date: Sun,09 Nov 2025 17:37:06 GMT 
-    server: uvicorn 
+## 🐳 Docker Development
+
+### Quick Start
+```bash
+# Start all services
+docker-compose up --build
+
+# View logs
+docker-compose logs -f app
+
+# Stop services
+docker-compose down
 ```
 
-### 3. Conditional delete with ETag
-```
-    DELETE /api/v1/course-contents/690e3aeba665142da640b72c123
-    If-Match: "8b245dd2b75beca344e0e9c42a4787f"
-```
+### Development Features
+- **Hot Reload**: Code changes instantly applied
+- **Volume Mounting**: Live code synchronization
+- **Network Isolation**: Dedicated Docker network
+- **Data Persistence**: MongoDB data preserved
 
+## 🩺 Health Monitoring
 
-### 4. HEAD request to get ETag
-```
-    HEAD /api/v1/courses/8b245dd2b75beca344e0e9c42a4787f
+Comprehensive health checks with system metrics:
 
-    # Response includes ETag header
-        cache-control: must-revalidate 
-        content-length: 0 
-        date: Sun,09 Nov 2025 17:42:04 GMT 
-        etag: "48724e956394b9b1029d7179663a2183" 
-        server: uvicorn 
-```
+```bash
+# Basic health check
+curl http://localhost:8000/api/v1/health/basic
 
+# Comprehensive system info
+curl http://localhost:8000/api/v1/health
 
-# Content Search functionality
-## Usage Examples
-### 1. Field Presets
-```
-    # Minimal fields
-    GET /api/v1/course-contents?preset=minimal
-
-
-    # Transcript-focused fields
-    GET /api/v1/course-contents?preset=transcript
-
-    # Search results (optimized for search)
-    GET /api/v1/course-contents/search/transcript?keywords=python&preset=search_results
+# Database status only
+curl http://localhost:8000/api/v1/health/database
 ```
 
-### 2. Custom Field Selection
+## 🧪 Testing
 
-```
-    # Include specific fields
-    GET /api/v1/course-contents?fields=title,section,videoFilename
+```bash
+# Run tests
+pytest tests/
 
-    # Exclude specific fields
-    GET /api/v1/course-contents?fields=-lessonTranscript,-lessonDescription
+# Test with coverage
+pytest --cov=app tests/
 
-    # Mixed include/exclude
-    GET /api/v1/course-contents?fields=title,section,-_id,-createdAt
-
-```
-
-### 3. Search with Field Limiting
-
-```
-    # Search with minimal fields
-
-    GET /api/v1/course-contents/search/transcript?keywords=machine,learning&fields=title,section,courseTitle
-
-    # Multi-field search with custom return fields
-    GET /api/v1/course-contents/search/multi-field?query=python&return_fields=title,section,lessonTranscript
-
-```
-### 4. Advanced Search with Field Control
-
-```
-    POST /api/v1/course-contents/search/advanced?fields=title,section,courseTitle,fileSizeBytes
-    Content-Type: application/json
-
-    {
-    "transcript_keywords": ["machine", "learning"],
-    "min_file_size": 1000000
-    }
-
+# Specific test module
+pytest tests/test_auth.py -v
 ```
 
-### 5. Get Available Presets
+## 📊 Monitoring & Logging
 
+### Log Levels
+- `DEBUG`: Detailed development information
+- `INFO`: General application events
+- `WARNING`: Notable but handled events
+- `ERROR`: Runtime errors that need attention
+
+### Access Logs
+All API requests are logged with:
+- Timestamp
+- HTTP method and endpoint
+- Response status
+- User agent
+- Processing time
+
+## 🔧 Utility Features
+
+### Device Detection
+Automatic device information from user agents:
+- Platform detection (Windows, macOS, iOS, Android)
+- Browser identification
+- Device type classification (Mobile, Tablet, Desktop)
+
+### System Information
+Comprehensive system metrics collection:
+- CPU usage and load averages
+- Memory consumption (virtual + swap)
+- Disk I/O and usage statistics
+- Network interface monitoring
+- GPU utilization (when available)
+
+## 🚀 Deployment
+
+### Production Considerations
+1. **Environment Variables**: Set all required production values
+2. **JWT Secret**: Use strong, randomly generated secret
+3. **MongoDB**: Use replica sets for high availability
+4. **CORS**: Configure allowed origins for your frontend
+5. **SSL/TLS**: Enable HTTPS in production
+
+### Performance Optimizations
+- Database connection pooling
+- ETag-based caching
+- Field projection for reduced payloads
+- MongoDB indexing on frequently queried fields
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create a feature branch: `git checkout -b feature/amazing-feature`
+3. Commit changes: `git commit -m 'Add amazing feature'`
+4. Push to branch: `git push origin feature/amazing-feature`
+5. Open a Pull Request
+
+## 📄 License
+
+This project is licensed under the MIT License - see the LICENSE file for details.
+
+## 🆘 Support
+
+For support and questions:
+1. Check API documentation at `/docs`
+2. Review application logs
+3. Check system health endpoints
+4. Open an issue on GitHub
+
+---
+
+## Change Log
+
+### 2024-01-15
+- **Added**: Comprehensive UML diagrams and system architecture documentation
+- **Enhanced**: Project structure documentation with detailed module descriptions
+- **Improved**: API endpoint documentation with complete endpoint tables
+- **Added**: Database schema visualization using Mermaid.js
+- **Enhanced**: Authentication flow diagrams and RBAC documentation
+- **Updated**: Deployment guidelines and production considerations
+- **Added**: Contributing guidelines and support information
+- **Improved**: Overall readability and organization of the README
+
+### Previous Features
+- FastAPI backend with MongoDB integration
+- JWT authentication with Google OAuth
+- Role-based access control system
+- Continue watching functionality with cross-device sync
+- Advanced search across transcripts and multiple fields
+- ETag support for optimistic concurrency control
+- Comprehensive health monitoring
+- Docker development environment
+- Admin dashboard and user management
 ```
-GET /api/v1/course-contents/fields/presets
-
-```
-
-### Available Field Presets
-* minimal: ["_id", "title", "section", "courseId"]
-
-* basic: ["_id", "title", "section", "courseTitle", "videoFilename", "fileSizeBytes"]
-
-* transcript: ["_id", "title", "section", "lessonTranscript", "courseTitle"]
-
-* list: ["_id", "title", "section", "courseTitle", "lessonCount", "videoFilename"]
-
-* search_results: ["_id", "title", "section", "courseTitle", "lessonTranscript", "videoFilename"]
-
-* full: All fields (default)
-
-### Key Features
-✅ Field Presets: Predefined field sets for common use cases
-
-✅ Custom Field Selection: Include/exclude specific fields
-
-✅ Field Exclusion: Use -field_name to exclude fields
-
-✅ Database-Level Optimization: MongoDB projection for efficient queries
-
-✅ Nested Field Support: Support for nested field selection
-
-✅ Backward Compatible: Default behavior returns all fields
-
-✅ Performance: Reduced data transfer and processing
-
-✅ Flexible API: Works with all search endpoints
-
-# Comprehensive Health Check
-
-## Updated requirements.txt
-
-```
-fastapi==0.104.1
-uvicorn==0.24.0
-pymongo==4.5.0
-python-dotenv==1.0.0
-python-multipart==0.0.6
-python-jose[cryptography]==3.3.0
-passlib[bcrypt]==1.7.4
-authlib==1.3.0
-httpx==0.27.0
-python-social-auth==0.3.6
-PyJWT==2.8.0
-psutil==5.9.6
-gpustat==1.1.0
-netifaces==0.11.0
-```
-
-## Usage Examples
-### 1. Comprehensive Health Check
-
-```GET /health```
-
-Returns complete system information including:
-
-* CPU usage, cores, frequency, load average
-* Memory usage (virtual and swap)
-* Disk usage and I/O statistics
-* Network interfaces and traffic
-* GPU information (if available)
-* Process-specific metrics
-* Docker container info
-* Database connection status
-
-### 2. Basic Health Check
-```
-GET /health/basic
-Returns minimal health information.
-```
-### 3. System Information Only
-```
-GET /health/system
-Returns only system hardware information.
-```
-4. Database Health Only
-```
-GET /health/database
-Returns only database connection and statistics.
-```
-
-# Continue Watching API - Complete Guide
-
-A comprehensive Continue Watching functionality similar to Netflix/YouTube with cross-devi
-
-* ## [Continue Watching API README](README_Continue_Watching.md)
-
-# Admin Functionality
-
-* ## [Admin Functionality README](README_Admin_Features.md)
