@@ -245,6 +245,117 @@ class CourseContentService:
             logger.error(f"Error in advanced search: {e}")
             raise
 
+    def create_content(self, content_data: Dict[str, Any]) -> Dict[str, Any]:
+        """Create a new course content"""
+        try:
+            # Validate and clean data
+            validated_data = self._validate_content_data(content_data)
+            
+            # Create content document
+            content_doc = CourseContentModel.create_content(validated_data)
+            
+            # Insert into database
+            result = self.collection.insert_one(content_doc)
+            
+            # Retrieve created content
+            created_content = self.collection.find_one({"_id": result.inserted_id})
+            logger.info(f"Created course content with ID: {result.inserted_id}")
+            
+            return CourseContentModel.serialize_content(created_content)
+        except Exception as e:
+            logger.error(f"Error creating course content: {e}")
+            raise
+
+    def update_content(self, content_id: str, content_data: Dict[str, Any], if_match: str = None) -> tuple[Optional[Dict[str, Any]], bool]:
+        """
+        Update course content with ETag verification
+        Returns (updated_content, is_etag_match) tuple
+        """
+        try:
+            if not validate_object_id(content_id):
+                return None, False
+            
+            # Get current content data for ETag verification
+            current_content = self.collection.find_one({"_id": ObjectId(content_id)})
+            if not current_content:
+                return None, False
+            
+            # Verify ETag if provided
+            if if_match and not verify_etag(current_content, if_match):
+                logger.warning(f"ETag mismatch for course content {content_id}")
+                return None, False
+            
+            # Create update document
+            update_doc = CourseContentModel.update_content(content_data)
+            
+            if not update_doc:
+                return None, True  # No changes, but ETag matches
+            
+            # Update in database
+            result = self.collection.update_one(
+                {"_id": ObjectId(content_id)},
+                {"$set": update_doc}
+            )
+            
+            if result.modified_count == 0:
+                return None, True  # No changes made, but ETag matches
+            
+            # Retrieve updated content
+            updated_content = self.collection.find_one({"_id": ObjectId(content_id)})
+            logger.info(f"Updated course content with ID: {content_id}")
+            
+            return CourseContentModel.serialize_content(updated_content), True
+        except Exception as e:
+            logger.error(f"Error updating course content {content_id}: {e}")
+            raise
+
+    def atomic_update_content(self, content_id: str, content_data: Dict[str, Any], if_match: str) -> Optional[Dict[str, Any]]:
+        """
+        Atomic update with mandatory ETag verification
+        Raises exception on ETag mismatch
+        """
+        updated_content, etag_match = self.update_content(content_id, content_data, if_match)
+        
+        if not etag_match:
+            raise ValueError("ETag mismatch - resource has been modified")
+        
+        return updated_content
+
+    def delete_content(self, content_id: str, if_match: str = None) -> tuple[bool, bool]:
+        """
+        Delete course content with ETag verification
+        Returns (deleted, is_etag_match) tuple
+        """
+        try:
+            if not validate_object_id(content_id):
+                return False, False
+            
+            # Get current content data for ETag verification
+            current_content = self.collection.find_one({"_id": ObjectId(content_id)})
+            if not current_content:
+                return False, False
+            
+            # Verify ETag if provided
+            if if_match and not verify_etag(current_content, if_match):
+                logger.warning(f"ETag mismatch for course content deletion {content_id}")
+                return False, False
+            
+            result = self.collection.delete_one({"_id": ObjectId(content_id)})
+            deleted = result.deleted_count > 0
+            
+            if deleted:
+                logger.info(f"Deleted course content with ID: {content_id}")
+            
+            return deleted, True
+        except Exception as e:
+            logger.error(f"Error deleting course content {content_id}: {e}")
+            raise
+
+    def _validate_content_data(self, content_data: Dict[str, Any]) -> Dict[str, Any]:
+        """Validate and clean course content data"""
+        # Use the existing validation function
+        return validate_course_content_data(content_data)
+
     def _build_projection(self, fields: List[str] = None) -> Dict[str, Any]:
         """
         Build MongoDB projection for field selection
