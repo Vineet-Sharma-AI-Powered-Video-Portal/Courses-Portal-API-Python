@@ -28,6 +28,29 @@ class UserModel:
         return user
     
     @staticmethod
+    def create_local_user(email: str, username: str, password_hash: str, name: str = "") -> Dict[str, Any]:
+        """Create a new local user document"""
+        now = datetime.utcnow()
+        
+        user = {
+            "provider": "local",
+            "provider_id": "",  # Not applicable for local users
+            "email": email,
+            "username": username,  # Add username field
+            "name": name or username,
+            "password_hash": password_hash,  # Store hashed password
+            "is_active": True,
+            "last_login": now,
+            "created_at": now,
+            "updated_at": now,
+            "email_verified": False,  # Track email verification status
+        }
+
+        user["roles"] = normalize_roles([], ensure_default=True)  # Default role
+        user["is_admin"] = "admin" in user["roles"]
+        return user
+    
+    @staticmethod
     def serialize_user(user_doc: Dict[str, Any]) -> Dict[str, Any]:
         """Serialize user document for API response"""
         if not user_doc:
@@ -46,6 +69,7 @@ class UserModel:
         
         # Remove sensitive fields
         serialized.pop("provider_id", None)
+        serialized.pop("password_hash", None)  # Never return password hash
         
         return serialized
 
