@@ -21544,3 +21544,24 @@
 2025-11-30 21:38:35,836 - auth.audit - INFO - Audit event logged: login_success for user m.vineetsharma@gmail.com
 2025-11-30 21:38:35,836 - auth.service - INFO - Hybrid authentication successful for user: m.vineetsharma@gmail.com
 2025-11-30 21:38:35,836 - routers.auth - INFO - Hybrid login successful for google user: m.vineetsharma@gmail.com
+2025-11-30 21:45:19,687 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-30 21:45:20,764 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-30 21:45:21,053 - server - INFO - Starting Course Video API Server
+2025-11-30 21:45:21,054 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-30 21:45:21,055 - server - INFO - Successfully connected to MongoDB
+2025-11-30 21:45:21,062 - server - INFO - Database indexes ensured
+2025-11-30 21:46:07,220 - server - INFO - Shutting down Course Video API Server
+2025-11-30 21:46:07,224 - db.conn - INFO - MongoDB connection closed
+2025-11-30 22:01:41,858 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-30 22:01:42,656 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-30 22:01:43,004 - server - INFO - Starting Course Video API Server
+2025-11-30 22:01:43,004 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-30 22:01:43,006 - server - INFO - Successfully connected to MongoDB
+2025-11-30 22:01:43,008 - server - INFO - Database indexes ensured
+2025-11-30 22:02:02,174 - server - INFO - Shutting down Course Video API Server
+2025-11-30 22:02:02,177 - db.conn - INFO - MongoDB connection closed
+2025-11-30 22:02:03,465 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-30 22:02:03,808 - server - INFO - Starting Course Video API Server
+2025-11-30 22:02:03,808 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-30 22:02:03,809 - server - INFO - Successfully connected to MongoDB
+2025-11-30 22:02:03,811 - server - INFO - Database indexes ensured
