@@ -21537,3 +21537,10 @@
 2025-11-30 21:08:50,114 - server - INFO - 🔐 Authentication is ENABLED
 2025-11-30 21:08:50,120 - server - INFO - Successfully connected to MongoDB
 2025-11-30 21:08:50,130 - server - INFO - Database indexes ensured
+2025-11-30 21:32:57,235 - auth.audit - INFO - Audit event logged: password_added_to_social for user m.vineetsharma@gmail.com
+2025-11-30 21:32:57,235 - auth.service - INFO - Set password for social user: m.vineetsharma@gmail.com
+2025-11-30 21:33:07,325 - auth.service - WARNING - User already has password set: m.vineetsharma@gmail.com
+2025-11-30 21:38:35,832 - auth.audit - ERROR - Failed to count failed login attempts: name 'timedelta' is not defined
+2025-11-30 21:38:35,836 - auth.audit - INFO - Audit event logged: login_success for user m.vineetsharma@gmail.com
+2025-11-30 21:38:35,836 - auth.service - INFO - Hybrid authentication successful for user: m.vineetsharma@gmail.com
+2025-11-30 21:38:35,836 - routers.auth - INFO - Hybrid login successful for google user: m.vineetsharma@gmail.com

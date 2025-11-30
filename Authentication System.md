@@ -1,4 +1,4 @@
-# Course Portal API - Complete Authentication System
+# Authentication System
 
 ## 📋 Table of Contents
 - [Overview](#overview)
