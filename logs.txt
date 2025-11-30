@@ -21454,3 +21454,86 @@
 2025-11-30 13:57:03,690 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
 2025-11-30 13:57:03,924 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
 2025-11-30 13:57:03,937 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-11-30 19:49:06,591 - server - INFO - Starting Course Video API Server
+2025-11-30 19:49:06,610 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-30 19:49:06,843 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-30 19:49:06,845 - server - INFO - Successfully connected to MongoDB
+2025-11-30 19:49:06,899 - server - INFO - Database indexes ensured
+2025-11-30 19:52:49,824 - server - INFO - Shutting down Course Video API Server
+2025-11-30 19:52:49,827 - db.conn - INFO - MongoDB connection closed
+2025-11-30 19:52:51,213 - server - INFO - Starting Course Video API Server
+2025-11-30 19:52:51,213 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-30 19:52:51,228 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-30 19:52:51,229 - server - INFO - Successfully connected to MongoDB
+2025-11-30 19:52:51,231 - server - INFO - Database indexes ensured
+2025-11-30 19:53:43,789 - server - INFO - Shutting down Course Video API Server
+2025-11-30 19:53:43,792 - db.conn - INFO - MongoDB connection closed
+2025-11-30 19:53:45,161 - server - INFO - Starting Course Video API Server
+2025-11-30 19:53:45,162 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-30 19:53:45,175 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-30 19:53:45,176 - server - INFO - Successfully connected to MongoDB
+2025-11-30 19:53:45,178 - server - INFO - Database indexes ensured
+2025-11-30 19:56:38,104 - server - INFO - Shutting down Course Video API Server
+2025-11-30 19:56:38,106 - db.conn - INFO - MongoDB connection closed
+2025-11-30 19:56:39,160 - server - INFO - Starting Course Video API Server
+2025-11-30 19:56:39,160 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-30 19:56:39,170 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-30 19:56:39,171 - server - INFO - Successfully connected to MongoDB
+2025-11-30 19:56:39,173 - server - INFO - Database indexes ensured
+2025-11-30 19:57:05,059 - server - INFO - Shutting down Course Video API Server
+2025-11-30 19:57:05,061 - db.conn - INFO - MongoDB connection closed
+2025-11-30 19:57:05,981 - server - INFO - Starting Course Video API Server
+2025-11-30 19:57:05,981 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-30 19:57:05,991 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-30 19:57:05,992 - server - INFO - Successfully connected to MongoDB
+2025-11-30 19:57:05,994 - server - INFO - Database indexes ensured
+2025-11-30 19:59:41,651 - server - INFO - Shutting down Course Video API Server
+2025-11-30 19:59:41,654 - db.conn - INFO - MongoDB connection closed
+2025-11-30 20:10:20,508 - server - INFO - Starting Course Video API Server
+2025-11-30 20:10:20,509 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-30 20:10:20,565 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-30 20:10:20,583 - server - INFO - Successfully connected to MongoDB
+2025-11-30 20:10:20,590 - server - INFO - Database indexes ensured
+2025-11-30 20:19:03,583 - server - INFO - Shutting down Course Video API Server
+2025-11-30 20:19:03,587 - db.conn - INFO - MongoDB connection closed
+2025-11-30 20:19:04,995 - server - INFO - Starting Course Video API Server
+2025-11-30 20:19:04,996 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-30 20:19:05,027 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-30 20:19:05,029 - server - INFO - Successfully connected to MongoDB
+2025-11-30 20:19:05,033 - server - INFO - Database indexes ensured
+2025-11-30 20:19:44,168 - server - INFO - Shutting down Course Video API Server
+2025-11-30 20:19:44,181 - db.conn - INFO - MongoDB connection closed
+2025-11-30 20:19:45,478 - server - INFO - Starting Course Video API Server
+2025-11-30 20:19:45,478 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-30 20:19:45,510 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-30 20:19:45,512 - server - INFO - Successfully connected to MongoDB
+2025-11-30 20:19:45,523 - server - INFO - Database indexes ensured
+2025-11-30 20:24:32,089 - server - INFO - Shutting down Course Video API Server
+2025-11-30 20:24:32,092 - db.conn - INFO - MongoDB connection closed
+2025-11-30 20:24:33,277 - server - INFO - Starting Course Video API Server
+2025-11-30 20:24:33,277 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-30 20:24:33,288 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-30 20:24:33,290 - server - INFO - Successfully connected to MongoDB
+2025-11-30 20:24:33,291 - server - INFO - Database indexes ensured
+2025-11-30 20:35:56,877 - server - INFO - Shutting down Course Video API Server
+2025-11-30 20:35:56,880 - db.conn - INFO - MongoDB connection closed
+2025-11-30 20:35:58,174 - server - INFO - Starting Course Video API Server
+2025-11-30 20:35:58,174 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-30 20:35:58,190 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-30 20:35:58,192 - server - INFO - Successfully connected to MongoDB
+2025-11-30 20:35:58,194 - server - INFO - Database indexes ensured
+2025-11-30 20:51:20,460 - server - INFO - Shutting down Course Video API Server
+2025-11-30 20:51:20,469 - db.conn - INFO - MongoDB connection closed
+2025-11-30 20:51:48,612 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-30 20:52:11,027 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-30 20:53:11,173 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-30 20:58:46,347 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-30 20:58:55,623 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-30 20:59:16,358 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-30 21:00:52,360 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-30 21:08:49,061 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-30 21:08:49,833 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-11-30 21:08:50,113 - server - INFO - Starting Course Video API Server
+2025-11-30 21:08:50,114 - server - INFO - 🔐 Authentication is ENABLED
+2025-11-30 21:08:50,120 - server - INFO - Successfully connected to MongoDB
+2025-11-30 21:08:50,130 - server - INFO - Database indexes ensured
