@@ -21565,3 +21565,1049 @@
 2025-11-30 22:02:03,808 - server - INFO - 🔐 Authentication is ENABLED
 2025-11-30 22:02:03,809 - server - INFO - Successfully connected to MongoDB
 2025-11-30 22:02:03,811 - server - INFO - Database indexes ensured
+2025-12-01 09:54:28,096 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 09:54:28,653 - server - INFO - Starting Course Video API Server
+2025-12-01 09:54:28,653 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-01 09:54:28,655 - server - INFO - Successfully connected to MongoDB
+2025-12-01 09:54:28,663 - server - INFO - Database indexes ensured
+2025-12-01 09:56:43,002 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-12-01 09:56:43,275 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-12-01 09:56:43,337 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-12-01 09:56:43,350 - auth.audit - INFO - Audit event logged: login_success for user m.vineetsharma@gmail.com
+2025-12-01 09:56:48,136 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 09:57:53,022 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-12-01 09:57:53,415 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-12-01 09:57:53,425 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-12-01 09:57:53,429 - auth.audit - INFO - Audit event logged: login_success for user m.vineetsharma@gmail.com
+2025-12-01 09:57:56,497 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 09:58:41,099 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-12-01 09:58:41,373 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-12-01 09:58:41,381 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-12-01 09:58:41,388 - auth.audit - INFO - Audit event logged: login_success for user m.vineetsharma@gmail.com
+2025-12-01 09:58:44,509 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 10:00:19,447 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 10:00:45,964 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-12-01 10:00:45,973 - auth.service - ERROR - Error in hybrid authentication: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-12-01 10:00:59,623 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-12-01 10:00:59,632 - auth.service - ERROR - Error in hybrid authentication: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-12-01 10:01:54,982 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-12-01 10:01:55,048 - auth.service - ERROR - Error in hybrid authentication: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-12-01 10:01:59,564 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-12-01 10:01:59,574 - auth.service - ERROR - Error in hybrid authentication: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-12-01 10:02:22,355 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-12-01 10:02:22,364 - auth.service - ERROR - Error in hybrid authentication: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-12-01 10:08:05,845 - server - INFO - Shutting down Course Video API Server
+2025-12-01 10:08:05,866 - db.conn - INFO - MongoDB connection closed
+2025-12-01 10:08:07,623 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 10:08:08,080 - server - INFO - Starting Course Video API Server
+2025-12-01 10:08:08,081 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-01 10:08:08,084 - server - INFO - Successfully connected to MongoDB
+2025-12-01 10:08:08,087 - server - INFO - Database indexes ensured
+2025-12-01 10:08:13,113 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-12-01 10:08:13,121 - auth.service - ERROR - Error in hybrid authentication: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-12-01 10:08:17,371 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-12-01 10:08:17,382 - auth.service - ERROR - Error in hybrid authentication: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-12-01 10:08:35,026 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-12-01 10:08:35,040 - auth.service - ERROR - Error in hybrid authentication: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-12-01 10:09:02,916 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-12-01 10:09:02,926 - auth.service - ERROR - Error in hybrid authentication: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-12-01 10:09:31,944 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-12-01 10:09:31,956 - auth.service - ERROR - Error in hybrid authentication: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-12-01 10:09:57,519 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-12-01 10:09:57,535 - auth.service - ERROR - Error in hybrid authentication: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-12-01 10:10:08,567 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-12-01 10:10:08,580 - auth.service - ERROR - Error in hybrid authentication: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-12-01 10:10:12,477 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-12-01 10:10:12,487 - auth.service - ERROR - Error in hybrid authentication: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-12-01 10:10:58,727 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-12-01 10:10:58,736 - auth.service - ERROR - Error in hybrid authentication: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-12-01 10:12:34,017 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-12-01 10:12:34,027 - auth.service - ERROR - Error in hybrid authentication: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-12-01 10:13:56,448 - server - INFO - Shutting down Course Video API Server
+2025-12-01 10:13:56,455 - db.conn - INFO - MongoDB connection closed
+2025-12-01 10:13:58,173 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 10:13:58,605 - server - INFO - Starting Course Video API Server
+2025-12-01 10:13:58,606 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-01 10:13:58,608 - server - INFO - Successfully connected to MongoDB
+2025-12-01 10:13:58,613 - server - INFO - Database indexes ensured
+2025-12-01 10:14:03,282 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-12-01 10:14:03,290 - auth.service - ERROR - Error in hybrid authentication: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-12-01 10:14:23,407 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-12-01 10:14:23,417 - auth.service - ERROR - Error in hybrid authentication: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-12-01 10:14:56,298 - server - INFO - Shutting down Course Video API Server
+2025-12-01 10:14:56,302 - db.conn - INFO - MongoDB connection closed
+2025-12-01 10:14:58,244 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 10:14:58,629 - server - INFO - Starting Course Video API Server
+2025-12-01 10:14:58,630 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-01 10:14:58,632 - server - INFO - Successfully connected to MongoDB
+2025-12-01 10:14:58,635 - server - INFO - Database indexes ensured
+2025-12-01 10:15:42,992 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-12-01 10:15:42,999 - auth.service - ERROR - Error in hybrid authentication: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-12-01 10:16:41,701 - server - INFO - Shutting down Course Video API Server
+2025-12-01 10:16:41,706 - db.conn - INFO - MongoDB connection closed
+2025-12-01 15:50:36,340 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 15:50:59,632 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 15:51:09,109 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 15:51:31,960 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 15:51:32,681 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 15:51:32,968 - server - INFO - Starting Course Video API Server
+2025-12-01 15:51:32,968 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-01 15:51:32,970 - server - INFO - Successfully connected to MongoDB
+2025-12-01 15:51:32,972 - server - INFO - Database indexes ensured
+2025-12-01 15:51:39,745 - auth.audit - ERROR - Failed to count failed login attempts: name 'timedelta' is not defined
+2025-12-01 15:51:39,747 - auth.audit - INFO - Audit event logged: login_success for user m.vineetsharma@gmail.com
+2025-12-01 15:51:39,756 - auth.service - INFO - Hybrid authentication successful for user: m.vineetsharma@gmail.com
+2025-12-01 15:51:39,756 - routers.auth - INFO - Hybrid login successful for google user: m.vineetsharma@gmail.com
+2025-12-01 15:51:41,162 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 15:53:55,372 - server - INFO - Shutting down Course Video API Server
+2025-12-01 15:53:55,374 - db.conn - INFO - MongoDB connection closed
+2025-12-01 10:24:09,047 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 10:24:09,481 - server - INFO - Starting Course Video API Server
+2025-12-01 10:24:09,481 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-01 10:24:09,483 - server - INFO - Successfully connected to MongoDB
+2025-12-01 10:24:09,488 - server - INFO - Database indexes ensured
+2025-12-01 10:24:28,355 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-12-01 10:24:28,365 - auth.service - ERROR - Error in hybrid authentication: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-12-01 10:25:51,143 - server - INFO - Shutting down Course Video API Server
+2025-12-01 10:25:51,145 - db.conn - INFO - MongoDB connection closed
+2025-12-01 10:27:47,553 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 10:27:47,957 - server - INFO - Starting Course Video API Server
+2025-12-01 10:27:47,960 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-01 10:27:47,966 - server - INFO - Successfully connected to MongoDB
+2025-12-01 10:27:47,973 - server - INFO - Database indexes ensured
+2025-12-01 10:27:57,996 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-12-01 10:27:58,006 - auth.service - ERROR - Error in hybrid authentication: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-12-01 10:29:01,071 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-12-01 10:29:01,081 - auth.service - ERROR - Error in hybrid authentication: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-12-01 10:29:38,938 - server - INFO - Shutting down Course Video API Server
+2025-12-01 10:29:38,957 - db.conn - INFO - MongoDB connection closed
+2025-12-01 10:29:40,765 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 10:29:41,152 - server - INFO - Starting Course Video API Server
+2025-12-01 10:29:41,152 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-01 10:29:41,155 - server - INFO - Successfully connected to MongoDB
+2025-12-01 10:29:41,158 - server - INFO - Database indexes ensured
+2025-12-01 10:29:44,490 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-12-01 10:29:44,501 - auth.service - ERROR - Error in hybrid authentication: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-12-01 10:32:21,720 - server - INFO - Shutting down Course Video API Server
+2025-12-01 10:32:21,725 - db.conn - INFO - MongoDB connection closed
+2025-12-01 10:33:15,395 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 10:33:15,754 - server - INFO - Starting Course Video API Server
+2025-12-01 10:33:15,754 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-01 10:33:15,756 - server - INFO - Successfully connected to MongoDB
+2025-12-01 10:33:15,766 - server - INFO - Database indexes ensured
+2025-12-01 10:33:20,395 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-12-01 10:33:20,403 - auth.service - ERROR - Error in hybrid authentication: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-12-01 10:33:43,343 - server - INFO - Shutting down Course Video API Server
+2025-12-01 10:33:43,352 - db.conn - INFO - MongoDB connection closed
+2025-12-01 16:03:53,527 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 16:03:54,314 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 16:03:54,616 - server - INFO - Starting Course Video API Server
+2025-12-01 16:03:54,617 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-01 16:03:54,618 - server - INFO - Successfully connected to MongoDB
+2025-12-01 16:03:54,620 - server - INFO - Database indexes ensured
+2025-12-01 16:03:57,737 - auth.audit - ERROR - Failed to count failed login attempts: name 'timedelta' is not defined
+2025-12-01 16:03:57,740 - auth.audit - INFO - Audit event logged: login_success for user m.vineetsharma@gmail.com
+2025-12-01 16:03:57,740 - auth.service - INFO - Hybrid authentication successful for user: m.vineetsharma@gmail.com
+2025-12-01 16:03:57,741 - routers.auth - INFO - Hybrid login successful for google user: m.vineetsharma@gmail.com
+2025-12-01 16:03:59,007 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 16:04:54,902 - auth.audit - ERROR - Failed to count failed login attempts: name 'timedelta' is not defined
+2025-12-01 16:04:54,905 - auth.audit - INFO - Audit event logged: login_success for user m.vineetsharma@gmail.com
+2025-12-01 16:04:54,905 - auth.service - INFO - Hybrid authentication successful for user: m.vineetsharma@gmail.com
+2025-12-01 16:04:54,906 - routers.auth - INFO - Hybrid login successful for google user: m.vineetsharma@gmail.com
+2025-12-01 16:04:56,162 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 16:05:02,844 - server - INFO - Shutting down Course Video API Server
+2025-12-01 16:05:02,847 - db.conn - INFO - MongoDB connection closed
+2025-12-01 10:35:15,379 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 10:35:15,777 - server - INFO - Starting Course Video API Server
+2025-12-01 10:35:15,777 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-01 10:35:15,780 - server - INFO - Successfully connected to MongoDB
+2025-12-01 10:35:15,783 - server - INFO - Database indexes ensured
+2025-12-01 10:35:31,355 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.9/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2025-12-01 10:35:31,367 - auth.service - ERROR - Error in hybrid authentication: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-12-01 10:39:56,697 - server - INFO - Shutting down Course Video API Server
+2025-12-01 10:39:56,703 - db.conn - INFO - MongoDB connection closed
+2025-12-01 10:41:17,811 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 10:41:18,381 - server - INFO - Starting Course Video API Server
+2025-12-01 10:41:18,382 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-01 10:41:18,385 - server - INFO - Successfully connected to MongoDB
+2025-12-01 10:41:18,391 - server - INFO - Database indexes ensured
+2025-12-01 10:41:32,466 - auth.audit - ERROR - Failed to count failed login attempts: name 'timedelta' is not defined
+2025-12-01 10:41:32,475 - auth.audit - INFO - Audit event logged: login_success for user m.vineetsharma@gmail.com
+2025-12-01 10:41:32,475 - auth.service - INFO - Hybrid authentication successful for user: m.vineetsharma@gmail.com
+2025-12-01 10:41:32,477 - routers.auth - INFO - Hybrid login successful for google user: m.vineetsharma@gmail.com
+2025-12-01 10:41:33,908 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 10:41:53,737 - server - INFO - Shutting down Course Video API Server
+2025-12-01 10:41:53,740 - db.conn - INFO - MongoDB connection closed
+2025-12-01 10:41:55,599 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 10:41:56,123 - server - INFO - Starting Course Video API Server
+2025-12-01 10:41:56,123 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-01 10:41:56,129 - server - INFO - Successfully connected to MongoDB
+2025-12-01 10:41:56,141 - server - INFO - Database indexes ensured
+2025-12-01 10:42:10,897 - auth.audit - ERROR - Failed to count failed login attempts: name 'timedelta' is not defined
+2025-12-01 10:42:10,901 - auth.audit - INFO - Audit event logged: login_success for user m.vineetsharma@gmail.com
+2025-12-01 10:42:10,901 - auth.service - INFO - Hybrid authentication successful for user: m.vineetsharma@gmail.com
+2025-12-01 10:42:10,902 - routers.auth - INFO - Hybrid login successful for google user: m.vineetsharma@gmail.com
+2025-12-01 10:42:12,129 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 10:42:18,810 - server - INFO - Shutting down Course Video API Server
+2025-12-01 10:42:18,814 - db.conn - INFO - MongoDB connection closed
+2025-12-01 10:44:03,840 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 10:44:04,192 - server - INFO - Starting Course Video API Server
+2025-12-01 10:44:04,192 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-01 10:44:04,195 - server - INFO - Successfully connected to MongoDB
+2025-12-01 10:44:04,199 - server - INFO - Database indexes ensured
+2025-12-01 10:44:12,249 - auth.audit - ERROR - Failed to count failed login attempts: name 'timedelta' is not defined
+2025-12-01 10:44:12,252 - auth.audit - INFO - Audit event logged: login_success for user m.vineetsharma@gmail.com
+2025-12-01 10:44:12,253 - auth.service - INFO - Hybrid authentication successful for user: m.vineetsharma@gmail.com
+2025-12-01 10:44:12,254 - routers.auth - INFO - Hybrid login successful for google user: m.vineetsharma@gmail.com
+2025-12-01 10:44:13,661 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 10:44:21,230 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 10:44:21,715 - services.section_bookmark_service - INFO - Retrieved 1 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-12-01 10:44:21,835 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 10:44:23,194 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-12-01 10:44:42,723 - services.section_bookmark_service - INFO - Retrieved 1 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-12-01 10:44:45,625 - services.section_bookmark_service - INFO - Updated bookmark with ID: 692bbf8a01e5224196855f88
+2025-12-01 10:44:53,378 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-12-01 10:45:23,386 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-12-01 10:45:53,380 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-12-01 10:46:23,490 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-12-01 10:46:53,493 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-12-01 10:47:23,489 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-12-01 10:47:33,659 - services.section_bookmark_service - INFO - Updated bookmark with ID: 692bbf8a01e5224196855f88
+2025-12-01 10:47:33,755 - services.section_bookmark_service - INFO - Updated bookmark with ID: 692bbf8a01e5224196855f88
+2025-12-01 10:47:53,517 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-12-01 10:47:54,372 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 10:47:54,429 - services.section_bookmark_service - INFO - Retrieved 1 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-12-01 10:47:57,508 - services.section_bookmark_service - INFO - Created bookmark with ID: 692d725d95501eb341c879ef for user 691c7c20cd9a938e4f8b1592
+2025-12-01 10:48:02,934 - services.course_section_assets_service - INFO - Retrieved 20 section assets for course 690e3aeba665142da640b72a
+2025-12-01 10:48:03,734 - services.section_bookmark_service - INFO - Retrieved 2 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-12-01 10:48:17,868 - services.section_bookmark_service - INFO - Created bookmark with ID: 692d727195501eb341c879f0 for user 691c7c20cd9a938e4f8b1592
+2025-12-01 10:48:23,562 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-12-01 10:48:24,732 - services.course_section_assets_service - INFO - Retrieved 20 section assets for course 690e3aeba665142da640b72a
+2025-12-01 10:48:25,756 - services.section_bookmark_service - INFO - Retrieved 3 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-12-01 10:48:53,406 - services.section_bookmark_service - INFO - Updated bookmark with ID: 692d725d95501eb341c879ef
+2025-12-01 10:48:53,485 - services.section_bookmark_service - INFO - Updated bookmark with ID: 692d725d95501eb341c879ef
+2025-12-01 10:48:53,604 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-12-01 11:06:39,957 - server - INFO - Shutting down Course Video API Server
+2025-12-01 11:06:39,961 - db.conn - INFO - MongoDB connection closed
+2025-12-01 11:06:41,839 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 11:06:42,401 - server - INFO - Starting Course Video API Server
+2025-12-01 11:06:42,402 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-01 11:06:42,407 - server - INFO - Successfully connected to MongoDB
+2025-12-01 11:06:42,430 - server - INFO - Database indexes ensured
+2025-12-01 11:06:43,443 - server - INFO - Shutting down Course Video API Server
+2025-12-01 11:06:43,449 - db.conn - INFO - MongoDB connection closed
+2025-12-01 11:06:45,238 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 11:06:46,427 - server - INFO - Starting Course Video API Server
+2025-12-01 11:06:46,427 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-01 11:06:46,434 - server - INFO - Successfully connected to MongoDB
+2025-12-01 11:06:46,441 - server - INFO - Database indexes ensured
+2025-12-01 11:07:14,229 - server - INFO - Shutting down Course Video API Server
+2025-12-01 11:07:14,233 - db.conn - INFO - MongoDB connection closed
+2025-12-01 11:08:06,317 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 11:08:06,903 - server - INFO - Starting Course Video API Server
+2025-12-01 11:08:06,904 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-01 11:08:06,906 - server - INFO - Successfully connected to MongoDB
+2025-12-01 11:08:06,911 - server - INFO - Database indexes ensured
+2025-12-01 11:08:30,148 - server - INFO - Shutting down Course Video API Server
+2025-12-01 11:08:30,152 - db.conn - INFO - MongoDB connection closed
+2025-12-01 11:15:45,466 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 11:15:45,882 - server - INFO - Starting Course Video API Server
+2025-12-01 11:15:45,883 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-01 11:15:45,885 - server - INFO - Successfully connected to MongoDB
+2025-12-01 11:15:45,887 - server - INFO - Database indexes ensured
+2025-12-01 11:16:14,108 - auth.audit - ERROR - Failed to count failed login attempts: name 'timedelta' is not defined
+2025-12-01 11:16:14,146 - auth.audit - INFO - Audit event logged: login_success for user m.vineetsharma@gmail.com
+2025-12-01 11:16:14,146 - auth.service - INFO - Hybrid authentication successful for user: m.vineetsharma@gmail.com
+2025-12-01 11:16:14,149 - routers.auth - INFO - Hybrid login successful for google user: m.vineetsharma@gmail.com
+2025-12-01 11:16:16,330 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:16:18,133 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:16:18,171 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:16:18,423 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:16:18,531 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:16:18,650 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:16:18,807 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:16:18,921 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:16:19,039 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:16:19,145 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:16:19,312 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:17:58,683 - auth.audit - INFO - Audit event logged: login_failed for user m.vineetsharma@gmail.com
+2025-12-01 11:17:58,689 - auth.service - WARNING - Hybrid authentication failed: Invalid password for user - m.vineetsharma@gmail.com
+2025-12-01 11:18:22,939 - auth.audit - ERROR - Failed to count failed login attempts: name 'timedelta' is not defined
+2025-12-01 11:18:22,947 - auth.audit - INFO - Audit event logged: login_success for user m.vineetsharma@gmail.com
+2025-12-01 11:18:22,947 - auth.service - INFO - Hybrid authentication successful for user: m.vineetsharma@gmail.com
+2025-12-01 11:18:22,948 - routers.auth - INFO - Hybrid login successful for google user: m.vineetsharma@gmail.com
+2025-12-01 11:18:24,387 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:18:48,490 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:18:48,624 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:18:48,734 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:18:48,910 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:18:50,157 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:18:50,371 - services.course_content_service - INFO - Retrieved 114 contents for course 690e3af8a665142da640cb17
+2025-12-01 11:18:50,508 - services.course_content_service - INFO - Retrieved 114 contents for course 690e3af8a665142da640cb17
+2025-12-01 11:18:50,594 - services.section_bookmark_service - INFO - Retrieved 0 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-12-01 11:18:51,871 - services.continue_watching_service - INFO - Created watch progress for content 690e3af8a665142da640cb19
+2025-12-01 11:18:58,502 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:18:59,543 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:18:59,580 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:18:59,814 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:18:59,994 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:30:30,716 - server - INFO - Shutting down Course Video API Server
+2025-12-01 11:30:30,725 - db.conn - INFO - MongoDB connection closed
+2025-12-01 11:30:45,555 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 11:30:45,889 - server - INFO - Starting Course Video API Server
+2025-12-01 11:30:45,889 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-01 11:30:45,891 - server - INFO - Successfully connected to MongoDB
+2025-12-01 11:30:45,895 - server - INFO - Database indexes ensured
+2025-12-01 11:30:50,828 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:30:52,502 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:30:52,587 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:30:52,699 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:30:52,802 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:30:52,883 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:30:52,965 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:30:53,050 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:30:53,232 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:30:53,366 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:30:53,471 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:30:53,638 - services.course_service - INFO - Retrieved 7 courses
+2025-12-01 11:33:19,265 - services.course_content_service - INFO - Retrieved 178 contents for course 690e3af7a665142da640ca51
+2025-12-01 11:33:19,625 - services.course_content_service - INFO - Retrieved 178 contents for course 690e3af7a665142da640ca51
+2025-12-01 11:33:19,721 - services.section_bookmark_service - INFO - Retrieved 1 bookmarks for user 691c7c20cd9a938e4f8b1592
+2025-12-01 11:33:20,865 - services.continue_watching_service - INFO - Updated watch progress for content 690e3af7a665142da640ca53
+2025-12-01 11:33:36,455 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:37:12,403 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 11:44:52,484 - auth.service - ERROR - Access token has expired
+2025-12-01 11:48:35,756 - server - INFO - Shutting down Course Video API Server
+2025-12-01 11:48:35,765 - db.conn - INFO - MongoDB connection closed
+2025-12-01 11:48:43,494 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 11:48:43,891 - server - INFO - Starting Course Video API Server
+2025-12-01 11:48:43,892 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-01 11:48:43,894 - server - INFO - Successfully connected to MongoDB
+2025-12-01 11:48:43,898 - server - INFO - Database indexes ensured
+2025-12-01 11:49:13,007 - server - INFO - Shutting down Course Video API Server
+2025-12-01 11:49:13,013 - db.conn - INFO - MongoDB connection closed
+2025-12-01 11:50:22,454 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 11:50:22,777 - server - INFO - Starting Course Video API Server
+2025-12-01 11:50:22,777 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-01 11:50:22,779 - server - INFO - Successfully connected to MongoDB
+2025-12-01 11:50:22,782 - server - INFO - Database indexes ensured
+2025-12-01 11:50:54,564 - auth.service - ERROR - Access token has expired
+2025-12-01 11:50:54,580 - auth.service - ERROR - Access token has expired
+2025-12-01 11:54:46,326 - server - INFO - Shutting down Course Video API Server
+2025-12-01 11:54:46,331 - db.conn - INFO - MongoDB connection closed
+2025-12-01 11:55:04,731 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 11:55:05,059 - server - INFO - Starting Course Video API Server
+2025-12-01 11:55:05,059 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-01 11:55:05,061 - server - INFO - Successfully connected to MongoDB
+2025-12-01 11:55:05,064 - server - INFO - Database indexes ensured
+2025-12-01 11:56:37,771 - server - INFO - Shutting down Course Video API Server
+2025-12-01 11:56:37,775 - db.conn - INFO - MongoDB connection closed
+2025-12-01 11:56:49,024 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 11:56:49,405 - server - INFO - Starting Course Video API Server
+2025-12-01 11:56:49,406 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-01 11:56:49,408 - server - INFO - Successfully connected to MongoDB
+2025-12-01 11:56:49,410 - server - INFO - Database indexes ensured
+2025-12-01 11:57:04,153 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-12-01 11:57:04,415 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-12-01 11:57:04,439 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-12-01 11:57:04,449 - auth.audit - INFO - Audit event logged: login_success for user m.vineetsharma@gmail.com
+2025-12-01 11:57:09,598 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 12:03:29,105 - server - INFO - Shutting down Course Video API Server
+2025-12-01 12:03:29,110 - db.conn - INFO - MongoDB connection closed
+2025-12-01 12:03:37,841 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 12:03:38,182 - server - INFO - Starting Course Video API Server
+2025-12-01 12:03:38,196 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-01 12:03:38,222 - server - INFO - Successfully connected to MongoDB
+2025-12-01 12:03:38,238 - server - INFO - Database indexes ensured
+2025-12-01 12:04:35,437 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-12-01 12:04:35,695 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-12-01 12:04:35,716 - auth.service - INFO - Updated user: kundusudeshna.pune@gmail.com
+2025-12-01 12:04:35,732 - auth.audit - INFO - Audit event logged: login_success for user kundusudeshna.pune@gmail.com
+2025-12-01 12:04:39,660 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 13:16:22,389 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 13:16:22,799 - server - INFO - Starting Course Video API Server
+2025-12-01 13:16:22,799 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-01 13:16:22,802 - server - INFO - Successfully connected to MongoDB
+2025-12-01 13:16:22,806 - server - INFO - Database indexes ensured
+2025-12-01 13:16:24,324 - server - INFO - Shutting down Course Video API Server
+2025-12-01 13:16:24,329 - db.conn - INFO - MongoDB connection closed
+2025-12-01 18:47:37,869 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 18:47:38,922 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 18:47:39,260 - server - INFO - Starting Course Video API Server
+2025-12-01 18:47:39,261 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-01 18:47:39,270 - server - INFO - Successfully connected to MongoDB
+2025-12-01 18:47:39,352 - server - INFO - Database indexes ensured
+2025-12-01 18:49:12,974 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-12-01 18:49:13,091 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-12-01 18:49:13,120 - auth.service - INFO - Created new user: m.vineetsharma@gmail.com
+2025-12-01 18:49:13,134 - auth.audit - INFO - Audit event logged: login_success for user m.vineetsharma@gmail.com
+2025-12-01 18:49:25,591 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 18:49:41,584 - services.course_content_service - INFO - Retrieved 0 contents for course 690e3aeba665142da640b72a
+2025-12-01 18:55:44,477 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-12-01 18:55:44,620 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-12-01 18:55:44,655 - auth.service - INFO - Created new user: m.vineetsharma@gmail.com
+2025-12-01 18:55:44,665 - auth.audit - INFO - Audit event logged: login_success for user m.vineetsharma@gmail.com
+2025-12-01 18:55:48,913 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 18:55:54,436 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 18:55:55,130 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 18:55:55,207 - services.section_bookmark_service - INFO - Retrieved 0 bookmarks for user 692d975806d01e622a361242
+2025-12-01 18:55:55,985 - services.continue_watching_service - INFO - Created watch progress for content 690e3aeba665142da640b72c
+2025-12-01 18:55:58,857 - services.section_bookmark_service - INFO - Created bookmark with ID: 692d976606d01e622a361245 for user 692d975806d01e622a361242
+2025-12-01 18:56:00,510 - services.section_bookmark_service - INFO - Created bookmark with ID: 692d976806d01e622a361246 for user 692d975806d01e622a361242
+2025-12-01 18:56:25,943 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-12-01 18:56:55,950 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-12-01 18:57:25,965 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-12-01 18:57:56,090 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-12-01 18:58:25,992 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-12-01 18:58:47,727 - services.section_bookmark_service - INFO - Created bookmark with ID: 692d980f06d01e622a361247 for user 692d975806d01e622a361242
+2025-12-01 18:58:55,923 - services.section_bookmark_service - INFO - Updated bookmark with ID: 692d976806d01e622a361246
+2025-12-01 18:58:56,023 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-12-01 18:59:26,171 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-12-01 18:59:52,388 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-12-01 18:59:52,527 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-12-01 18:59:52,610 - auth.service - INFO - Created new user: kundusudeshna.pune@gmail.com
+2025-12-01 18:59:52,631 - auth.audit - INFO - Audit event logged: login_success for user kundusudeshna.pune@gmail.com
+2025-12-01 18:59:56,353 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 19:00:19,790 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-12-01 19:00:19,924 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-12-01 19:00:19,962 - auth.service - INFO - Created new user: eradiance@gmail.com
+2025-12-01 19:00:19,972 - auth.audit - INFO - Audit event logged: login_success for user eradiance@gmail.com
+2025-12-01 19:00:23,289 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 19:00:46,518 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-12-01 19:00:46,637 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-12-01 19:00:46,677 - auth.service - INFO - Updated user: kundusudeshna.pune@gmail.com
+2025-12-01 19:00:46,687 - auth.audit - INFO - Audit event logged: login_success for user kundusudeshna.pune@gmail.com
+2025-12-01 19:00:49,920 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 19:01:02,308 - services.course_content_service - INFO - Retrieved 151 contents for course 690e3aeca665142da640b9b7
+2025-12-01 19:01:03,001 - services.course_content_service - INFO - Retrieved 151 contents for course 690e3aeca665142da640b9b7
+2025-12-01 19:01:03,060 - services.section_bookmark_service - INFO - Retrieved 0 bookmarks for user 692d985006d01e622a361248
+2025-12-01 19:01:03,731 - services.continue_watching_service - INFO - Created watch progress for content 690e3aeca665142da640b9b9
+2025-12-01 19:01:06,182 - services.section_bookmark_service - INFO - Created bookmark with ID: 692d989a06d01e622a36124e for user 692d985006d01e622a361248
+2025-12-01 19:01:08,279 - services.section_bookmark_service - INFO - Created bookmark with ID: 692d989c06d01e622a36124f for user 692d985006d01e622a361248
+2025-12-01 19:01:33,856 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b9b9
+2025-12-01 19:02:03,760 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b9b9
+2025-12-01 19:02:33,790 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b9b9
+2025-12-01 19:03:07,604 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b9b9
+2025-12-01 19:03:08,821 - services.continue_watching_service - INFO - Created watch progress for content 690e3aeca665142da640b9bd
+2025-12-01 19:03:38,808 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b9bd
+2025-12-01 19:04:08,824 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b9bd
+2025-12-01 19:04:38,874 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b9bd
+2025-12-01 19:04:48,848 - services.continue_watching_service - INFO - Created watch progress for content 690e3aeca665142da640b9bf
+2025-12-01 19:04:50,590 - services.section_bookmark_service - INFO - Created bookmark with ID: 692d997a06d01e622a361252 for user 692d985006d01e622a361248
+2025-12-01 19:04:53,218 - services.section_bookmark_service - INFO - Retrieved 3 bookmarks for user 692d985006d01e622a361248
+2025-12-01 19:05:18,848 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b9bf
+2025-12-01 19:05:48,862 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b9bf
+2025-12-01 19:06:18,870 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b9bf
+2025-12-01 19:06:38,551 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-12-01 19:06:38,667 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-12-01 19:06:38,693 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-12-01 19:06:38,703 - auth.audit - INFO - Audit event logged: login_success for user m.vineetsharma@gmail.com
+2025-12-01 19:06:42,099 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 19:06:48,902 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b9bf
+2025-12-01 19:07:01,163 - services.course_service - INFO - Retrieved 100 courses
+2025-12-01 19:07:18,934 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b9bf
+2025-12-01 19:07:48,917 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b9bf
+2025-12-01 19:08:18,925 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b9bf
+2025-12-01 19:08:19,759 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 19:08:24,336 - services.course_service - INFO - Found 4 courses matching query: chatgpt
+2025-12-01 19:08:41,641 - services.course_content_service - INFO - Retrieved 0 contents for course 691da20dfd104f6407fbf04b
+2025-12-01 19:10:40,345 - services.course_section_assets_service - INFO - Retrieved 0 section assets for course 691da20dfd104f6407fbf04b
+2025-12-01 19:10:47,307 - services.section_bookmark_service - INFO - Retrieved 0 bookmarks for user 692d985006d01e622a361248
+2025-12-01 19:10:50,435 - services.course_section_assets_service - INFO - Retrieved 0 section assets for course 691da20dfd104f6407fbf04b
+2025-12-01 19:10:52,685 - services.section_bookmark_service - INFO - Retrieved 0 bookmarks for user 692d985006d01e622a361248
+2025-12-01 19:11:21,139 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 19:11:25,039 - services.course_content_service - INFO - Retrieved 112 contents for course 690e3aeca665142da640b8af
+2025-12-01 19:11:25,728 - services.course_content_service - INFO - Retrieved 112 contents for course 690e3aeca665142da640b8af
+2025-12-01 19:11:25,849 - services.section_bookmark_service - INFO - Retrieved 0 bookmarks for user 692d985006d01e622a361248
+2025-12-01 19:11:26,180 - services.continue_watching_service - INFO - Created watch progress for content 690e3aeca665142da640b8b1
+2025-12-01 19:11:56,185 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b1
+2025-12-01 19:12:26,195 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b1
+2025-12-01 19:12:56,207 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b1
+2025-12-01 19:13:13,980 - auth.audit - INFO - Audit event logged: password_added_to_social for user m.vineetsharma@gmail.com
+2025-12-01 19:13:13,981 - auth.service - INFO - Set password for social user: m.vineetsharma@gmail.com
+2025-12-01 19:13:26,230 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b1
+2025-12-01 19:13:56,238 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b1
+2025-12-01 19:13:56,992 - auth.audit - INFO - Audit event logged: password_added_to_social for user kundusudeshna.pune@gmail.com
+2025-12-01 19:13:56,992 - auth.service - INFO - Set password for social user: kundusudeshna.pune@gmail.com
+2025-12-01 19:14:26,252 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b1
+2025-12-01 19:14:30,789 - auth.audit - INFO - Audit event logged: password_added_to_social for user eradiance@gmail.com
+2025-12-01 19:14:30,789 - auth.service - INFO - Set password for social user: eradiance@gmail.com
+2025-12-01 19:14:44,486 - auth.service - WARNING - User already has password set: eradiance@gmail.com
+2025-12-01 19:14:56,246 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b1
+2025-12-01 19:15:26,265 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b1
+2025-12-01 19:15:56,269 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b1
+2025-12-01 19:16:26,306 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b1
+2025-12-01 19:16:56,280 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b1
+2025-12-01 19:17:26,311 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b1
+2025-12-01 19:17:56,311 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b1
+2025-12-01 19:17:57,351 - server - INFO - Shutting down Course Video API Server
+2025-12-01 19:17:57,371 - db.conn - INFO - MongoDB connection closed
+2025-12-01 13:48:49,181 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 13:48:49,691 - server - INFO - Starting Course Video API Server
+2025-12-01 13:48:49,691 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-01 13:48:49,693 - server - INFO - Successfully connected to MongoDB
+2025-12-01 13:48:49,700 - server - INFO - Database indexes ensured
+2025-12-01 13:49:09,962 - server - INFO - Shutting down Course Video API Server
+2025-12-01 13:49:09,967 - db.conn - INFO - MongoDB connection closed
+2025-12-01 13:50:40,164 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 13:50:40,565 - server - INFO - Starting Course Video API Server
+2025-12-01 13:50:40,566 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-01 13:50:40,568 - server - INFO - Successfully connected to MongoDB
+2025-12-01 13:50:40,571 - server - INFO - Database indexes ensured
+2025-12-01 13:51:04,630 - server - INFO - Shutting down Course Video API Server
+2025-12-01 13:51:04,641 - db.conn - INFO - MongoDB connection closed
+2025-12-01 13:52:57,050 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 13:52:57,417 - server - INFO - Starting Course Video API Server
+2025-12-01 13:52:57,417 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-01 13:52:57,427 - server - INFO - Successfully connected to MongoDB
+2025-12-01 13:52:57,483 - server - INFO - Database indexes ensured
+2025-12-01 13:52:57,696 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b1
+2025-12-01 13:53:27,678 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b1
+2025-12-01 13:53:57,687 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b1
+2025-12-01 13:54:27,693 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b1
+2025-12-01 13:54:57,710 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b1
+2025-12-01 13:55:27,713 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b1
+2025-12-01 13:55:57,715 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b1
+2025-12-01 13:56:27,731 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b1
+2025-12-01 13:56:57,745 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b1
+2025-12-01 13:57:27,746 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b1
+2025-12-01 13:57:27,798 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b1
+2025-12-01 13:57:35,653 - services.section_bookmark_service - INFO - Retrieved 0 bookmarks for user 692d985006d01e622a361248
+2025-12-01 13:57:38,630 - services.course_section_assets_service - INFO - Retrieved 12 section assets for course 690e3aeca665142da640b8af
+2025-12-01 13:57:57,764 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b8b1
+2025-12-01 13:58:18,046 - services.continue_watching_service - INFO - Retrieved 1 continue watching items for user 692d975806d01e622a361242
+2025-12-01 14:04:23,383 - server - INFO - Shutting down Course Video API Server
+2025-12-01 14:04:23,408 - db.conn - INFO - MongoDB connection closed
+2025-12-01 14:04:41,049 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-01 14:04:41,497 - server - INFO - Starting Course Video API Server
+2025-12-01 14:04:41,498 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-01 14:04:41,505 - server - INFO - Successfully connected to MongoDB
+2025-12-01 14:04:41,555 - server - INFO - Database indexes ensured
+2025-12-01 14:21:59,006 - auth.service - ERROR - Access token has expired
+2025-12-01 14:21:59,010 - auth.service - ERROR - Access token has expired
+2025-12-01 14:21:59,040 - auth.service - ERROR - Access token has expired
+2025-12-01 14:22:09,569 - auth.audit - INFO - Audit event logged: login_failed for user m.vineetsharma@gmail.com
+2025-12-01 14:22:09,569 - auth.service - WARNING - Hybrid authentication failed: Invalid password for user - m.vineetsharma@gmail.com
+2025-12-01 14:22:30,872 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-12-01 14:22:31,136 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-12-01 14:22:31,176 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-12-01 14:22:31,186 - auth.audit - INFO - Audit event logged: login_success for user m.vineetsharma@gmail.com
+2025-12-01 14:22:37,770 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 14:22:47,389 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 14:22:47,473 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 14:22:47,573 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 14:22:47,652 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 14:22:47,745 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 14:22:47,848 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 14:22:47,945 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 14:22:48,051 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 14:22:48,199 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 14:22:48,302 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 14:22:48,413 - services.course_service - INFO - Retrieved 7 courses
+2025-12-01 14:51:40,215 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 14:51:50,713 - services.course_content_service - INFO - Retrieved 1000 course contents
+2025-12-01 14:52:06,650 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 14:52:17,065 - services.course_content_service - INFO - Retrieved 1000 course contents
+2025-12-01 14:52:52,913 - auth.service - ERROR - Access token has expired
+2025-12-01 14:53:02,446 - auth.service - ERROR - Access token has expired
+2025-12-01 14:53:20,476 - auth.service - ERROR - Access token has expired
+2025-12-01 14:53:48,417 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-12-01 14:53:48,629 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-12-01 14:53:48,674 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-12-01 14:53:48,687 - auth.audit - INFO - Audit event logged: login_success for user m.vineetsharma@gmail.com
+2025-12-01 14:53:53,514 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 14:54:09,996 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 14:54:16,833 - services.course_content_service - INFO - Retrieved 1000 course contents
+2025-12-01 14:54:54,092 - services.course_content_service - INFO - Retrieved 1000 course contents
+2025-12-01 14:56:11,887 - services.course_content_service - INFO - Retrieved 1000 course contents
+2025-12-01 14:59:55,110 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 14:59:57,877 - services.course_content_service - INFO - Retrieved 1000 course contents
+2025-12-01 15:00:07,866 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 15:00:09,550 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 15:00:12,594 - services.course_content_service - INFO - Retrieved 1000 course contents
+2025-12-01 15:04:25,986 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 15:06:02,165 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 15:06:03,288 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 15:06:52,708 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 15:06:58,200 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 15:06:58,799 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 15:08:08,967 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 15:08:14,509 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 15:08:15,091 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 15:10:40,555 - services.course_service - INFO - Retrieved 100 courses
+2025-12-01 15:11:20,837 - services.course_service - INFO - Found 7 courses matching query: na
+2025-12-01 15:14:20,875 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 15:14:24,857 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 15:14:25,451 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 15:19:41,706 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 15:19:42,332 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 15:20:22,045 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 15:20:25,005 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 15:20:25,626 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 15:20:59,633 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 15:21:00,715 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 15:23:31,090 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 15:23:44,534 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 15:23:45,355 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 15:23:45,500 - services.section_bookmark_service - INFO - Retrieved 3 bookmarks for user 692d975806d01e622a361242
+2025-12-01 15:23:46,343 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-12-01 15:23:48,011 - auth.service - ERROR - Access token has expired
+2025-12-01 15:24:12,757 - auth.service - ERROR - Access token has expired
+2025-12-01 15:24:52,889 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-12-01 15:24:53,148 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-12-01 15:24:53,177 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-12-01 15:24:53,189 - auth.audit - INFO - Audit event logged: login_success for user m.vineetsharma@gmail.com
+2025-12-01 15:24:57,963 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 15:25:16,400 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 15:25:26,117 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 15:25:26,879 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 15:25:26,991 - services.section_bookmark_service - INFO - Retrieved 3 bookmarks for user 692d975806d01e622a361242
+2025-12-01 15:25:27,651 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-12-01 15:25:28,185 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 15:25:31,208 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 15:25:32,269 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 15:26:47,141 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 15:26:47,784 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 15:27:26,669 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 15:27:27,216 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 15:27:27,827 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 15:28:44,459 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 15:28:44,546 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 15:28:45,222 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 15:28:52,671 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 15:28:55,903 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 15:28:56,484 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 15:29:43,341 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 15:29:44,988 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 15:29:45,582 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 15:32:28,746 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 15:32:29,425 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 15:32:37,220 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 15:32:37,915 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 15:32:51,838 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 15:32:52,989 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 15:32:53,597 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 15:33:18,822 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 15:33:19,525 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 15:33:45,364 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 15:33:46,011 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 15:49:33,872 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-12-01 15:49:34,079 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-12-01 15:49:34,117 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-12-01 15:49:34,132 - auth.audit - INFO - Audit event logged: login_success for user m.vineetsharma@gmail.com
+2025-12-01 15:49:38,149 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 15:49:58,110 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 15:49:58,770 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 15:50:10,100 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 15:50:11,762 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 15:50:12,342 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:08:45,611 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-12-01 16:08:45,889 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-12-01 16:08:46,160 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-12-01 16:08:46,175 - auth.audit - INFO - Audit event logged: login_success for user m.vineetsharma@gmail.com
+2025-12-01 16:08:53,966 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 16:09:05,708 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:09:08,596 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:09:09,220 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:09:50,171 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:09:50,868 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:10:12,173 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:10:12,794 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:10:32,655 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:10:39,985 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:10:40,583 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:11:27,599 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:11:30,470 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:11:31,123 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:12:15,408 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:12:17,230 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:12:17,833 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:14:39,580 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:14:40,985 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:14:41,603 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:16:57,111 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:16:57,689 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:16:59,065 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:17:23,395 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:17:24,016 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:17:24,635 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:18:30,899 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:18:31,516 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:18:32,139 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:18:47,252 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:18:47,814 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:18:48,423 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:19:23,783 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:19:24,376 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:19:25,000 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:20:27,681 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:20:28,265 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:20:28,853 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:21:04,638 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:21:05,229 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:21:16,706 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:21:22,656 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:21:23,291 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:21:42,656 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:21:44,126 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:21:44,730 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:22:37,125 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:22:43,925 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:22:44,552 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:24:31,873 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:24:33,451 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:24:34,128 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:29:04,364 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:29:05,499 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:29:10,577 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:29:12,688 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:29:13,336 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:29:37,399 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:29:38,054 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:30:07,665 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:30:09,886 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:30:10,523 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:33:55,070 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:33:55,672 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:34:09,541 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:34:12,167 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:34:12,729 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:34:27,088 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:34:30,737 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:34:31,296 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:35:17,836 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:35:18,874 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:35:19,513 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:41:34,902 - auth.service - ERROR - Access token has expired
+2025-12-01 16:41:40,948 - auth.service - ERROR - Access token has expired
+2025-12-01 16:41:42,748 - auth.service - ERROR - Access token has expired
+2025-12-01 16:41:58,315 - auth.service - ERROR - Access token has expired
+2025-12-01 16:42:12,547 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-12-01 16:42:12,842 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-12-01 16:42:12,888 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-12-01 16:42:12,901 - auth.audit - INFO - Audit event logged: login_success for user m.vineetsharma@gmail.com
+2025-12-01 16:42:16,631 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 16:42:31,350 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:42:31,992 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:42:40,942 - services.course_content_service - INFO - Retrieved 112 contents for course 690e3aeca665142da640b8af
+2025-12-01 16:42:47,811 - services.course_content_service - INFO - Retrieved 205 contents for course 690e3b03a665142da640dc6e
+2025-12-01 16:42:59,848 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:44:19,834 - services.course_content_service - INFO - Retrieved 123 contents for course 690e3aeca665142da640b92c
+2025-12-01 16:44:25,942 - services.course_content_service - INFO - Retrieved 88 contents for course 691da1fafd104f6407fbe8df
+2025-12-01 16:44:33,297 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:44:39,474 - services.course_content_service - INFO - Retrieved 151 contents for course 690e3aeca665142da640b9b7
+2025-12-01 16:44:39,564 - services.course_content_service - INFO - Retrieved 174 contents for course 690e3afca665142da640d1f8
+2025-12-01 16:44:44,869 - services.course_content_service - INFO - Retrieved 188 contents for course 691da20efd104f6407fbf04e
+2025-12-01 16:44:55,774 - services.course_content_service - INFO - Retrieved 0 contents for course 691da20ffd104f6407fbf16c
+2025-12-01 16:44:55,996 - services.course_content_service - INFO - Retrieved 126 contents for course 690e3afba665142da640cf3e
+2025-12-01 16:45:01,917 - services.course_content_service - INFO - Retrieved 99 contents for course 690e3afba665142da640cfcf
+2025-12-01 16:45:02,155 - services.course_content_service - INFO - Retrieved 0 contents for course 691da20cfd104f6407fbf041
+2025-12-01 16:45:02,308 - services.course_content_service - INFO - Retrieved 0 contents for course 691da20ffd104f6407fbf16c
+2025-12-01 16:45:09,126 - services.course_content_service - INFO - Retrieved 173 contents for course 691da231fd104f6407fbfad1
+2025-12-01 16:45:09,187 - services.course_content_service - INFO - Retrieved 0 contents for course 691da20efd104f6407fbf12d
+2025-12-01 16:45:10,495 - services.course_content_service - INFO - Retrieved 0 contents for course 691da222fd104f6407fbf5c2
+2025-12-01 16:45:15,086 - services.course_content_service - INFO - Retrieved 173 contents for course 691da231fd104f6407fbfad1
+2025-12-01 16:45:15,132 - services.course_content_service - INFO - Retrieved 0 contents for course 691da20efd104f6407fbf12d
+2025-12-01 16:45:20,021 - services.course_content_service - INFO - Retrieved 173 contents for course 691da231fd104f6407fbfad1
+2025-12-01 16:45:20,074 - services.course_content_service - INFO - Retrieved 0 contents for course 691da20efd104f6407fbf12d
+2025-12-01 16:45:26,664 - services.course_content_service - INFO - Retrieved 0 contents for course 691da20dfd104f6407fbf045
+2025-12-01 16:45:29,927 - services.course_content_service - INFO - Retrieved 0 contents for course 691da20bfd104f6407fbf03f
+2025-12-01 16:45:37,022 - services.course_content_service - INFO - Retrieved 178 contents for course 690e3aeda665142da640ba64
+2025-12-01 16:45:42,571 - services.course_content_service - INFO - Retrieved 362 contents for course 690e3af4a665142da640c479
+2025-12-01 16:45:49,151 - services.course_content_service - INFO - Retrieved 479 contents for course 691da240fd104f6407fbfbc6
+2025-12-01 16:45:52,603 - services.course_content_service - INFO - Retrieved 50 contents for course 691da23bfd104f6407fbfb8e
+2025-12-01 16:45:56,441 - services.course_content_service - INFO - Retrieved 162 contents for course 691da22ffd104f6407fbfa25
+2025-12-01 16:46:08,158 - services.course_content_service - INFO - Retrieved 4 contents for course 6926e63be5fed53b74890c0f
+2025-12-01 16:46:17,184 - services.course_content_service - INFO - Retrieved 460 contents for course 691da24afd104f6407fbffcd
+2025-12-01 16:46:43,999 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:46:44,555 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:46:48,101 - services.course_content_service - INFO - Retrieved 112 contents for course 690e3aeca665142da640b8af
+2025-12-01 16:47:02,327 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:47:02,888 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:47:31,750 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:47:33,298 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:47:33,850 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:47:43,333 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:47:44,619 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:47:45,180 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:51:01,798 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:51:02,384 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:51:07,573 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:51:09,154 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:51:09,752 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:51:18,359 - services.course_content_service - INFO - Retrieved 123 contents for course 690e3aeca665142da640b92c
+2025-12-01 16:52:21,382 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:52:21,958 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:52:27,240 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:52:27,834 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:53:01,456 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:53:02,023 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:56:05,114 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:56:05,830 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:57:52,075 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:57:52,650 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:58:27,030 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:58:27,620 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:58:57,687 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:58:58,247 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:59:20,694 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:59:21,772 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:59:27,585 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:59:28,230 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:59:36,559 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:59:37,180 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 16:59:43,684 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 16:59:44,239 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 17:00:57,773 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:00:58,402 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 17:01:33,105 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:01:33,756 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 17:01:54,655 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:01:55,744 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 17:03:03,997 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:03:04,945 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 17:03:52,150 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:03:52,788 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 17:04:09,596 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:04:10,157 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 17:04:14,113 - services.course_content_service - INFO - Retrieved 123 contents for course 690e3aeca665142da640b92c
+2025-12-01 17:04:17,592 - services.course_content_service - INFO - Retrieved 178 contents for course 690e3aeda665142da640ba64
+2025-12-01 17:06:04,110 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:06:06,609 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:06:07,173 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 17:06:46,149 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:06:46,745 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 17:07:07,421 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:07:36,745 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:07:45,814 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:08:03,317 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:08:07,969 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:08:14,901 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:10:57,023 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:11:15,857 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:11:55,703 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:11:56,359 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 17:12:25,916 - auth.service - ERROR - Access token has expired
+2025-12-01 17:12:39,612 - auth.service - ERROR - Access token has expired
+2025-12-01 17:12:40,551 - auth.service - ERROR - Access token has expired
+2025-12-01 17:12:52,700 - auth.service - ERROR - Access token has expired
+2025-12-01 17:13:10,954 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-12-01 17:13:11,210 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-12-01 17:13:11,254 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-12-01 17:13:11,266 - auth.audit - INFO - Audit event logged: login_success for user m.vineetsharma@gmail.com
+2025-12-01 17:13:16,009 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 17:13:37,750 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:13:38,372 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 17:13:47,719 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:13:56,802 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:13:57,437 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 17:14:10,466 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:14:27,453 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:14:28,095 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 17:14:32,218 - services.course_content_service - INFO - Retrieved 78 contents for course 690e3b0aa665142da640e5d2
+2025-12-01 17:14:32,372 - services.course_content_service - INFO - Retrieved 4 contents for course 6926e63be5fed53b74890c0f
+2025-12-01 17:14:32,481 - services.course_content_service - INFO - Retrieved 78 contents for course 690e3b0aa665142da640e5d2
+2025-12-01 17:14:35,630 - services.course_content_service - INFO - Retrieved 4 contents for course 6926e63be5fed53b74890c0f
+2025-12-01 17:14:35,822 - services.course_content_service - INFO - Retrieved 78 contents for course 690e3b0aa665142da640e5d2
+2025-12-01 17:14:35,948 - services.course_content_service - INFO - Retrieved 4 contents for course 6926e63be5fed53b74890c0f
+2025-12-01 17:14:46,280 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:17:46,120 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:17:46,766 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 17:17:51,832 - services.course_content_service - INFO - Retrieved 4 contents for course 6926e63be5fed53b74890c0f
+2025-12-01 17:17:54,115 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:28:16,221 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:28:23,242 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:28:23,821 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 17:28:41,262 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:28:43,910 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:28:44,468 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 17:28:48,091 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:28:51,467 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:28:52,029 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 17:29:09,921 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:29:12,262 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:29:13,135 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 17:29:18,719 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:29:27,982 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:29:28,563 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 17:29:33,535 - services.course_content_service - INFO - Retrieved 78 contents for course 690e3b0aa665142da640e5d2
+2025-12-01 17:29:41,709 - services.course_content_service - INFO - Retrieved 4 contents for course 6926e63be5fed53b74890c0f
+2025-12-01 17:29:41,956 - services.course_content_service - INFO - Retrieved 78 contents for course 690e3b0aa665142da640e5d2
+2025-12-01 17:29:42,033 - services.course_content_service - INFO - Retrieved 4 contents for course 6926e63be5fed53b74890c0f
+2025-12-01 17:29:52,912 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:33:49,169 - services.continue_watching_service - INFO - Retrieved 1 continue watching items for user 692d975806d01e622a361242
+2025-12-01 17:34:08,749 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-12-01 17:34:09,021 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-12-01 17:34:09,073 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-12-01 17:34:09,085 - auth.audit - INFO - Audit event logged: login_success for user m.vineetsharma@gmail.com
+2025-12-01 17:34:14,117 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 17:34:20,199 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 17:34:20,234 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 17:34:20,452 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 17:34:20,508 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 17:34:20,543 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 17:34:20,675 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 17:34:20,833 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 17:34:20,973 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 17:34:21,187 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 17:34:24,536 - services.course_service - INFO - Retrieved 10 courses
+2025-12-01 17:34:25,138 - services.course_content_service - INFO - Retrieved 178 contents for course 690e3af7a665142da640ca51
+2025-12-01 17:34:25,746 - services.course_content_service - INFO - Retrieved 178 contents for course 690e3af7a665142da640ca51
+2025-12-01 17:34:25,878 - services.section_bookmark_service - INFO - Retrieved 0 bookmarks for user 692d975806d01e622a361242
+2025-12-01 17:34:26,859 - services.continue_watching_service - INFO - Created watch progress for content 690e3af7a665142da640ca53
+2025-12-01 17:34:56,791 - services.continue_watching_service - INFO - Updated watch progress for content 690e3af7a665142da640ca53
+2025-12-01 17:35:11,123 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:35:14,177 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:35:14,803 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 17:35:19,455 - services.course_content_service - INFO - Retrieved 78 contents for course 690e3b0aa665142da640e5d2
+2025-12-01 17:35:19,553 - services.course_content_service - INFO - Retrieved 4 contents for course 6926e63be5fed53b74890c0f
+2025-12-01 17:35:19,690 - services.course_content_service - INFO - Retrieved 78 contents for course 690e3b0aa665142da640e5d2
+2025-12-01 17:35:26,798 - services.continue_watching_service - INFO - Updated watch progress for content 690e3af7a665142da640ca53
+2025-12-01 17:35:26,844 - services.continue_watching_service - INFO - Updated watch progress for content 690e3af7a665142da640ca53
+2025-12-01 17:35:32,754 - services.course_content_service - INFO - Retrieved 4 contents for course 6926e63be5fed53b74890c0f
+2025-12-01 17:35:40,881 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:36:00,579 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:36:20,946 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:36:21,619 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 17:36:24,497 - services.course_content_service - INFO - Retrieved 151 contents for course 690e3aeca665142da640b9b7
+2025-12-01 17:36:28,326 - services.course_content_service - INFO - Retrieved 4 contents for course 6926e63be5fed53b74890c0f
+2025-12-01 17:36:32,424 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:37:28,087 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:37:28,760 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 17:37:31,746 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:43:32,013 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:43:32,629 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 17:43:34,905 - services.course_content_service - INFO - Retrieved 78 contents for course 690e3b0aa665142da640e5d2
+2025-12-01 17:43:35,031 - services.course_content_service - INFO - Retrieved 4 contents for course 6926e63be5fed53b74890c0f
+2025-12-01 17:43:39,210 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:46:12,702 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:46:14,018 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:46:14,614 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 17:46:15,810 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:46:26,688 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:46:27,303 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 17:47:52,433 - services.course_section_assets_service - INFO - Retrieved 19 section assets for course 690e3af7a665142da640ca51
+2025-12-01 17:48:36,280 - services.section_bookmark_service - INFO - Retrieved 0 bookmarks for user 692d975806d01e622a361242
+2025-12-01 17:48:41,176 - services.course_section_assets_service - INFO - Retrieved 19 section assets for course 690e3af7a665142da640ca51
+2025-12-01 17:48:55,689 - services.continue_watching_service - INFO - Updated watch progress for content 690e3af7a665142da640ca53
+2025-12-01 17:48:56,061 - services.continue_watching_service - INFO - Created watch progress for content 690e3af7a665142da640ca55
+2025-12-01 17:49:26,085 - services.continue_watching_service - INFO - Updated watch progress for content 690e3af7a665142da640ca55
+2025-12-01 17:49:43,269 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:49:45,316 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:49:45,966 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 17:49:52,406 - services.course_content_service - INFO - Retrieved 78 contents for course 690e3b0aa665142da640e5d2
+2025-12-01 17:49:56,066 - services.continue_watching_service - INFO - Updated watch progress for content 690e3af7a665142da640ca55
+2025-12-01 17:49:56,938 - services.course_content_service - INFO - Retrieved 4 contents for course 6926e63be5fed53b74890c0f
+2025-12-01 17:50:00,333 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:50:26,079 - services.continue_watching_service - INFO - Updated watch progress for content 690e3af7a665142da640ca55
+2025-12-01 17:50:56,094 - services.continue_watching_service - INFO - Updated watch progress for content 690e3af7a665142da640ca55
+2025-12-01 17:51:13,324 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:51:13,881 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 17:51:26,093 - services.continue_watching_service - INFO - Updated watch progress for content 690e3af7a665142da640ca55
+2025-12-01 17:51:56,102 - services.continue_watching_service - INFO - Updated watch progress for content 690e3af7a665142da640ca55
+2025-12-01 17:52:05,870 - services.course_content_service - INFO - Updated course content with ID: 690e3aeba665142da640b72c
+2025-12-01 17:52:05,879 - routers.course_contents - INFO - Admin m.vineetsharma@gmail.com updated course content: 690e3aeba665142da640b72c
+2025-12-01 17:52:06,127 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:52:06,708 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 17:52:26,131 - services.continue_watching_service - INFO - Updated watch progress for content 690e3af7a665142da640ca55
+2025-12-01 17:52:45,998 - services.course_service - INFO - Retrieved 117 courses
+2025-12-01 17:52:46,660 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-01 17:52:56,162 - services.continue_watching_service - INFO - Updated watch progress for content 690e3af7a665142da640ca55
+2025-12-01 17:53:26,143 - services.continue_watching_service - INFO - Updated watch progress for content 690e3af7a665142da640ca55
+2025-12-01 17:53:26,187 - services.continue_watching_service - INFO - Updated watch progress for content 690e3af7a665142da640ca55
