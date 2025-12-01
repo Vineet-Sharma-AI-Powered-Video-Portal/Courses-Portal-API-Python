@@ -1,0 +1,439 @@
+{
+  "tree": [
+    {
+      "name": "auth",
+      "path": "auth",
+      "type": "directory",
+      "children": [
+        {
+          "name": "audit.py",
+          "path": "auth/audit.py",
+          "type": "file"
+        },
+        {
+          "name": "config.py",
+          "path": "auth/config.py",
+          "type": "file"
+        },
+        {
+          "name": "dependencies.py",
+          "path": "auth/dependencies.py",
+          "type": "file"
+        },
+        {
+          "name": "init.py",
+          "path": "auth/init.py",
+          "type": "file"
+        },
+        {
+          "name": "models.py",
+          "path": "auth/models.py",
+          "type": "file"
+        },
+        {
+          "name": "roles.py",
+          "path": "auth/roles.py",
+          "type": "file"
+        },
+        {
+          "name": "service.py",
+          "path": "auth/service.py",
+          "type": "file"
+        }
+      ]
+    },
+    {
+      "name": "db",
+      "path": "db",
+      "type": "directory",
+      "children": [
+        {
+          "name": "conn.py",
+          "path": "db/conn.py",
+          "type": "file"
+        }
+      ]
+    },
+    {
+      "name": "models",
+      "path": "models",
+      "type": "directory",
+      "children": [
+        {
+          "name": "continue_watching.py",
+          "path": "models/continue_watching.py",
+          "type": "file"
+        },
+        {
+          "name": "course_content.py",
+          "path": "models/course_content.py",
+          "type": "file"
+        },
+        {
+          "name": "course_section_assets.py",
+          "path": "models/course_section_assets.py",
+          "type": "file"
+        },
+        {
+          "name": "course.py",
+          "path": "models/course.py",
+          "type": "file"
+        },
+        {
+          "name": "section_bookmark.py",
+          "path": "models/section_bookmark.py",
+          "type": "file"
+        }
+      ]
+    },
+    {
+      "name": "routers",
+      "path": "routers",
+      "type": "directory",
+      "children": [
+        {
+          "name": "admin.py",
+          "path": "routers/admin.py",
+          "type": "file"
+        },
+        {
+          "name": "auth.py",
+          "path": "routers/auth.py",
+          "type": "file"
+        },
+        {
+          "name": "continue_watching.py",
+          "path": "routers/continue_watching.py",
+          "type": "file"
+        },
+        {
+          "name": "course_contents.py",
+          "path": "routers/course_contents.py",
+          "type": "file"
+        },
+        {
+          "name": "course_section_assets.py",
+          "path": "routers/course_section_assets.py",
+          "type": "file"
+        },
+        {
+          "name": "courses.py",
+          "path": "routers/courses.py",
+          "type": "file"
+        },
+        {
+          "name": "health.py",
+          "path": "routers/health.py",
+          "type": "file"
+        },
+        {
+          "name": "section_bookmarks.py",
+          "path": "routers/section_bookmarks.py",
+          "type": "file"
+        }
+      ]
+    },
+    {
+      "name": "sample_collections",
+      "path": "sample_collections",
+      "type": "directory",
+      "children": [
+        {
+          "name": "course.json",
+          "path": "sample_collections/course.json",
+          "type": "file"
+        },
+        {
+          "name": "courseContent.json",
+          "path": "sample_collections/courseContent.json",
+          "type": "file"
+        },
+        {
+          "name": "courseSectionAssets.json",
+          "path": "sample_collections/courseSectionAssets.json",
+          "type": "file"
+        }
+      ]
+    },
+    {
+      "name": "schemas",
+      "path": "schemas",
+      "type": "directory",
+      "children": []
+    },
+    {
+      "name": "services",
+      "path": "services",
+      "type": "directory",
+      "children": [
+        {
+          "name": "continue_watching_service.py",
+          "path": "services/continue_watching_service.py",
+          "type": "file"
+        },
+        {
+          "name": "course_content_service.py",
+          "path": "services/course_content_service.py",
+          "type": "file"
+        },
+        {
+          "name": "course_section_assets_service.py",
+          "path": "services/course_section_assets_service.py",
+          "type": "file"
+        },
+        {
+          "name": "course_service.py",
+          "path": "services/course_service.py",
+          "type": "file"
+        },
+        {
+          "name": "health_service.py",
+          "path": "services/health_service.py",
+          "type": "file"
+        },
+        {
+          "name": "section_bookmark_service.py",
+          "path": "services/section_bookmark_service.py",
+          "type": "file"
+        }
+      ]
+    },
+    {
+      "name": "social_auth",
+      "path": "social_auth",
+      "type": "directory",
+      "children": [
+        {
+          "name": "init.py",
+          "path": "social_auth/init.py",
+          "type": "file"
+        },
+        {
+          "name": "service.py",
+          "path": "social_auth/service.py",
+          "type": "file"
+        }
+      ]
+    },
+    {
+      "name": "utils",
+      "path": "utils",
+      "type": "directory",
+      "children": [
+        {
+          "name": "device_detection.py",
+          "path": "utils/device_detection.py",
+          "type": "file"
+        },
+        {
+          "name": "etag.py",
+          "path": "utils/etag.py",
+          "type": "file"
+        },
+        {
+          "name": "init.py",
+          "path": "utils/init.py",
+          "type": "file"
+        },
+        {
+          "name": "system_info.py",
+          "path": "utils/system_info.py",
+          "type": "file"
+        },
+        {
+          "name": "validation.py",
+          "path": "utils/validation.py",
+          "type": "file"
+        }
+      ]
+    },
+    {
+      "name": ".env",
+      "path": ".env",
+      "type": "file"
+    },
+    {
+      "name": ".env.example",
+      "path": ".env.example",
+      "type": "file"
+    },
+    {
+      "name": "Authentication System.md",
+      "path": "Authentication System.md",
+      "type": "file"
+    },
+    {
+      "name": "deepseek_continue_watching_prompt.txt",
+      "path": "deepseek_continue_watching_prompt.txt",
+      "type": "file"
+    },
+    {
+      "name": "deepseek_docker_prompt.txt",
+      "path": "deepseek_docker_prompt.txt",
+      "type": "file"
+    },
+    {
+      "name": "deepseek_enhancement_prompt.txt",
+      "path": "deepseek_enhancement_prompt.txt",
+      "type": "file"
+    },
+    {
+      "name": "deepseek_etag_chain_prompt.txt",
+      "path": "deepseek_etag_chain_prompt.txt",
+      "type": "file"
+    },
+    {
+      "name": "deepseek_prompt_chain.md",
+      "path": "deepseek_prompt_chain.md",
+      "type": "file"
+    },
+    {
+      "name": "deepseek_prompt_main.txt",
+      "path": "deepseek_prompt_main.txt",
+      "type": "file"
+    },
+    {
+      "name": "Deepseek_readme_prompt.txt",
+      "path": "Deepseek_readme_prompt.txt",
+      "type": "file"
+    },
+    {
+      "name": "deepseek_search_content_prompt.txt",
+      "path": "deepseek_search_content_prompt.txt",
+      "type": "file"
+    },
+    {
+      "name": "deepseek_section_bookmark_prompt.txt",
+      "path": "deepseek_section_bookmark_prompt.txt",
+      "type": "file"
+    },
+    {
+      "name": "docker-compose.yml",
+      "path": "docker-compose.yml",
+      "type": "file"
+    },
+    {
+      "name": "Dockerfile",
+      "path": "Dockerfile",
+      "type": "file"
+    },
+    {
+      "name": "folder_structure.txt",
+      "path": "folder_structure.txt",
+      "type": "file"
+    },
+    {
+      "name": "logs.txt",
+      "path": "logs.txt",
+      "type": "file"
+    },
+    {
+      "name": "project-state.json",
+      "path": "project-state.json",
+      "type": "file"
+    },
+    {
+      "name": "README_Admin_Features.md",
+      "path": "README_Admin_Features.md",
+      "type": "file"
+    },
+    {
+      "name": "README_Continue_Watching.md",
+      "path": "README_Continue_Watching.md",
+      "type": "file"
+    },
+    {
+      "name": "README_ETag.md",
+      "path": "README_ETag.md",
+      "type": "file"
+    },
+    {
+      "name": "README.md",
+      "path": "README.md",
+      "type": "file"
+    },
+    {
+      "name": "ReDoc.png",
+      "path": "ReDoc.png",
+      "type": "file"
+    },
+    {
+      "name": "requirements.txt",
+      "path": "requirements.txt",
+      "type": "file"
+    },
+    {
+      "name": "server.py",
+      "path": "server.py",
+      "type": "file"
+    },
+    {
+      "name": "Swagger.png",
+      "path": "Swagger.png",
+      "type": "file"
+    },
+    {
+      "name": "Unified Authentication System.md",
+      "path": "Unified Authentication System.md",
+      "type": "file"
+    }
+  ],
+  "basePath": "/home/vineet/Documents/Projects/AI Powered Video Tutorial Portal/Courses-Portal-API-Python",
+  "filter": "",
+  "role": "= Role",
+  "task": "Course Content Admin",
+  "requirements": "= Requirements",
+  "folderStructure": "",
+  "context": "",
+  "promptChain": "1. A more narrative storytelling version\n2. A description of your app and instruction \n3. Implement bootsrtap icons  on tree and buttons\n5. Expand collapse icon not changing in tree  and make hand icon on hover. \n6. Expand collapse icon not changing in tree  and make hand icon on hover. Generate full code and keeps styles and styles separate  \n\n7. Implement primereact like menubar\n8. Course Content Admin",
+  "terminal": "[12:52:55 AM] Loaded folder: /home/vineet/Documents/Projects/AI Powered Video Tutorial Portal/Courses-Portal-API-Python\n[12:54:53 AM] Project saved as: UnitTests-state.json",
+  "selectedPaths": [
+    "auth",
+    "auth/audit.py",
+    "auth/config.py",
+    "auth/dependencies.py",
+    "auth/init.py",
+    "auth/models.py",
+    "auth/roles.py",
+    "auth/service.py",
+    "db",
+    "db/conn.py",
+    "models",
+    "models/continue_watching.py",
+    "models/course_content.py",
+    "models/course_section_assets.py",
+    "models/course.py",
+    "models/section_bookmark.py",
+    "routers",
+    "routers/admin.py",
+    "routers/auth.py",
+    "routers/continue_watching.py",
+    "routers/course_contents.py",
+    "routers/course_section_assets.py",
+    "routers/courses.py",
+    "routers/health.py",
+    "routers/section_bookmarks.py",
+    "sample_collections",
+    "schemas",
+    "services",
+    "services/continue_watching_service.py",
+    "services/course_content_service.py",
+    "services/course_section_assets_service.py",
+    "services/course_service.py",
+    "services/health_service.py",
+    "services/section_bookmark_service.py",
+    "social_auth",
+    "social_auth/init.py",
+    "social_auth/service.py",
+    "utils",
+    "utils/device_detection.py",
+    "utils/etag.py",
+    "utils/init.py",
+    "utils/system_info.py",
+    "utils/validation.py",
+    ".env",
+    "Dockerfile",
+    "requirements.txt",
+    "server.py"
+  ]
+}
