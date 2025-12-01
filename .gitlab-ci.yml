@@ -1,49 +1,155 @@
-# This file is a template, and might need editing before it works on your project.
-# This is a sample GitLab CI/CD configuration file that should run without any modifications.
-# It demonstrates a basic 3 stage CI/CD pipeline. Instead of real tests or scripts,
-# it uses echo commands to simulate the pipeline execution.
-#
-# A pipeline is composed of independent jobs that run scripts, grouped into stages.
-# Stages run in sequential order, but jobs within stages run in parallel.
-#
-# For more information, see: https://docs.gitlab.com/ee/ci/yaml/#stages
-#
-# You can copy and paste this template into a new `.gitlab-ci.yml` file.
-# You should not add this template to an existing `.gitlab-ci.yml` file by using the `include:` keyword.
-#
-# To contribute improvements to CI/CD templates, please follow the Development guide at:
-# https://docs.gitlab.com/development/cicd/templates/
-# This specific template is located at:
-# https://gitlab.com/gitlab-org/gitlab/-/blob/master/lib/gitlab/ci/templates/Getting-Started.gitlab-ci.yml
-
-stages:          # List of stages for jobs, and their order of execution
-  - build
+stages:
+  - lint
   - test
+  - build
   - deploy
 
-build-job:       # This job runs in the build stage, which runs first.
+variables:
+  PIP_CACHE_DIR: "$CI_PROJECT_DIR/.cache/pip"
+  PYTHON_VERSION: "3.11"
+  DOCKER_DRIVER: overlay2
+
+cache:
+  key: "$CI_COMMIT_REF_SLUG"
+  paths:
+    - .cache/pip/
+    - venv/
+    - __pycache__/
+    - .mypy_cache/
+    - .ruff_cache/
+
+#########################################################
+# LINTING STAGE (Ruff + Black + Mypy)
+#########################################################
+
+lint:ruff:
+  stage: lint
+  image: python:${PYTHON_VERSION}
+  script:
+    - python -m pip install --upgrade pip
+    - pip install ruff
+    - ruff check .
+  allow_failure: false
+
+lint:black:
+  stage: lint
+  image: python:${PYTHON_VERSION}
+  script:
+    - pip install black
+    - black --check .
+  allow_failure: false
+
+lint:mypy:
+  stage: lint
+  image: python:${PYTHON_VERSION}
+  script:
+    - pip install mypy fastapi pydantic typing-extensions
+    - mypy .
+  allow_failure: true          # Optional (typing might not be strict yet)
+
+#########################################################
+# TESTING STAGE (pytest + coverage + JUnit XML)
+#########################################################
+
+test:
+  stage: test
+  image: python:${PYTHON_VERSION}
+
+  before_script:
+    - python -m pip install --upgrade pip
+    - |
+      if [ -f requirements.txt ]; then
+        pip install -r requirements.txt || true
+      fi
+    - pip install pytest pytest-cov fastapi httpx starlette pymongo bson pytest-mock
+
+  script:
+    - mkdir -p test-reports
+    - pytest --junitxml=test-reports/junit.xml --cov=. --cov-report=xml --cov-report=html
+
+  artifacts:
+    reports:
+      junit: test-reports/junit.xml
+      cobertura: coverage.xml
+    paths:
+      - htmlcov/
+      - test-reports/
+    expire_in: 7 days
+
+  allow_failure: false
+
+#########################################################
+# DOCKER BUILD STAGE (with GitLab Container Registry)
+#########################################################
+
+docker-build:
   stage: build
-  script:
-    - echo "Compiling the code..."
-    - echo "Compile complete."
+  image: docker:25.0.0
+  services:
+    - docker:25.0.0-dind
 
-unit-test-job:   # This job runs in the test stage.
-  stage: test    # It only starts when the job in the build stage completes successfully.
-  script:
-    - echo "Running unit tests... This will take about 60 seconds."
-    - sleep 60
-    - echo "Code coverage is 90%"
+  variables:
+    DOCKER_TLS_CERTDIR: "/certs"
 
-lint-test-job:   # This job also runs in the test stage.
-  stage: test    # It can run at the same time as unit-test-job (in parallel).
-  script:
-    - echo "Linting code... This will take about 10 seconds."
-    - sleep 10
-    - echo "No lint issues found."
+  before_script:
+    - echo "$CI_REGISTRY_PASSWORD" | docker login -u "$CI_REGISTRY_USER" --password-stdin $CI_REGISTRY
 
-deploy-job:      # This job runs in the deploy stage.
-  stage: deploy  # It only runs when *both* jobs in the test stage complete successfully.
-  environment: production
   script:
-    - echo "Deploying application..."
-    - echo "Application successfully deployed."
+    - docker build -t $CI_REGISTRY_IMAGE:latest .
+    - docker push $CI_REGISTRY_IMAGE:latest
+
+  only:
+    - main
+    - master
+
+  dependencies: []
+
+#########################################################
+# DEPLOY STAGE (Using Docker Image)
+#########################################################
+
+deploy:production:
+  stage: deploy
+  image: docker:25.0.0
+  services:
+    - docker:25.0.0-dind
+
+  before_script:
+    - echo "$CI_REGISTRY_PASSWORD" | docker login -u "$CI_REGISTRY_USER" --password-stdin $CI_REGISTRY
+
+  script:
+    # Example: pull and run container on host via SSH
+    - apk add openssh-client
+    - mkdir -p ~/.ssh
+    - echo "$SSH_PRIVATE_KEY" | tr -d '\r' > ~/.ssh/id_rsa
+    - chmod 600 ~/.ssh/id_rsa
+
+    # Deploy to remote server
+    - ssh -o StrictHostKeyChecking=no $DEPLOY_USER@$DEPLOY_HOST "
+        docker pull $CI_REGISTRY_IMAGE:latest &&
+        docker stop fastapi-app || true &&
+        docker rm fastapi-app || true &&
+        docker run -d --name fastapi-app -p 80:80 $CI_REGISTRY_IMAGE:latest
+      "
+
+  environment:
+    name: production
+    url: https://your-production-domain.com
+    on_stop: stop_production
+
+  only:
+    - main
+    - master
+
+#########################################################
+# STOP ENVIRONMENT (optional)
+#########################################################
+
+stop_production:
+  stage: deploy
+  script:
+    - echo "Stopping production environment"
+  when: manual
+  environment:
+    name: production
+    action: stop
