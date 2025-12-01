@@ -13,14 +13,15 @@ services:
       - .:/app  # Mount current directory for hot-reload
       - ./logs.txt:/app/logs.txt  # Mount log file
     environment:
-      - MONGO_URI=mongodb://host.docker.internal:27017
+      - MONGO_URI=mongodb+srv://eradiance:Outlook01@eradiance.fjy5yhz.mongodb.net/
       - MONGO_DB=courseScanner
       - LOG_LEVEL=INFO
       - JWT_SECRET_KEY=your-super-secret-jwt-key-change-in-production
       - GOOGLE_OAUTH_CLIENT_ID=${GOOGLE_OAUTH_CLIENT_ID}
       - GOOGLE_OAUTH_CLIENT_SECRET=${GOOGLE_OAUTH_CLIENT_SECRET}
       - GOOGLE_OAUTH_REDIRECT_URI=http://localhost:8000/api/v1/auth/google/callback
-      #- GOOGLE_OAUTH_REDIRECT_URI=http://192.168.1.8:8000/api/v1/auth/google/callback
+      # - GOOGLE_OAUTH_REDIRECT_URI=http://192.168.1.8:8000/api/v1/auth/google/callback
+      - GOOGLE_OAUTH_REDIRECT_URI=http://courseportal.test.com:8000/api/v1/auth/google/callback
       - AUTH_ENABLED=${AUTH_ENABLED:-true}  # Default to true if not set
     extra_hosts:
       - "host.docker.internal:host-gateway"  # Enable host machine access
