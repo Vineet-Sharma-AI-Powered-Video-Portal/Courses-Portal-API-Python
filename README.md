@@ -1409,6 +1409,16 @@ curl -X POST http://localhost:8000/api/v1/course-contents/bulk \
 - **Added**: Production deployment guidelines and best practices
 - **Improved**: Overall documentation organization and readability
 
+### 2025-11-28
+- **Added**: Comprehensive UML diagrams and system architecture documentation
+- **Enhanced**: Project structure documentation with detailed module descriptions
+- **Improved**: API endpoint documentation with complete endpoint tables
+- **Added**: Database schema visualization using Mermaid.js
+- **Enhanced**: Authentication flow diagrams and RBAC documentation
+- **Updated**: Deployment guidelines and production considerations
+- **Added**: Contributing guidelines and support information
+- **Improved**: Overall readability and organization of the README
+
 ### Previous Features
 - FastAPI backend with MongoDB integration
 - JWT authentication with Google OAuth
