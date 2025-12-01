@@ -1,0 +1,155 @@
+stages:
+  - lint
+  - test
+  - build
+  - deploy
+
+variables:
+  PIP_CACHE_DIR: "$CI_PROJECT_DIR/.cache/pip"
+  PYTHON_VERSION: "3.11"
+  DOCKER_DRIVER: overlay2
+
+cache:
+  key: "$CI_COMMIT_REF_SLUG"
+  paths:
+    - .cache/pip/
+    - venv/
+    - __pycache__/
+    - .mypy_cache/
+    - .ruff_cache/
+
+#########################################################
+# LINTING STAGE (Ruff + Black + Mypy)
+#########################################################
+
+lint:ruff:
+  stage: lint
+  image: python:${PYTHON_VERSION}
+  script:
+    - python -m pip install --upgrade pip
+    - pip install ruff
+    - ruff check .
+  allow_failure: false
+
+lint:black:
+  stage: lint
+  image: python:${PYTHON_VERSION}
+  script:
+    - pip install black
+    - black --check .
+  allow_failure: false
+
+lint:mypy:
+  stage: lint
+  image: python:${PYTHON_VERSION}
+  script:
+    - pip install mypy fastapi pydantic typing-extensions
+    - mypy .
+  allow_failure: true          # Optional (typing might not be strict yet)
+
+#########################################################
+# TESTING STAGE (pytest + coverage + JUnit XML)
+#########################################################
+
+test:
+  stage: test
+  image: python:${PYTHON_VERSION}
+
+  before_script:
+    - python -m pip install --upgrade pip
+    - |
+      if [ -f requirements.txt ]; then
+        pip install -r requirements.txt || true
+      fi
+    - pip install pytest pytest-cov fastapi httpx starlette pymongo bson pytest-mock
+
+  script:
+    - mkdir -p test-reports
+    - pytest --junitxml=test-reports/junit.xml --cov=. --cov-report=xml --cov-report=html
+
+  artifacts:
+    reports:
+      junit: test-reports/junit.xml
+      cobertura: coverage.xml
+    paths:
+      - htmlcov/
+      - test-reports/
+    expire_in: 7 days
+
+  allow_failure: false
+
+#########################################################
+# DOCKER BUILD STAGE (with GitLab Container Registry)
+#########################################################
+
+docker-build:
+  stage: build
+  image: docker:25.0.0
+  services:
+    - docker:25.0.0-dind
+
+  variables:
+    DOCKER_TLS_CERTDIR: "/certs"
+
+  before_script:
+    - echo "$CI_REGISTRY_PASSWORD" | docker login -u "$CI_REGISTRY_USER" --password-stdin $CI_REGISTRY
+
+  script:
+    - docker build -t $CI_REGISTRY_IMAGE:latest .
+    - docker push $CI_REGISTRY_IMAGE:latest
+
+  only:
+    - main
+    - master
+
+  dependencies: []
+
+#########################################################
+# DEPLOY STAGE (Using Docker Image)
+#########################################################
+
+deploy:production:
+  stage: deploy
+  image: docker:25.0.0
+  services:
+    - docker:25.0.0-dind
+
+  before_script:
+    - echo "$CI_REGISTRY_PASSWORD" | docker login -u "$CI_REGISTRY_USER" --password-stdin $CI_REGISTRY
+
+  script:
+    # Example: pull and run container on host via SSH
+    - apk add openssh-client
+    - mkdir -p ~/.ssh
+    - echo "$SSH_PRIVATE_KEY" | tr -d '\r' > ~/.ssh/id_rsa
+    - chmod 600 ~/.ssh/id_rsa
+
+    # Deploy to remote server
+    - ssh -o StrictHostKeyChecking=no $DEPLOY_USER@$DEPLOY_HOST "
+        docker pull $CI_REGISTRY_IMAGE:latest &&
+        docker stop fastapi-app || true &&
+        docker rm fastapi-app || true &&
+        docker run -d --name fastapi-app -p 80:80 $CI_REGISTRY_IMAGE:latest
+      "
+
+  environment:
+    name: production
+    url: https://your-production-domain.com
+    on_stop: stop_production
+
+  only:
+    - main
+    - master
+
+#########################################################
+# STOP ENVIRONMENT (optional)
+#########################################################
+
+stop_production:
+  stage: deploy
+  script:
+    - echo "Stopping production environment"
+  when: manual
+  environment:
+    name: production
+    action: stop
