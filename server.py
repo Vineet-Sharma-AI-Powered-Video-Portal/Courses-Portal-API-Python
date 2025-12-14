@@ -101,7 +101,7 @@ async def shutdown_event():
     close_connection()
 
 # Include routers
-from routers import courses, course_contents, course_section_assets, health
+from routers import courses, course_contents, course_section_assets, health, api_keys
 from routers.admin import router as admin_router
 from routers.auth import router as auth_router
 from routers.section_bookmarks import router as section_bookmarks_router
@@ -115,6 +115,8 @@ app.include_router(section_bookmarks_router, prefix="/api/v1", tags=["section-bo
 app.include_router(health.router, prefix="/api/v1", tags=["health"])
 app.include_router(continue_watching_router, prefix="/api/v1", tags=["continue-watching"])
 app.include_router(admin_router, prefix="/api/v1", tags=["admin"])
+app.include_router(api_keys.router, prefix="/api/v1", tags=["API Keys"])  # Added
+
 
 
 @app.get("/")

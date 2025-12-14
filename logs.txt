@@ -27861,3 +27861,245 @@ AttributeError: module 'bcrypt' has no attribute '__about__'
 2025-12-14 19:15:30,442 - services.continue_watching_service - INFO - Updated watch progress for content 6926e8c8e5fed53b74890c15
 2025-12-14 19:15:57,599 - server - INFO - Shutting down Course Video API Server
 2025-12-14 19:15:57,642 - db.conn - INFO - MongoDB connection closed
+2025-12-14 22:26:39,186 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-14 22:26:39,970 - server - INFO - Starting Course Video API Server
+2025-12-14 22:26:39,970 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-14 22:26:39,979 - server - INFO - Successfully connected to MongoDB
+2025-12-14 22:26:40,051 - server - INFO - Database indexes ensured
+2025-12-14 22:27:21,788 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-12-14 22:27:21,907 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-12-14 22:27:21,936 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-12-14 22:27:21,948 - auth.audit - INFO - Audit event logged: login_success for user m.vineetsharma@gmail.com
+2025-12-14 22:27:27,379 - services.course_service - INFO - Retrieved 10 courses
+2025-12-14 22:27:32,689 - services.course_content_service - INFO - Retrieved 151 contents for course 690e3aeca665142da640b9b7
+2025-12-14 22:27:32,870 - services.section_bookmark_service - INFO - Retrieved 22 bookmarks for user 692d975806d01e622a361242
+2025-12-14 22:27:34,062 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b9b9
+2025-12-14 22:27:38,057 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b9bf
+2025-12-14 22:27:43,824 - services.continue_watching_service - INFO - Retrieved 20 continue watching items for user 692d975806d01e622a361242
+2025-12-14 22:29:57,928 - services.continue_watching_service - INFO - Retrieved 20 continue watching items for user 692d975806d01e622a361242
+2025-12-14 22:29:57,962 - services.continue_watching_service - INFO - Retrieved 20 continue watching items for user 692d975806d01e622a361242
+2025-12-14 22:30:02,430 - services.course_service - INFO - Retrieved 10 courses
+2025-12-14 22:58:23,856 - server - INFO - Shutting down Course Video API Server
+2025-12-14 22:58:23,885 - db.conn - INFO - MongoDB connection closed
+2025-12-14 22:58:26,336 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-14 22:58:27,142 - server - INFO - Starting Course Video API Server
+2025-12-14 22:58:27,142 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-14 22:58:27,149 - server - INFO - Successfully connected to MongoDB
+2025-12-14 22:58:27,206 - server - INFO - Database indexes ensured
+2025-12-14 23:00:32,676 - server - INFO - Shutting down Course Video API Server
+2025-12-14 23:00:32,684 - db.conn - INFO - MongoDB connection closed
+2025-12-14 23:00:35,003 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-14 23:00:35,502 - server - INFO - Starting Course Video API Server
+2025-12-14 23:00:35,502 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-14 23:00:35,507 - server - INFO - Successfully connected to MongoDB
+2025-12-14 23:00:35,565 - server - INFO - Database indexes ensured
+2025-12-14 23:00:39,285 - server - INFO - Shutting down Course Video API Server
+2025-12-14 23:00:39,292 - db.conn - INFO - MongoDB connection closed
+2025-12-14 23:00:40,920 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-14 23:00:41,498 - server - INFO - Starting Course Video API Server
+2025-12-14 23:00:41,498 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-14 23:00:41,505 - server - INFO - Successfully connected to MongoDB
+2025-12-14 23:00:41,567 - server - INFO - Database indexes ensured
+2025-12-14 23:00:52,708 - server - INFO - Shutting down Course Video API Server
+2025-12-14 23:00:52,715 - db.conn - INFO - MongoDB connection closed
+2025-12-14 23:00:54,879 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-14 23:00:55,370 - server - INFO - Starting Course Video API Server
+2025-12-14 23:00:55,371 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-14 23:00:55,379 - server - INFO - Successfully connected to MongoDB
+2025-12-14 23:00:55,439 - server - INFO - Database indexes ensured
+2025-12-14 23:00:58,247 - server - INFO - Shutting down Course Video API Server
+2025-12-14 23:00:58,257 - db.conn - INFO - MongoDB connection closed
+2025-12-14 23:00:59,995 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-14 23:01:00,453 - server - INFO - Starting Course Video API Server
+2025-12-14 23:01:00,453 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-14 23:01:00,460 - server - INFO - Successfully connected to MongoDB
+2025-12-14 23:01:00,518 - server - INFO - Database indexes ensured
+2025-12-14 23:01:16,863 - server - INFO - Shutting down Course Video API Server
+2025-12-14 23:01:16,871 - db.conn - INFO - MongoDB connection closed
+2025-12-14 23:01:18,815 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-14 23:01:19,345 - server - INFO - Starting Course Video API Server
+2025-12-14 23:01:19,345 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-14 23:01:19,352 - server - INFO - Successfully connected to MongoDB
+2025-12-14 23:01:19,411 - server - INFO - Database indexes ensured
+2025-12-14 23:01:23,025 - server - INFO - Shutting down Course Video API Server
+2025-12-14 23:01:23,034 - db.conn - INFO - MongoDB connection closed
+2025-12-14 23:01:24,446 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-14 23:01:24,880 - server - INFO - Starting Course Video API Server
+2025-12-14 23:01:24,881 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-14 23:01:24,890 - server - INFO - Successfully connected to MongoDB
+2025-12-14 23:01:24,944 - server - INFO - Database indexes ensured
+2025-12-14 23:01:41,696 - server - INFO - Shutting down Course Video API Server
+2025-12-14 23:01:41,706 - db.conn - INFO - MongoDB connection closed
+2025-12-14 23:01:43,563 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-14 23:01:44,006 - server - INFO - Starting Course Video API Server
+2025-12-14 23:01:44,006 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-14 23:01:44,012 - server - INFO - Successfully connected to MongoDB
+2025-12-14 23:01:44,065 - server - INFO - Database indexes ensured
+2025-12-14 23:01:47,580 - server - INFO - Shutting down Course Video API Server
+2025-12-14 23:01:47,590 - db.conn - INFO - MongoDB connection closed
+2025-12-14 23:01:49,415 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-14 23:01:49,879 - server - INFO - Starting Course Video API Server
+2025-12-14 23:01:49,879 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-14 23:01:49,887 - server - INFO - Successfully connected to MongoDB
+2025-12-14 23:01:49,943 - server - INFO - Database indexes ensured
+2025-12-14 23:02:20,930 - server - INFO - Shutting down Course Video API Server
+2025-12-14 23:02:20,937 - db.conn - INFO - MongoDB connection closed
+2025-12-14 23:02:22,825 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-14 23:02:23,321 - server - INFO - Starting Course Video API Server
+2025-12-14 23:02:23,321 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-14 23:02:23,329 - server - INFO - Successfully connected to MongoDB
+2025-12-14 23:02:23,387 - server - INFO - Database indexes ensured
+2025-12-14 23:02:27,314 - server - INFO - Shutting down Course Video API Server
+2025-12-14 23:02:27,323 - db.conn - INFO - MongoDB connection closed
+2025-12-14 23:02:28,963 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-14 23:02:29,456 - server - INFO - Starting Course Video API Server
+2025-12-14 23:02:29,456 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-14 23:02:29,464 - server - INFO - Successfully connected to MongoDB
+2025-12-14 23:02:29,521 - server - INFO - Database indexes ensured
+2025-12-14 23:07:09,708 - server - INFO - Shutting down Course Video API Server
+2025-12-14 23:07:09,717 - db.conn - INFO - MongoDB connection closed
+2025-12-14 23:07:11,313 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-14 23:07:11,841 - server - INFO - Starting Course Video API Server
+2025-12-14 23:07:11,841 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-14 23:07:11,849 - server - INFO - Successfully connected to MongoDB
+2025-12-14 23:07:11,906 - server - INFO - Database indexes ensured
+2025-12-14 23:10:16,472 - server - INFO - Shutting down Course Video API Server
+2025-12-14 23:10:16,484 - db.conn - INFO - MongoDB connection closed
+2025-12-14 23:10:18,205 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-14 23:10:18,730 - server - INFO - Starting Course Video API Server
+2025-12-14 23:10:18,730 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-14 23:10:18,739 - server - INFO - Successfully connected to MongoDB
+2025-12-14 23:10:18,796 - server - INFO - Database indexes ensured
+2025-12-14 23:10:29,127 - server - INFO - Shutting down Course Video API Server
+2025-12-14 23:10:29,136 - db.conn - INFO - MongoDB connection closed
+2025-12-14 23:10:40,275 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-14 23:10:41,499 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-14 23:10:42,012 - server - INFO - Starting Course Video API Server
+2025-12-14 23:10:42,012 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-14 23:10:42,018 - server - INFO - Successfully connected to MongoDB
+2025-12-14 23:10:42,073 - server - INFO - Database indexes ensured
+2025-12-14 23:11:23,892 - httpx - INFO - HTTP Request: POST https://oauth2.googleapis.com/token "HTTP/1.1 200 OK"
+2025-12-14 23:11:24,007 - httpx - INFO - HTTP Request: GET https://www.googleapis.com/oauth2/v3/userinfo "HTTP/1.1 200 OK"
+2025-12-14 23:11:24,043 - auth.service - INFO - Updated user: m.vineetsharma@gmail.com
+2025-12-14 23:11:24,060 - auth.audit - INFO - Audit event logged: login_success for user m.vineetsharma@gmail.com
+2025-12-14 23:11:28,703 - services.course_service - INFO - Retrieved 10 courses
+2025-12-14 23:11:43,551 - services.course_service - INFO - Retrieved 100 courses
+2025-12-14 23:13:22,932 - server - INFO - Shutting down Course Video API Server
+2025-12-14 23:13:22,940 - db.conn - INFO - MongoDB connection closed
+2025-12-14 23:13:25,156 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-14 23:13:25,661 - server - INFO - Starting Course Video API Server
+2025-12-14 23:13:25,661 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-14 23:13:25,668 - server - INFO - Successfully connected to MongoDB
+2025-12-14 23:13:25,731 - server - INFO - Database indexes ensured
+2025-12-14 23:13:28,540 - server - INFO - Shutting down Course Video API Server
+2025-12-14 23:13:28,548 - db.conn - INFO - MongoDB connection closed
+2025-12-14 23:13:30,167 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-14 23:13:30,659 - server - INFO - Starting Course Video API Server
+2025-12-14 23:13:30,659 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-14 23:13:30,665 - server - INFO - Successfully connected to MongoDB
+2025-12-14 23:13:30,724 - server - INFO - Database indexes ensured
+2025-12-14 23:13:57,201 - server - INFO - Shutting down Course Video API Server
+2025-12-14 23:13:57,210 - db.conn - INFO - MongoDB connection closed
+2025-12-14 23:13:59,326 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-14 23:13:59,872 - server - INFO - Starting Course Video API Server
+2025-12-14 23:13:59,873 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-14 23:13:59,882 - server - INFO - Successfully connected to MongoDB
+2025-12-14 23:13:59,933 - server - INFO - Database indexes ensured
+2025-12-14 23:14:03,446 - server - INFO - Shutting down Course Video API Server
+2025-12-14 23:14:03,455 - db.conn - INFO - MongoDB connection closed
+2025-12-14 23:14:04,874 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-14 23:14:05,392 - server - INFO - Starting Course Video API Server
+2025-12-14 23:14:05,393 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-14 23:14:05,402 - server - INFO - Successfully connected to MongoDB
+2025-12-14 23:14:05,458 - server - INFO - Database indexes ensured
+2025-12-14 23:17:47,761 - server - INFO - Shutting down Course Video API Server
+2025-12-14 23:17:47,771 - db.conn - INFO - MongoDB connection closed
+2025-12-14 23:23:45,877 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-14 23:23:47,597 - db.conn - INFO - Successfully connected to database: courseScanner
+2025-12-14 23:23:48,092 - server - INFO - Starting Course Video API Server
+2025-12-14 23:23:48,093 - server - INFO - 🔐 Authentication is ENABLED
+2025-12-14 23:23:48,101 - server - INFO - Successfully connected to MongoDB
+2025-12-14 23:23:48,155 - server - INFO - Database indexes ensured
+2025-12-14 23:24:14,852 - auth.service - INFO - Tokens refreshed for user: m.vineetsharma@gmail.com
+2025-12-14 23:24:14,883 - auth.audit - INFO - Audit event logged: token_refresh for user m.vineetsharma@gmail.com
+2025-12-14 23:25:57,973 - services.api_key_service - INFO - Created API key for user 692d975806d01e622a361242
+2025-12-14 23:25:57,986 - routers.api_keys - INFO - User m.vineetsharma@gmail.com created API key: 693efa2d1a5be38ff0c61dd6
+2025-12-14 23:28:15,472 - services.course_service - INFO - Retrieved 10 courses
+2025-12-14 23:28:25,191 - services.course_content_service - INFO - Retrieved 151 contents for course 690e3aeca665142da640b9b7
+2025-12-14 23:28:25,416 - services.section_bookmark_service - INFO - Retrieved 22 bookmarks for user 692d975806d01e622a361242
+2025-12-14 23:28:26,630 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b9b9
+2025-12-14 23:28:57,120 - services.course_service - INFO - Retrieved 10 courses
+2025-12-14 23:29:10,108 - services.course_service - INFO - Retrieved 10 courses
+2025-12-14 23:29:10,243 - services.course_service - INFO - Retrieved 10 courses
+2025-12-14 23:29:10,379 - services.course_service - INFO - Retrieved 10 courses
+2025-12-14 23:29:10,591 - services.course_service - INFO - Retrieved 10 courses
+2025-12-14 23:29:10,744 - services.course_service - INFO - Retrieved 10 courses
+2025-12-14 23:29:10,886 - services.course_service - INFO - Retrieved 10 courses
+2025-12-14 23:29:13,522 - services.course_service - INFO - Retrieved 10 courses
+2025-12-14 23:29:14,230 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-14 23:29:14,461 - services.section_bookmark_service - INFO - Retrieved 6 bookmarks for user 692d975806d01e622a361242
+2025-12-14 23:29:15,656 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-12-14 23:29:29,675 - auth.service - INFO - Tokens refreshed for user: m.vineetsharma@gmail.com
+2025-12-14 23:29:29,685 - auth.audit - INFO - Audit event logged: token_refresh for user m.vineetsharma@gmail.com
+2025-12-14 23:29:29,696 - auth.service - INFO - Tokens refreshed for user: m.vineetsharma@gmail.com
+2025-12-14 23:29:29,705 - auth.audit - INFO - Audit event logged: token_refresh for user m.vineetsharma@gmail.com
+2025-12-14 23:29:29,728 - services.section_bookmark_service - INFO - Retrieved 6 bookmarks for user 692d975806d01e622a361242
+2025-12-14 23:29:33,766 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-14 23:29:33,938 - services.section_bookmark_service - INFO - Retrieved 6 bookmarks for user 692d975806d01e622a361242
+2025-12-14 23:29:35,141 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-12-14 23:30:02,495 - auth.service - ERROR - Invalid access token: Not enough segments
+2025-12-14 23:30:02,501 - auth.service - ERROR - Invalid access token: Not enough segments
+2025-12-14 23:30:02,520 - auth.service - INFO - Tokens refreshed for user: m.vineetsharma@gmail.com
+2025-12-14 23:30:02,529 - auth.audit - INFO - Audit event logged: token_refresh for user m.vineetsharma@gmail.com
+2025-12-14 23:30:02,541 - auth.service - INFO - Tokens refreshed for user: m.vineetsharma@gmail.com
+2025-12-14 23:30:02,549 - auth.audit - INFO - Audit event logged: token_refresh for user m.vineetsharma@gmail.com
+2025-12-14 23:30:02,572 - services.section_bookmark_service - INFO - Retrieved 6 bookmarks for user 692d975806d01e622a361242
+2025-12-14 23:30:05,151 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-12-14 23:30:07,809 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-14 23:30:07,993 - services.section_bookmark_service - INFO - Retrieved 6 bookmarks for user 692d975806d01e622a361242
+2025-12-14 23:30:09,200 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-12-14 23:30:39,083 - services.section_bookmark_service - INFO - Retrieved 6 bookmarks for user 692d975806d01e622a361242
+2025-12-14 23:30:39,217 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72c
+2025-12-14 23:30:50,221 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72e
+2025-12-14 23:31:01,434 - auth.service - INFO - Tokens refreshed for user: m.vineetsharma@gmail.com
+2025-12-14 23:31:01,443 - auth.audit - INFO - Audit event logged: token_refresh for user m.vineetsharma@gmail.com
+2025-12-14 23:31:01,455 - auth.service - INFO - Tokens refreshed for user: m.vineetsharma@gmail.com
+2025-12-14 23:31:01,468 - auth.audit - INFO - Audit event logged: token_refresh for user m.vineetsharma@gmail.com
+2025-12-14 23:31:01,493 - services.section_bookmark_service - INFO - Retrieved 6 bookmarks for user 692d975806d01e622a361242
+2025-12-14 23:31:18,113 - auth.service - INFO - Tokens refreshed for user: m.vineetsharma@gmail.com
+2025-12-14 23:31:18,123 - auth.audit - INFO - Audit event logged: token_refresh for user m.vineetsharma@gmail.com
+2025-12-14 23:31:18,134 - auth.service - INFO - Tokens refreshed for user: m.vineetsharma@gmail.com
+2025-12-14 23:31:18,143 - auth.audit - INFO - Audit event logged: token_refresh for user m.vineetsharma@gmail.com
+2025-12-14 23:31:18,162 - services.section_bookmark_service - INFO - Retrieved 6 bookmarks for user 692d975806d01e622a361242
+2025-12-14 23:31:20,244 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72e
+2025-12-14 23:31:25,258 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeba665142da640b72f
+2025-12-14 23:32:04,828 - services.course_service - INFO - Retrieved 10 courses
+2025-12-14 23:32:12,857 - services.course_service - INFO - Retrieved 10 courses
+2025-12-14 23:32:12,980 - services.course_service - INFO - Retrieved 10 courses
+2025-12-14 23:32:13,204 - services.course_service - INFO - Retrieved 10 courses
+2025-12-14 23:32:15,345 - services.course_service - INFO - Retrieved 10 courses
+2025-12-14 23:32:15,422 - services.course_service - INFO - Retrieved 10 courses
+2025-12-14 23:32:15,474 - services.course_service - INFO - Retrieved 10 courses
+2025-12-14 23:32:15,665 - services.course_service - INFO - Retrieved 10 courses
+2025-12-14 23:32:15,825 - services.course_service - INFO - Retrieved 10 courses
+2025-12-14 23:32:18,306 - services.course_service - INFO - Retrieved 10 courses
+2025-12-14 23:32:19,198 - services.course_content_service - INFO - Retrieved 717 contents for course 690e3af9a665142da640cc41
+2025-12-14 23:32:19,424 - services.section_bookmark_service - INFO - Retrieved 0 bookmarks for user 692d975806d01e622a361242
+2025-12-14 23:32:20,664 - services.continue_watching_service - INFO - Updated watch progress for content 690e3af9a665142da640cc43
+2025-12-14 23:32:50,679 - services.continue_watching_service - INFO - Updated watch progress for content 690e3af9a665142da640cc43
+2025-12-14 23:33:20,678 - services.continue_watching_service - INFO - Updated watch progress for content 690e3af9a665142da640cc43
+2025-12-14 23:33:50,695 - services.continue_watching_service - INFO - Updated watch progress for content 690e3af9a665142da640cc43
+2025-12-14 23:35:05,750 - services.continue_watching_service - INFO - Updated watch progress for content 690e3af9a665142da640cc43
+2025-12-14 23:35:06,335 - services.continue_watching_service - INFO - Created watch progress for content 690e3af9a665142da640cc44
+2025-12-14 23:35:16,214 - services.continue_watching_service - INFO - Retrieved 20 continue watching items for user 692d975806d01e622a361242
+2025-12-14 23:36:05,691 - services.course_service - INFO - Retrieved 10 courses
+2025-12-14 23:36:15,722 - services.course_content_service - INFO - Retrieved 151 contents for course 690e3aeca665142da640b9b7
+2025-12-14 23:36:15,989 - services.section_bookmark_service - INFO - Retrieved 22 bookmarks for user 692d975806d01e622a361242
+2025-12-14 23:36:16,922 - services.continue_watching_service - INFO - Updated watch progress for content 690e3aeca665142da640b9b9
+2025-12-14 23:36:19,966 - services.continue_watching_service - INFO - Retrieved 20 continue watching items for user 692d975806d01e622a361242
+2025-12-14 23:36:42,232 - services.course_service - INFO - Retrieved 117 courses
+2025-12-14 23:36:54,566 - services.course_service - INFO - Retrieved 117 courses
+2025-12-14 23:36:55,167 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-14 23:38:12,018 - services.course_service - INFO - Retrieved 117 courses
+2025-12-14 23:38:12,941 - services.course_content_service - INFO - Retrieved 368 contents for course 690e3aeba665142da640b72a
+2025-12-14 23:38:14,864 - services.course_service - INFO - Retrieved 117 courses
