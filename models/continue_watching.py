@@ -46,6 +46,7 @@ class ContinueWatchingModel:
             "courseId": ObjectId(data["courseId"]),
             "sectionId": ObjectId(data["sectionId"]),
             "contentId": ObjectId(data.get("contentId", data["sectionId"])),
+            "courseFolder": data.get("courseFolder", ""),
             "courseTitle": data.get("courserTitle", ""),
             "sectionTitle": data.get("sectionTitle", ""),
             "videoTitle": data.get("videoTitle", ""),
